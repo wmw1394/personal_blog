@@ -13,3 +13,6 @@
 .env
 .env.local
 .env.*.local
+
+# Exported data
+ibooks_export/

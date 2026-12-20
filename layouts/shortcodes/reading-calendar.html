@@ -1,0 +1,460 @@
+{{/* Reading Calendar Shortcode */}}
+{{ $data := hugo.Data.ibooks.calendar | default site.Data.ibooks.calendar }}
+{{ $calendarJson := $data | jsonify }}
+
+<!-- Load Distinctive Serif Fonts for Editorial Calendar Poster -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,600&display=swap" rel="stylesheet">
+
+<div id="reading-calendar-app" class="my-8 font-sans max-w-4xl mx-auto select-none">
+
+  <!-- Top Controller Bar -->
+  <div class="mb-5 flex flex-wrap items-center justify-between gap-3 bg-neutral-100/80 dark:bg-neutral-800/80 backdrop-blur-md p-3.5 rounded-2xl border border-neutral-200/70 dark:border-neutral-700/70 shadow-sm">
+    <div class="flex items-center gap-2">
+      <!-- Mode Toggle Buttons -->
+      <button id="btn-mode-inspiration" onclick="switchMode('inspiration')" class="px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all shadow-sm bg-neutral-900 text-white dark:bg-white dark:text-neutral-950 flex items-center gap-1.5">
+        <svg class="w-3.5 h-3.5 fill-current text-amber-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+        <span>Reference Poster (Oct 2026)</span>
+      </button>
+
+      <button id="btn-mode-ibooks" onclick="switchMode('ibooks')" class="px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all text-neutral-600 dark:text-neutral-300 hover:bg-neutral-200/70 dark:hover:bg-neutral-700/60 flex items-center gap-1.5">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+        <span>My Apple Books</span>
+      </button>
+    </div>
+
+    <!-- Month Switcher & Export -->
+    <div class="flex items-center gap-2">
+      <div id="month-select-container" class="hidden items-center gap-1.5">
+        <button onclick="changeMonth(-1)" class="p-1.5 rounded-lg hover:bg-neutral-200 dark:hover:bg-neutral-700 text-neutral-600 dark:text-neutral-300 transition-colors" title="Previous Month">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+        </button>
+        <select id="month-dropdown" onchange="onMonthSelected(this.value)" class="text-xs font-semibold py-1 px-2.5 rounded-lg border border-neutral-300 dark:border-neutral-600 bg-white dark:bg-neutral-900 text-neutral-800 dark:text-neutral-200 focus:outline-none focus:ring-1 focus:ring-primary-500">
+        </select>
+        <button onclick="changeMonth(1)" class="p-1.5 rounded-lg hover:bg-neutral-200 dark:hover:bg-neutral-700 text-neutral-600 dark:text-neutral-300 transition-colors" title="Next Month">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+
+      <button onclick="printOrSavePoster()" class="px-3 py-1.5 rounded-xl text-xs font-semibold transition-all bg-neutral-200 dark:bg-neutral-700 hover:bg-neutral-300 dark:hover:bg-neutral-600 text-neutral-800 dark:text-neutral-200 flex items-center gap-1.5" title="Print or Save Poster">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
+        <span>Save / Print</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- The Aesthetic Calendar Poster Canvas -->
+  <div id="calendar-poster" class="relative rounded-3xl p-6 sm:p-8 md:p-12 overflow-hidden transition-all duration-500 shadow-2xl border"
+       style="background-color: #F8F5EE; border-color: rgba(215, 205, 190, 0.6); color: #1c1917;">
+
+    <!-- Subtle Vintage Botanical Leaf Watermark Background (Aesthetic Touch) -->
+    <svg class="absolute -top-10 -right-10 w-96 h-96 opacity-[0.06] pointer-events-none text-neutral-900" viewBox="0 0 200 200" fill="currentColor">
+      <path d="M40 10 C 60 40, 80 80, 160 160 C 140 110, 120 70, 90 40 C 70 20, 50 10, 40 10 Z"/>
+      <path d="M60 20 C 75 45, 95 85, 150 140 C 130 95, 110 65, 80 30 Z"/>
+      <path d="M20 70 C 50 85, 90 105, 170 170 C 120 135, 80 115, 40 90 Z"/>
+      <path d="M70 10 C 90 60, 120 100, 180 180 C 150 120, 120 80, 90 30 Z"/>
+    </svg>
+    <svg class="absolute -bottom-16 -left-16 w-80 h-80 opacity-[0.05] pointer-events-none text-neutral-900" viewBox="0 0 200 200" fill="currentColor">
+      <path d="M30 170 C 70 150, 110 120, 170 30 C 130 80, 90 120, 50 150 Z"/>
+      <path d="M10 140 C 50 125, 95 100, 160 20 C 110 70, 70 100, 30 125 Z"/>
+    </svg>
+
+    <!-- Poster Header: Year, Month, Stats -->
+    <header class="text-center mb-7 relative z-10">
+      <!-- Year -->
+      <div id="poster-year" class="font-serif tracking-[0.28em] text-base md:text-lg font-semibold text-neutral-600 uppercase mb-0.5">
+        2026
+      </div>
+
+      <!-- Month -->
+      <h2 id="poster-month" class="font-serif text-5xl sm:text-6xl md:text-7xl font-bold tracking-[0.16em] uppercase text-neutral-900 my-1 leading-none" style="font-family: 'Cinzel', 'Playfair Display', serif;">
+        OCTOBER
+      </h2>
+
+      <!-- Metrics Row (Books | Pages | Pages/Day) -->
+      <div class="mt-5 flex items-center justify-center gap-8 sm:gap-14 md:gap-20 text-center">
+        <div>
+          <div id="stat-books" class="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-neutral-900 leading-tight">18</div>
+          <div class="text-[10px] sm:text-xs font-bold tracking-[0.2em] text-neutral-600 uppercase mt-0.5">BOOKS</div>
+        </div>
+        <div>
+          <div id="stat-pages" class="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-neutral-900 leading-tight">7,160</div>
+          <div class="text-[10px] sm:text-xs font-bold tracking-[0.2em] text-neutral-600 uppercase mt-0.5">PAGES</div>
+        </div>
+        <div>
+          <div id="stat-ppd" class="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-neutral-900 leading-tight">231</div>
+          <div class="text-[10px] sm:text-xs font-bold tracking-[0.2em] text-neutral-600 uppercase mt-0.5">PAGES/DAY</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Weekday Header Row (MON TUE WED THU FRI SAT SUN) -->
+    <div class="grid grid-cols-7 gap-1.5 sm:gap-2.5 md:gap-3.5 mb-2.5 text-center font-serif text-xs sm:text-sm font-bold tracking-[0.16em] text-neutral-800 pb-2 border-b border-neutral-300/60">
+      <div>MON</div>
+      <div>TUE</div>
+      <div>WED</div>
+      <div>THU</div>
+      <div>FRI</div>
+      <div>SAT</div>
+      <div>SUN</div>
+    </div>
+
+    <!-- The 7-Column Calendar Grid -->
+    <div id="poster-grid" class="grid grid-cols-7 gap-1.5 sm:gap-2.5 md:gap-3.5 relative z-10">
+      <!-- Calendar day cells dynamically inserted here by JavaScript -->
+    </div>
+
+    <!-- Poster Signature Footer -->
+    <footer class="mt-8 pt-4 flex items-center justify-end gap-2 text-right relative z-10 border-t border-neutral-300/40">
+      <div>
+        <div class="font-serif text-sm sm:text-base font-bold text-neutral-800 tracking-wide leading-tight">Zoe</div>
+        <div class="font-serif text-base sm:text-lg font-bold text-neutral-900 tracking-tight leading-tight">on Margins</div>
+      </div>
+      <!-- Artistic Soft-Serve Cone Icon (Matching Reference Photo) -->
+      <div class="w-9 h-12 flex items-center justify-center shrink-0 opacity-90">
+        <svg class="w-8 h-10 drop-shadow-sm" viewBox="0 0 100 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Ice Cream Swirl -->
+          <path d="M50 5 C52 5 56 12 55 18 C53 23 44 26 42 30 C39 36 60 36 63 45 C66 54 40 56 36 62 C32 68 68 68 65 78 C62 86 35 86 30 90 C40 92 60 92 65 90 C70 85 75 75 75 60 C75 40 65 20 50 5 Z" fill="#EAE5DC" stroke="#8C8275" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M42 28 C48 30 54 32 58 35" stroke="#8C8275" stroke-width="2" stroke-linecap="round"/>
+          <path d="M38 58 C46 60 55 62 60 65" stroke="#8C8275" stroke-width="2" stroke-linecap="round"/>
+          <path d="M32 88 C45 90 58 90 65 88" stroke="#8C8275" stroke-width="2" stroke-linecap="round"/>
+          <!-- Cone Waffle -->
+          <polygon points="30,92 70,92 50,128" fill="#D4A373" stroke="#8C8275" stroke-width="2.5"/>
+          <line x1="36" y1="96" x2="60" y2="120" stroke="#B07D4C" stroke-width="1.5"/>
+          <line x1="44" y1="94" x2="56" y2="124" stroke="#B07D4C" stroke-width="1.5"/>
+          <line x1="64" y1="96" x2="40" y2="120" stroke="#B07D4C" stroke-width="1.5"/>
+        </svg>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Interactive Book Details Modal -->
+  <div id="book-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm opacity-0 pointer-events-none transition-all duration-300" onclick="if(event.target === this) closeModal()">
+    <div class="relative w-full max-w-lg bg-white dark:bg-neutral-900 rounded-3xl shadow-2xl border border-neutral-200 dark:border-neutral-800 overflow-hidden transform scale-95 transition-transform duration-300 max-h-[90vh] flex flex-col">
+      
+      <!-- Close Button -->
+      <button onclick="closeModal()" class="absolute top-4 right-4 z-20 w-8 h-8 rounded-full bg-neutral-100 dark:bg-neutral-800 hover:bg-neutral-200 dark:hover:bg-neutral-700 text-neutral-600 dark:text-neutral-300 flex items-center justify-center transition-colors">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+
+      <!-- Modal Content Body -->
+      <div class="p-6 overflow-y-auto space-y-5">
+        <div class="flex gap-5 items-start">
+          <!-- Book Cover with 3D Spine -->
+          <div class="w-28 sm:w-32 aspect-[2/3] shrink-0 rounded-lg overflow-hidden shadow-lg relative bg-neutral-100 dark:bg-neutral-800 border border-neutral-200 dark:border-neutral-700">
+            <img id="modal-cover" src="" alt="Book Cover" class="w-full h-full object-cover">
+            <div class="absolute inset-y-0 left-0 w-2.5 pointer-events-none" style="background: linear-gradient(to right, rgba(255,255,255,0.25) 0%, rgba(0,0,0,0.25) 30%, transparent 100%);"></div>
+          </div>
+
+          <!-- Metadata -->
+          <div class="flex-1 min-w-0">
+            <h3 id="modal-title" class="font-serif text-xl sm:text-2xl font-bold text-neutral-900 dark:text-white leading-tight"></h3>
+            <p id="modal-author" class="text-sm font-medium text-neutral-600 dark:text-neutral-400 mt-1"></p>
+
+            <!-- Rating badge -->
+            <div id="modal-rating-container" class="mt-3 flex items-center gap-1.5">
+              <span id="modal-rating" class="px-2.5 py-1 rounded-full text-xs font-bold bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/30 flex items-center gap-1">
+                ★ <span id="modal-rating-score"></span>
+              </span>
+            </div>
+
+            <!-- Reading Stats -->
+            <div class="mt-3.5 space-y-1.5 text-xs text-neutral-600 dark:text-neutral-300">
+              <div id="modal-pages-row" class="flex items-center gap-2">
+                <span class="text-neutral-600 dark:text-neutral-300">Pages:</span>
+                <span id="modal-pages" class="font-semibold text-neutral-800 dark:text-neutral-200"></span>
+              </div>
+              <div id="modal-progress-row" class="flex items-center gap-2">
+                <span class="text-neutral-600 dark:text-neutral-300">Progress:</span>
+                <span id="modal-progress" class="font-semibold text-neutral-800 dark:text-neutral-200"></span>
+              </div>
+              <div id="modal-date-row" class="flex items-center gap-2">
+                <span class="text-neutral-600 dark:text-neutral-300">Activity Date:</span>
+                <span id="modal-date" class="font-mono text-neutral-800 dark:text-neutral-200"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Notes & Highlights Section -->
+        <div id="modal-notes-section" class="border-t border-neutral-100 dark:border-neutral-800 pt-4">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-neutral-600 dark:text-neutral-300 mb-2 flex items-center gap-1.5">
+            <svg class="w-3.5 h-3.5 text-primary-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"/></svg>
+            <span>Extracted iBooks Highlights & Notes (<span id="modal-notes-count">0</span>)</span>
+          </h4>
+          <div id="modal-notes-list" class="space-y-2.5 max-h-56 overflow-y-auto pr-1">
+            <!-- Dynamically injected highlights -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- Calendar Logic Script -->
+<script>
+(function() {
+  const calendarData = {{ $calendarJson | safeJS }};
+  let currentMode = 'inspiration'; // 'inspiration' or 'ibooks'
+  let currentMonthKey = '2026-10';
+
+  // Available months from iBooks data
+  const ibooksMonths = Object.keys(calendarData.months || {}).sort().reverse();
+  if (ibooksMonths.length > 0 && !ibooksMonths.includes(currentMonthKey)) {
+    // If 2026-10 not in iBooks, keep it or pick newest
+  }
+
+  // Init Dropdown options
+  const monthSelect = document.getElementById('month-dropdown');
+  ibooksMonths.forEach(m => {
+    const opt = document.createElement('option');
+    opt.value = m;
+    const [y, mm] = m.split('-');
+    const d = new Date(parseInt(y), parseInt(mm) - 1, 1);
+    opt.textContent = `${d.toLocaleString('en-US', { month: 'long' })} ${y}`;
+    if (m === currentMonthKey) opt.selected = true;
+    monthSelect.appendChild(opt);
+  });
+
+  window.switchMode = function(mode) {
+    currentMode = mode;
+    const btnInsp = document.getElementById('btn-mode-inspiration');
+    const btnIbooks = document.getElementById('btn-mode-ibooks');
+    const monthSelectContainer = document.getElementById('month-select-container');
+
+    if (mode === 'inspiration') {
+      btnInsp.className = "px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all shadow-sm bg-neutral-900 text-white dark:bg-white dark:text-neutral-950 flex items-center gap-1.5";
+      btnIbooks.className = "px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all text-neutral-600 dark:text-neutral-300 hover:bg-neutral-200/70 dark:hover:bg-neutral-700/60 flex items-center gap-1.5";
+      monthSelectContainer.classList.add('hidden');
+      monthSelectContainer.classList.remove('flex');
+      renderCalendar(calendarData.inspiration);
+    } else {
+      btnIbooks.className = "px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all shadow-sm bg-neutral-900 text-white dark:bg-white dark:text-neutral-950 flex items-center gap-1.5";
+      btnInsp.className = "px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all text-neutral-600 dark:text-neutral-300 hover:bg-neutral-200/70 dark:hover:bg-neutral-700/60 flex items-center gap-1.5";
+      monthSelectContainer.classList.remove('hidden');
+      monthSelectContainer.classList.add('flex');
+      const mData = calendarData.months[currentMonthKey] || calendarData.months[ibooksMonths[0]];
+      if (mData) {
+        currentMonthKey = `${mData.year}-${String(mData.month).padStart(2, '0')}`;
+        monthSelect.value = currentMonthKey;
+        renderCalendar(mData);
+      }
+    }
+  };
+
+  window.onMonthSelected = function(mKey) {
+    currentMonthKey = mKey;
+    if (calendarData.months[mKey]) {
+      renderCalendar(calendarData.months[mKey]);
+    }
+  };
+
+  window.changeMonth = function(delta) {
+    const idx = ibooksMonths.indexOf(currentMonthKey);
+    if (idx !== -1) {
+      const nextIdx = idx - delta; // reverse sorted
+      if (nextIdx >= 0 && nextIdx < ibooksMonths.length) {
+        currentMonthKey = ibooksMonths[nextIdx];
+        monthSelect.value = currentMonthKey;
+        renderCalendar(calendarData.months[currentMonthKey]);
+      }
+    }
+  };
+
+  function renderCalendar(data) {
+    if (!data) return;
+
+    // Header updates
+    document.getElementById('poster-year').textContent = data.year;
+    document.getElementById('poster-month').textContent = data.month_name;
+    document.getElementById('stat-books').textContent = data.stats.books_count;
+    document.getElementById('stat-pages').textContent = data.stats.total_pages.toLocaleString();
+    document.getElementById('stat-ppd').textContent = data.stats.pages_per_day;
+
+    const grid = document.getElementById('poster-grid');
+    grid.innerHTML = '';
+
+    const startWd = data.start_weekday; // 0=Mon, 6=Sun
+    const totalDays = data.days_in_month;
+
+    // 1. Empty cells for leading days
+    for (let i = 0; i < startWd; i++) {
+      const emptyCell = document.createElement('div');
+      emptyCell.className = "aspect-[2/3] w-full rounded-[5px] border border-dashed border-neutral-300/40 opacity-30";
+      grid.appendChild(emptyCell);
+    }
+
+    // 2. Day cells (1..totalDays)
+    for (let day = 1; day <= totalDays; day++) {
+      const cell = document.createElement('div');
+      cell.className = "relative aspect-[2/3] w-full group rounded-[5px] select-none";
+
+      const books = data.days[day] || [];
+
+      if (books.length > 0) {
+        const topBook = books[0];
+        const hasMultiple = books.length > 1;
+
+        // Container card with 3D spine and realistic shadows
+        const card = document.createElement('div');
+        card.className = "w-full h-full relative rounded-[5px] cursor-pointer transition-all duration-300 transform group-hover:-translate-y-1 group-hover:scale-105 group-hover:z-30";
+        card.style.boxShadow = "0 4px 10px rgba(0,0,0,0.22), 0 1px 3px rgba(0,0,0,0.12)";
+
+        // Multiple books stacked deck effect (tilt card behind)
+        if (hasMultiple) {
+          const stackBehind = document.createElement('div');
+          stackBehind.className = "absolute inset-0 rounded-[5px] bg-neutral-400 dark:bg-neutral-700 shadow-md transform rotate-3 scale-95 opacity-80 pointer-events-none";
+          cell.appendChild(stackBehind);
+        }
+
+        // Cover Image
+        const img = document.createElement('img');
+        img.src = topBook.cover_url || '/images/ibooks/covers/default.svg';
+        img.alt = topBook.title;
+        img.loading = "lazy";
+        img.className = "w-full h-full object-cover rounded-[5px]";
+
+        // Spine Crease 3D gradient overlay
+        const spine = document.createElement('div');
+        spine.className = "absolute inset-y-0 left-0 w-2 sm:w-2.5 rounded-l-[5px] pointer-events-none";
+        spine.style.background = "linear-gradient(to right, rgba(255,255,255,0.28) 0%, rgba(0,0,0,0.22) 35%, transparent 100%)";
+
+        card.appendChild(img);
+        card.appendChild(spine);
+
+        // Rating Star Badge at Bottom
+        if (topBook.rating) {
+          const ratingBadge = document.createElement('div');
+          ratingBadge.className = "absolute bottom-1 sm:bottom-1.5 left-1/2 -translate-x-1/2 px-1.5 sm:px-2 py-0.5 rounded-full bg-black/80 backdrop-blur-sm text-[10px] sm:text-xs font-bold text-white flex items-center gap-1 shadow-md border border-white/20 whitespace-nowrap pointer-events-none";
+          ratingBadge.innerHTML = `<span class="text-amber-400">★</span><span>${topBook.rating.toFixed(topBook.rating % 1 === 0 ? 1 : 2)}</span>`;
+          card.appendChild(ratingBadge);
+        }
+
+        // Multiple books count indicator
+        if (hasMultiple) {
+          const countBadge = document.createElement('div');
+          countBadge.className = "absolute top-1 right-1 px-1.5 py-0.5 rounded-full bg-neutral-900/80 text-[9px] font-bold text-white pointer-events-none";
+          countBadge.textContent = `+${books.length - 1}`;
+          card.appendChild(countBadge);
+        }
+
+        // Click interaction: Open Modal
+        card.onclick = () => openModal(topBook, day, data);
+
+        cell.appendChild(card);
+      } else {
+        // Blank day slot
+        const blank = document.createElement('div');
+        blank.className = "w-full h-full rounded-[5px] border border-neutral-300/30 dark:border-neutral-700/30 flex items-start justify-end p-1 text-[10px] font-mono text-neutral-600 dark:text-neutral-300";
+        blank.textContent = day;
+        cell.appendChild(blank);
+      }
+
+      grid.appendChild(cell);
+    }
+  }
+
+  // Modal handler
+  window.openModal = function(book, day, monthData) {
+    const modal = document.getElementById('book-modal');
+    document.getElementById('modal-cover').src = book.cover_url || '';
+    document.getElementById('modal-title').textContent = book.title || 'Untitled';
+    document.getElementById('modal-author').textContent = book.author ? `by ${book.author}` : 'Unknown Author';
+    
+    // Rating
+    const ratingCont = document.getElementById('modal-rating-container');
+    if (book.rating) {
+      ratingCont.style.display = 'flex';
+      document.getElementById('modal-rating-score').textContent = `${book.rating} / 5.0`;
+    } else {
+      ratingCont.style.display = 'none';
+    }
+
+    // Pages & Progress
+    document.getElementById('modal-pages').textContent = book.pages ? `${book.pages} pages` : '—';
+    document.getElementById('modal-progress').textContent = book.progress ? `${book.progress}%` : (book.date_finished ? '100% (Finished)' : 'In Progress');
+    document.getElementById('modal-date').textContent = `${monthData.month_name} ${day}, ${monthData.year}`;
+
+    // Notes
+    const notes = book.notes || [];
+    document.getElementById('modal-notes-count').textContent = notes.length;
+    const notesList = document.getElementById('modal-notes-list');
+    notesList.innerHTML = '';
+
+    if (notes.length > 0) {
+      notes.forEach(n => {
+        const item = document.createElement('div');
+        item.className = "p-2.5 rounded-xl bg-neutral-50 dark:bg-neutral-800/60 border border-neutral-200/60 dark:border-neutral-700/60 text-xs leading-relaxed space-y-1";
+        if (n.highlight) {
+          const q = document.createElement('blockquote');
+          q.className = "italic text-neutral-800 dark:text-neutral-200 border-l-2 border-primary-500 pl-2";
+          q.textContent = `"${n.highlight}"`;
+          item.appendChild(q);
+        }
+        if (n.note) {
+          const noteText = document.createElement('p');
+          noteText.className = "font-medium text-neutral-900 dark:text-neutral-100";
+          noteText.textContent = `Note: ${n.note}`;
+          item.appendChild(noteText);
+        }
+        if (n.date) {
+          const time = document.createElement('div');
+          time.className = "text-[10px] font-mono text-neutral-600 dark:text-neutral-300";
+          time.textContent = n.date;
+          item.appendChild(time);
+        }
+        notesList.appendChild(item);
+      });
+    } else {
+      notesList.innerHTML = '<p class="text-xs text-neutral-600 dark:text-neutral-300 italic">No annotations recorded for this title.</p>';
+    }
+
+    modal.classList.remove('opacity-0', 'pointer-events-none');
+    modal.querySelector('.transform').classList.remove('scale-95');
+    modal.querySelector('.transform').classList.add('scale-100');
+  };
+
+  window.closeModal = function() {
+    const modal = document.getElementById('book-modal');
+    modal.classList.add('opacity-0', 'pointer-events-none');
+    modal.querySelector('.transform').classList.remove('scale-100');
+    modal.querySelector('.transform').classList.add('scale-95');
+  };
+
+  window.printOrSavePoster = function() {
+    window.print();
+  };
+
+  // Keyboard escape
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeModal();
+  });
+
+  // Initial render with Reference October 2026 poster
+  renderCalendar(calendarData.inspiration);
+
+})();
+</script>
+
+<style>
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #calendar-poster, #calendar-poster * {
+    visibility: visible;
+  }
+  #calendar-poster {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    box-shadow: none;
+    border: none;
+  }
+}
+</style>
