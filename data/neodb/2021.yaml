@@ -5,6 +5,14 @@
   created_time: '2021-12-31T15:34:14Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.8
+  rating_count: 60
+  brief: '本剧由Sky和HBO联合制作，Olivia Colman和David Thewlis主演。Colman老公Ed Sinclair负责剧本，福田知盛担任导演。
+
+    改编自真实故事，讲述了Susan及Christopher Edwards二人独特的爱情故事。两人表面上是一对温文尔雅的普通英国夫妇，但当两具尸体在诺丁汉一所房子的后花园被发现时，他们成为了一项特别调查的焦点。
+
+    真实事件中，两人联手杀害了Susan的父母并埋在自家后院中，并一直冒领父母的退休金，超过10年才被揭发。'
+  external_url: https://movie.douban.com/subject/34923172/
 - uuid: 6CHAYtGkYQA2cnxWdJ70Cy
   title: 苏富比的早餐
   category: book
@@ -12,6 +20,12 @@
   created_time: '2021-12-29T01:07:39Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.0
+  rating_count: 9
+  brief: '●当你看到一件艺术品时，先想知道什么？苏富比高级拍卖师菲利普·胡克告诉你，任何人在观看一件艺术品时，常问的两个问题是：我喜欢它吗？这是谁的作品？而拍卖师则会再加上三个问题：它值多少钱？五到十年后它将值多少钱？如果人们看到它被挂在我家的墙上，他们会怎么看我？其实，现在很多人都会像拍卖师一样，直接关心艺术品的价格而非审美价值。
+
+    ●《苏富比的早餐》揭示了艺术品与金钱之间复杂且微妙的关系，用一个全新的视角窗口，展现了一个不一样的艺术世界。在本书中你能了解到：西方现代艺术史的发展轮廓；艺术品的普遍性价值规律；艺术品与金钱财富的相互纠缠；艺术家和艺术品世界的八卦趣闻。'
+  external_url: https://book.douban.com/subject/30306348/
 - uuid: 1h2YEvgcsaO0BXROi8XbHg
   title: 海のそこ
   category: book
@@ -19,6 +33,9 @@
   created_time: '2021-12-28T15:13:31Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.7
+  rating_count: 6
+  external_url: https://book.douban.com/subject/35275207/
 - uuid: 2LikAh11pfvImhik22MYcJ
   title: 憂鬱な朝 8
   category: book
@@ -26,6 +43,10 @@
   created_time: '2021-12-28T14:38:13Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 9.8
+  rating_count: 11
+  brief: 若き子爵と美貌の家令が紡ぐ、大人気のクラシカル・ロマン、ついに堂々の完結！！
+  external_url: https://book.douban.com/subject/30302240/
 - uuid: 4LpWDHYaCIxmOajQC4bYTG
   title: 極上獅子育成計画
   category: book
@@ -33,6 +54,8 @@
   created_time: '2021-12-28T14:33:45Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 1
+  external_url: https://book.douban.com/subject/35216378/
 - uuid: 4gGR7Yn0EOBn41bkE85VQz
   title: ダンジョン飯 11巻
   category: book
@@ -40,6 +63,12 @@
   created_time: '2021-12-28T14:16:48Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 10.0
+  rating_count: 5
+  brief: "お前の欲望、叶えてやろうか?\r\n伝説級のドラゴンを大量に召喚し、絶大な力を見せつける迷宮の主・シスル。\r\n仲間を失い、絶体絶命のライオスは、ありとあらゆる魔物の知識を総動員して\r\
+    \n最後の戦いに挑むがーー!?\r\n一方、悪魔を封印するため深層に潜るカナリア隊が\r\nライオス達のすぐ側まで迫っていた。\r\n人々の欲望渦巻く第11巻!\r\
+    \n著者描き下ろしの[モンスターよもやま話]も4ページ収録し、\r\n盛りだくさんの内容でお届けします。"
+  external_url: https://book.douban.com/subject/35553515/
 - uuid: 5U8VNSpvdEJYXMG4sWnCot
   title: ウィッチウォッチ 2
   category: book
@@ -47,13 +76,19 @@
   created_time: '2021-12-28T14:15:11Z'
   shelf_type: wishlist
   comment_text: ''
+  brief: 新たな予言により、“犬と雨滴”がニコに災いをもたらすと判明。モリヒトは、雨の日の護衛を強化する…。しかし、何も知らないニコとの外出中、犬の被り物をした謎の男に襲われる！　相手を警戒するモリヒトだったが、ニコとは面識があるようで…!?　さらに、ニコが何者かに魔法で連れ去られてしまう!!　ニコを狙う敵とは――!?
+  external_url: https://book.douban.com/subject/35543258/
 - uuid: 26Q4bmyE9hNzdkeY35nj4m
-  title: 钛
+  title: Titane
   category: movie
   cover_url: https://neodb.social/m/item/tmdb_movie/2026/04/21/d5a1a16c-7a00-4345-9b80-676c332f68da.jpg
   created_time: '2021-12-28T13:17:19Z'
   shelf_type: complete
   comment_text: 画面和概念如此炫酷，相比之下讨论的主题还真朴实...
+  rating_score: 6.5
+  rating_count: 624
+  brief: 故事发生在一座机场，海关检查人员发现了一个鼻青脸肿的年轻人。年轻人声称自己是十年前失踪的孩子Adrien Legrand。对于他的父亲文森特来说，这标志着漫长噩梦的终结，终于把儿子带回了家。与此同时，一系列可怕谋杀案的发生对该地区构成了巨大压力，而汽车展厅里的模特Alexia却具有目标受害者的所有特征。
+  external_url: https://movie.douban.com/subject/34820925/
 - uuid: 5tEEG9HIVQorkgTiLbhEVj
   title: Petrov's Flu
   category: movie
@@ -61,6 +96,10 @@
   created_time: '2021-12-27T01:41:11Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.6
+  rating_count: 109
+  brief: 2021 film directed by Kirill Serebrennikov
+  external_url: https://movie.douban.com/subject/33447881/
 - uuid: 1Pmnauz7Xwm3aBczZdnTou
   title: 梦瘾
   category: book
@@ -68,6 +107,32 @@
   created_time: '2021-12-25T16:42:44Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.4
+  rating_count: 16
+  brief: '医生开的处方，怎么会跟海洛因和死人扯上关系呢？
+
+    接受了最好的戒毒治疗怎么还戒不掉呢？
+
+    止痛药依赖怎么会让海洛因趁机进入主流社会？
+
+    橄榄球运动怎么成了通往阿片类药物成瘾的大门？
+
+    这一次，瘾君子几乎都是白人！
+
+    死于药物过量的人多过死于车祸的人！
+
+    服用止痛药在现代社会是家常便饭。对于非致瘾性止痛药的研究，美国药物依赖问题委员会1928年一成立便视为己任。然而，有医生认为“患者很少成瘾”，此言1980年代初经权威的《新英格兰医学杂志》发表，令医药界兴奋不已。
+
+    1996年，普渡制药推出新型止痛药奥施康定。公司开展大规模营销，不仅大做广告，还招募大量销售人员对医生采取盯人战术，送礼、支付度假费用，还出资赞助医学研讨会。而1999年疼痛被医疗认证机构定为第五大生命体征，以及官方报告称疼痛没有得到充分治疗，更是推波助澜。于是，处方开具无度，造成患者的药物依赖。
+
+    奥施康定效果神奇且有不同剂型，价格却过高，一些成瘾者便利用医保以及各州的法律差异获取药物，以贩养服，或者干脆改用毒品。
+
+    同期，怀着发财梦的墨西哥年轻人带着廉价且后劲大的黑焦油海洛因源源不断地涌入，他们以加州等地的拉美人社区为基地，以白人富人为目标，建立起隐蔽而强大的零售网，使得买毒品可以像点外卖一样方便。
+
+    就这样，毒品经由止痛药开辟的途径进入美国主流社会，这一次，瘾君子几乎都是白人。2000年、2006年，美国缉毒署两次开展行动打击黑焦油海洛因，但死于药物过量的人数仍然居高不下，甚至超过了车祸的死亡人数。
+
+    本书作者山姆•昆诺斯曾是《洛杉矶时报》墨西哥缉毒战报道组的记者，他从“蓝领之城”朴茨茅斯追踪到墨西哥小镇，采访了年轻毒贩、制药业人士、缉毒署特工、痛失子女的父母以及沉迷药物的中产阶级年轻人，以令人心碎的故事揭示了止痛药及毒品对于当代美国社会及其核心价值观的腐蚀。'
+  external_url: https://book.douban.com/subject/35627827/
 - uuid: 03HsRzlreEi72AtFBVXfTo
   title: Age of Ambition
   category: book
@@ -75,6 +140,23 @@
   created_time: '2021-12-25T06:03:14Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 3
+  brief: 'A young army captain who risked execution to swim from free-market Taiwan
+    to Communist China. A barber who made $150 million in the gambling dens of Macau.
+    The richest woman in China, a recycling tycoon known as the ''Wastepaper Queen''.
+    Age of Ambition describes some of the billion individual lives that make up China''s
+    story - one that unfolds on remote farms, in glittering mansions, and in the halls
+    of power of the world''s largest authoritarian regime. Together they describe
+    the defining clash taking place today: between the individual and the Communist
+    Party''s struggle to retain control. Here is a China infused with a sense of boundless
+    possibility and teeming romance. Yet it is also riven by contradictions. It is
+    the world''s largest buyer of Rolls Royces and Ferraris yet the word ''luxury''
+    is banned from billboards. It has more Christians than members of the Communist
+    Party. And why does a government that has lifted more people from poverty than
+    any other so strictly restrain freedom of expression? Based on years of research,
+    Age of Ambition is a stunning narrative that reveals China as we have never understood
+    it before.'
+  external_url: https://book.douban.com/subject/25891359/
 - uuid: 62ipR4Q7b702sOK9LJ8oJq
   title: Young Royals Season 1
   category: tv
@@ -82,6 +164,13 @@
   created_time: '2021-12-25T05:22:47Z'
   shelf_type: complete
   comment_text: 非常可爱，垂直入坑
+  rating_grade: 8
+  rating_score: 7.6
+  rating_count: 156
+  brief: After a video of Prince Wilhelm of Sweden fighting at a party is posted online,
+    he is given a script for an apology speech and learns that his parents have enrolled
+    him at Hillerska Boarding School, a prestigious boarding school in the country.
+  external_url: https://movie.douban.com/subject/35466957/
 - uuid: 4JxYixag83HGx1nppiNheQ
   title: Towako Omameda and Her Three Ex-husbands (My Dear Exes)
   category: tv
@@ -89,6 +178,18 @@
   created_time: '2021-12-25T05:19:47Z'
   shelf_type: complete
   comment_text: 和隔壁的短剧比起来，能感觉到这明显不是给我这个年龄段消费的影视作品
+  rating_score: 8.1
+  rating_count: 516
+  brief: '主角永久子是有着孩子，且刚上任建设公司白熊房屋社长。以东京奥涩谷为舞台，描述虽然可以一个人生活，但并不是想一个人生活的永久子被３个前夫折腾着并奋斗的故事。
+
+    松隆子饰演的主人公·大豆田永久子是结婚3次离婚3次的单身女性。冈田将生、角田晃广、松田龙平出演无法忘记大豆田永久子的3位前夫。4位个性丰富的实力派演员以东京·涩谷为舞台展开的本作品，是一部描写了大豆田永久子在3个前夫的纠缠下，每天奋斗的浪漫喜剧。
+
+    大豆田永久子的第一任丈夫是松田龙平饰演的田中八作(40岁)。他是位于东京涩谷的餐厅“オペレッタ”的老板兼服务员，和大豆田永久子生了一个女儿。这是松田龙平继《四重奏》之后，时隔4年再次与松隆子共演电视剧。这次挑战的是自动受女性欢迎，有时会被卷入麻烦的事情中，温柔的美男子角色。
+
+    第二任丈夫是角田饰演的时尚摄影师佐藤鹿太郎(45岁)。在业界很有名，技术也很好。我现在也很喜欢大豆田永久子，喜欢得不得了，就是她器量太小了。最近，角田不仅在搞笑方面活跃，在电视剧《半泽直树》(TBS系)中的演技也成为话题，在这部作品中，他将饰演一个普通却让人笑，让人恨不起来的可爱角色。
+
+    第三任丈夫是冈田饰演的精英律师中村慎森(31岁)。是由大豆田永久子担任社长的顾问律师。爱说大话、性格乖僻的人。口头禅是“要那个吗?”。在周围人眼里冷静又理性的慎森，为什么会和永远子结婚，为什么会离婚呢?在电影《三角窗外的黑夜》中担任主演等话题作品不断的冈田，甜美的面具，居高临下的目光，挑战性格乖僻的律师这个角色。'
+  external_url: https://movie.douban.com/subject/35365608/
 - uuid: 0e5pQhlKi3rFpBdUd8sle8
   title: Life's Punchline (短剧开始啦)
   category: tv
@@ -96,6 +197,12 @@
   created_time: '2021-12-25T05:16:44Z'
   shelf_type: complete
   comment_text: 有笑有泪，让人感慨，却又不失希望。不管是戏内还是戏外都是与我相仿的年龄，也确实拍出了同代年轻人面临的悲喜、选择。生活也许不易，理想也许难以实现，但身边有认可自身的朋友一起度过，就是有意义的青春。
+  rating_grade: 10
+  rating_score: 9.0
+  rating_count: 469
+  brief: 这部日剧讲述了不卖座的搞笑三人组合——“麦克白”的成员高岩春斗（菅田将晖饰）、朝吹瞬太（神木隆之介饰）、美浓轮润平（仲野太贺饰），和他们的粉丝——家庭餐厅店员的浜里穗子（有村架纯饰）及其妹妹䌷（古川琴音饰）的青春故事。他们曾经也有梦想，也有自己想要成为的“大人的自己”。
+    然而现实是，他们终究偏离了曾经梦想中的道路，过着“失败”人生。就是这样的五位年轻人，他们在生活中却逐渐发现正是由于这个“失败”，才得以与现在的人和事相遇，才得以找到了至今从未想过的“幸福”，才得以刻画出这样一曲绚烂的20代青春物语。
+  external_url: https://movie.douban.com/subject/35358556/
 - uuid: 4PsPsP3yAUf4mDgu6Gd9JZ
   title: It's a Sin (Miniseries)
   category: tv
@@ -103,6 +210,11 @@
   created_time: '2021-12-25T05:09:37Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.4
+  rating_count: 86
+  brief: With their lives tested as they grow up in the shadow of AIDS, they're determined
+    to live and love more fiercely than ever.
+  external_url: https://movie.douban.com/subject/34849039/
 - uuid: 2mFvSQSE1JpPw2X1hhwhtf
   title: The Cornered Mouse Yearns Cheese
   category: movie
@@ -110,6 +222,15 @@
   created_time: '2021-12-25T05:07:43Z'
   shelf_type: complete
   comment_text: 哎漫画里最喜欢的戏剧冲突最强的一幕被淡化了，整体拍得普普通通不温不火。
+  rating_score: 6.9
+  rating_count: 205
+  brief: 'Due to his indecise nature, Kyoichi, an advertising company employee, repeatedly
+    cheats on his wife. One day, he meets Wataru, an old classmate from university.
+    Wataru reveals that Kyoichi''s wife hired him to investigate whether Kyoichi is
+    having an affair. Wataru, who has liked Kyoichi for the past 7 years, takes advantage
+    of the situation and blackmails the salaryman: if he accepts to have a sexual
+    relationship with him, he won''t tell his wife about his infidelity.'
+  external_url: https://movie.douban.com/subject/30443686/
 - uuid: 3DNDYVUZMMO3QQa2GaEvp8
   title: War and Peace
   category: movie
@@ -117,6 +238,12 @@
   created_time: '2021-12-24T16:16:18Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 6.8
+  rating_count: 41
+  brief: The love story of young Countess Natasha Rostova and Count Pierre Bezukhov
+    is interwoven with the Great Patriotic War of 1812 against Napoleon's invading
+    army.
+  external_url: https://movie.douban.com/subject/1297759/
 - uuid: 5z0n4HBMv26rCLKby4Xvar
   title: JoJo's Bizarre Adventure (JoJo’s Bizarre Adventure STONE OCEAN)
   category: tv
@@ -124,6 +251,11 @@
   created_time: '2021-12-23T15:28:43.504Z'
   shelf_type: progress
   comment_text: ''
+  rating_score: 9.0
+  rating_count: 428
+  brief: 2011 年，美国佛罗里达州。空条徐伦和她的爱人开车时发生了意外，她掉进了一个陷阱，被判在最高戒备的国家监狱绿海豚街监狱（又名“水族馆”）服刑 15
+    年。在绝望的边缘，她从父亲那里收到了一个吊坠，唤醒了她内心深处的神秘力量。“这个世界上有比死亡更可怕的事情，而在这座监狱里发生的事情绝对是其中之一。”出现在徐伦面前的神秘男孩向她传达了这条信息，令人费解的事件接连发生，父亲探监时告诉了她这一可怕的真相，以及“迪奥”这个名字……徐伦最终能否走出这座被称为监狱的石之海？最终对决拉开帷幕，乔斯达家族和迪奥长达百年的宿命对决即将结束！！
+  external_url: https://movie.douban.com/subject/34605404/
 - uuid: 0lANlxtbXt89hUvGerqAdM
   title: 烈火浇愁
   category: tv
@@ -131,6 +263,9 @@
   created_time: '2021-12-23T15:26:30.831Z'
   shelf_type: complete
   comment_text: 合格的国漫，事实证明把故事节奏把握好是动画甚至一切影视作品的重中之重。
+  rating_grade: 8
+  rating_count: 3
+  brief: 在一个架空世界里，有一小群秘密存在着的“特殊能力者”。他们不会在普通人面前暴露自己，并通过一个自治组织——异控中心，对各种特能造成的非自然事件进行管理，维护社会秩序。然而随着时间流逝，这些特殊能力者之间也出现了立场分化。有人想要守护和平维持平衡，有人想利用特能攫取私利。矛盾，一触即发。
 - uuid: 0tcJUwfowJrU0KExn1zlJh
   title: Humankind
   category: game
@@ -138,6 +273,18 @@
   created_time: '2021-12-22T05:45:09Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.2
+  rating_count: 10
+  brief: "你会如何缔造HUMANKIND的未来\r\nHUMANKIND 是 Amplitude Studios 出品的诚意巨作。在这款历史题材回合制大战略游戏中，你将重新谱写全人类的发展叙事，融合各种文化、历史和价值观，打造与你一样独特的文明。\r\
+    \n数以万计的文明\r\n\r\n融合从青铜时代到现代的 60 种历史文化，创造属于你的文明。 \r\n以古埃及文明开始，发展成罗马帝国、高棉帝国或维京民族。\r\
+    \n每种文化都拥有其独特的游戏玩法和加成效果，为你带来接近无限种发展可能性。\r\n\r\n你会打造怎样的文明呢？\r\n流芳百世还是遗臭万年\r\n\r\n\
+    过程比结果更重要。名声是种新的统合胜利条件。 \r\n你所取得的每一个非凡成就，你所做出的每一个道德选择，你所赢得的每一场战争，都会建立你的名声并对世界留下深刻的影响。名声最高的玩家可赢得游戏。\
+    \ \r\n\r\n你会在世界上留下最浓墨重彩的一笔吗？\r\n超越历史，创造属于你的故事\r\n\r\n面对真正的历史事件，带领著名的历史人物，做出伟大的科学发现。\r\
+    \n探索世界各地的自然奇观，或建造人类历史上最巧夺天工的建筑。\r\n所有游戏元素都富有历史真实性。融合不同元素，打造你理念中的世界。\r\n\r\n你会如何改变\
+    \ HUMANKIND 的发展进程呢？\r\n策略性世界\r\n\r\n通过使用城市建设和策略性战斗，掌握各种不同的地形，尽情表现你的战略技巧。 \r\n\
+    通过贸易和巧妙的外交策略，比其他文明领先一步。\r\n召集你的盟友，将史诗级战争发展成八名玩家共同参与的全面世界大战！ \r\n\r\n你会策划怎样的战略呢？\r\
+    \n\r\n这些还只是你将可以在 HUMANKIND 中体验的部分精彩内容。\r\n更多详情即将公布！"
+  external_url: https://www.douban.com/game/34808598/
 - uuid: 7HkSg5bMC0flUK6ulE4tkp
   title: 佛兰德镜子
   category: book
@@ -145,6 +292,24 @@
   created_time: '2021-12-21T05:34:47Z'
   shelf_type: complete
   comment_text: ''
+  rating_score: 7.9
+  rating_count: 52
+  brief: '◎ 编辑推荐
+
+    ★ 一本极具名著气质的原创小说，独特的语言质感、异国的文化背景，造就了这本超越国界的小说，充分显示“新海外汉语写作”的多种可能性。
+
+    ★ 在这个层层镶套的故事盒子里，时间交错，形象重叠，情节穿插，人事物互 为镜像，为历史打开了一个个裂隙。
+
+    ★ 宗教与历史、自由与权威、梦境与现实、友情与牺牲交叠出现在同一片土地上，作者用叙事的力量完美地诠释了超越时空的信念、友爱和命运的种种。
+
+    ◎ 内容简介
+
+    1940年5月10日，纳粹德国入侵比利时，8月31日，列日-奥斯坦德的夜车发车。在火车上，一位携带中世纪油画的乘客遇到了一位历史学家，两人的交谈逐渐脱离现实时间，打开一个个遥远的故事：远征新大陆的堂·迪亚戈，命名为“红”的修道院，一颗无处安放的心，《信经》形成时期的爱情，分不清梦境与现实的佛兰德画家……
+
+    故事在对话中展开，在对话中层层镶套，犹如无穷镜像，映现历史的深渊与爱的核心。
+
+    “友谊不仅诞生在熟悉的人之间，人们完全可以凭借对遥远之人的仰慕，建立坚实的激情；不必区分友情与爱情，因为友谊是从爱这个词派生而来……”'
+  external_url: https://book.douban.com/subject/34782362/
 - uuid: 1Ng4JgHr13ZzPR9vBzkJ0h
   title: 深时之旅
   category: book
@@ -152,6 +317,11 @@
   created_time: '2021-12-21T02:44:04Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.6
+  rating_count: 29
+  brief: “深时”是地质时间概念，是地下世界的计时单位。在萨米族传说中，地下世界像是人世的颠倒镜像，地面就是镜面，“生者直立，而逝者行走时上下颠倒，二者的脚彼此接触”。本书讲述的是黑暗之旅，是对地下世界的求知之行。从中石器
+    时代藏骸所、深海实验室、森林菌根网络，到双生地下城、地下无星河、战时万人冢，再到洞穴岩壁、冰臼、核废料处置库… 我见到了一些希望自己永远铭记之物，也见到了一些宁愿从未目睹之事。我们脚下的世界，不只安顿着黑暗和死亡，也珍藏着隐秘的人性、漫长的文明。
+  external_url: https://book.douban.com/subject/35508620/
 - uuid: 5CHamzgx5vFy2nWApbLMo0
   title: 微积分的力量
   category: book
@@ -159,6 +329,14 @@
   created_time: '2021-12-21T02:43:37Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.7
+  rating_count: 14
+  brief: '微积分是人类历史上的伟大思想成就之一，也是数学领域不可或缺的一个重要分支。除此之外，我们更应该关注的事实是：如果没有微积分，人类就不可能发明电视、微波炉、移动电话、GPS、激光视力矫正手术、孕妇超声检查，也不可能发现冥王星、破解人类基因组、治疗艾滋病，以及弄明白如何把5
+    000首歌曲装进口袋里。 在人类文明进程中的这些具有里程碑意义的发明和发现背后，微积分究竟扮演了什么样的角色？围绕曲线之谜、运动之谜和变化之谜，毕达哥拉斯、阿基米德、伽利略、开普勒、牛顿、莱布尼茨、爱因斯坦、薛定谔等如何用微积分的“钥匙”打开了宇宙奥秘之“锁”？这些谜题的解决方案对人类文明的进程和我们的日常生活又产生了什么样的深远影响？
+
+    在《微积分的力量》书中，应用数学家兼“导游”斯托加茨将用一种“讲故事”和“看展览”的方式为你逐一揭晓答案。“我们不必为了理解微积分的重要性而学习如何做运算，就像我们不必为了享用美食而学习如何做佳肴一样。我将借助图片、隐喻和趣闻逸事等，尝试解释你们需要了解的关于微积分的知识。我也会给你们介绍有史以来颇为精致的一些方程和证明，就像我们在参观画展的时候不会错过其中的代表作一样。”
+    在高中和大学时期，尽管我们中的许多人都对这门课程退避三舍，但斯托加茨用一种新颖独特和接地气儿的方式给我们讲述了微积分的历史。相信在读完《微积分的力量》后，我们都会对微积分有更加立体生动的认知，就像欣赏名画、名曲那样发现微积分之美。'
+  external_url: https://book.douban.com/subject/35292688/
 - uuid: 4JTsqx7DVxdLCofpBu6264
   title: 死亡赋格
   category: book
@@ -166,6 +344,24 @@
   created_time: '2021-12-21T02:42:21Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.3
+  rating_count: 63
+  brief: '【看点介绍】
+
+    ※最伟大的现代主义抒情诗人之一，里尔克之后最伟大的德语诗人
+
+    痛饮虚空之物  跨越沉默之河  锻写血滴般的诗歌
+
+    ※著名诗人、翻译家黄灿然译本
+
+    呈现一位“语言来自死亡的王国”的诗人
+
+    【内容简介】
+
+    保罗•策兰是二十世纪下半叶以来最具影响力的德语诗人。策兰的父母丧生于纳粹集中营，本人则历经磨难，在流亡中背负着沉重的记忆进行写作。策兰的诗深受法国超现实主义影响，充斥着奇崛的意象，主题则刻上了深沉且强烈的情感印记，以艰涩的语言和精妙的结构编织韵律感。他用诗歌为所有文学打开了在面对巨大丧失时坚持说话的可能性。
+
+    本书收录了黄灿然精选的策兰178首经典诗作，呈现了不同时期的策兰诗歌的面貌。'
+  external_url: https://book.douban.com/subject/35200649/
 - uuid: 5q1Kby4cvPX6m1aL2oMrJ2
   title: 银河帝国：帝国三部曲
   category: book
@@ -173,6 +369,12 @@
   created_time: '2021-12-20T13:00:33Z'
   shelf_type: complete
   comment_text: Mind blowing
+  rating_score: 8.8
+  rating_count: 13
+  brief: '在机器人的帮助下，人类迅速掌握了改造外星球的技术，开启了恢弘的星际殖民运动；人类在银河系如蝗虫般繁衍扩张，带着他们永不磨灭的愚昧与智慧、贪婪与良知，登上了一个个荒凉的星球，并将银河系卷入漫长的星际战国时代，直至整个银河被统一，一个统治超过2500万个住人行星、疆域横跨十万光年、总计数兆亿人口的庞大帝国崛起——银河帝国。
+
+    “帝国三部曲”系列中的三个故事，分别发生在银河帝国建立早期、中期和晚期，每个故事中，主人公都经历了一场高潮迭起的太空冒险。阿西莫夫本来并未刻意将这三个小说写成三部曲，但在他重新打造“银河帝国”，决心统一“基地系列”和“机器人系列”的时候，是“帝国三部曲”帮助了他统一了自己的科幻小说世界，开创了银河帝国两万年的历史。'
+  external_url: https://book.douban.com/subject/26389898/
 - uuid: 5WWOogExUjuWlmlOH4pVqH
   title: 源自尘埃的世界
   category: book
@@ -180,6 +382,13 @@
   created_time: '2021-12-16T03:57:44Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 1
+  brief: '元素周期表中的那些方格包含了不少惊人的事实。这些元素讲述的故事，给化学、地质学、生物学甚至历史赋予了隐藏的秩序。
+
+    本•麦克法兰在《源自尘埃的世界》中追溯了数十亿年的进化史，以元素的数学作为开头，以人类的发展作为结尾。在这个故事中，元素周期表可以帮助我们看到新事物。世界就像是建立在地质学基础上的舞台。流水不断浸蚀山脉中的岩石，将矿物质转移进化学，并为远古生命提供化学护盾。在这种环境下，一系列化学规则不断提升生物的复杂性。随着细胞构成生物和生态系统，五颜六色的分子捕获了太阳的能量，并释放氧气。氧气是一个关键因素，它改变了世界，并使元素周期表中的一些元素按照可预测的顺序不断被生命利用。这些事件在版画家加拉•本特和医学插画家玛丽•安德森创作的40幅原创插图中得以生动体现。
+
+    本书适合那些对科学故事感兴趣的读者。岩石、元素和生命是这个故事的主角，将地质变迁、化学变化和生物演化交织在一起。麦克法兰将科学和艺术有机地结合起来，展示了历史、绘画、音乐、文学和化学的灵感共性。无论您的科学背景是什么，您都能在本书中找到一个新的视角，以此来思考这个古老的世界是如何形成的。'
+  external_url: https://book.douban.com/subject/35083517/
 - uuid: 6ODDg1LCSj1ILYat3MFDN8
   title: 行到水穷处
   category: book
@@ -187,6 +396,25 @@
   created_time: '2021-12-13T01:20:27Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 1
+  brief: '【编辑推荐】
+
+    “马尔克斯的伯乐”——萨拉梅亚的小说首次译成中文出版
+
+    拉丁美洲首部乔伊斯风格之作
+
+    在旅行中，丰富感官的体验，安放孤独的灵魂
+
+    【评论】
+
+    萨拉梅亚的目标只有一个：时不我待地推动哥伦比亚的文学和艺术与世界接轨……他常说，好的对立面不是坏，而是平庸；换言之，判断 一个作者是不是勇敢，是要看他敢于打破什么，而不是发表什么。——加西亚·马尔克斯
+
+    身体、感觉和眼界是现代哲学永恒的话题，令人难以置信的是，早在1932年，萨拉梅亚便在这部自传体的瓜希拉之旅中赋予了主人公这样的高度……直到今天，它依然是哥伦比亚文学中独一无二、无法归类的存在。——爱德华多•门多萨
+
+    【内容简介】
+
+    本书为作家的自传体小说。十七岁的少年“我”，出于对现代都市生活的厌倦，决定离开繁华的波哥大，沿着哥伦比亚的海岸线，乘船“逃往”瓜希拉。在四年的时间里，“我”见到了美丽、神秘又极具野性的风景，遇到了不同肤色、不同职业、性格各异的男男女女，通过敏感的触觉、味觉、视觉、听觉和嗅觉，一刻不停地丰富着对身体和生命的体验，思索生与死、爱与恨、善与恶的真谛。'
+  external_url: https://book.douban.com/subject/35142837/
 - uuid: 5mL8RoLvZR4oXJUxeN5y1A
   title: When We Cease to Understand the World
   category: book
@@ -194,6 +422,25 @@
   created_time: '2021-12-11T10:41:14Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 6.5
+  rating_count: 6
+  brief: 'Albert Einstein opens a letter sent to him from the Eastern Front of World
+    War I. Inside, he finds the first exact solution to the equations of general relativity,
+    unaware that it contains a monster that could destroy his life''s work.
+
+    The great mathematician Alexander Grothendieck tunnels so deeply into abstraction
+    that he tries to cut all ties with the world, terrified of the horror his discoveries
+    might cause.
+
+    Erwin Schroedinger and Werner Heisenberg battle over the soul of physics after
+    creating two equivalent yet opposed versions of quantum mechanics. Their fight
+    will tear the very fabric of reality, revealing a world stranger than they could
+    have ever imagined.
+
+    Using extraordinary, epoch-defining moments from the history of science, Benjamin
+    Labatut plunges us into exhilarating territory between fact and fiction, progress
+    and destruction, genius and madness.'
+  external_url: https://book.douban.com/subject/35152319/
 - uuid: 3yvYxGbYyRIMkfmRl0oTZZ
   title: Ramy Season 1
   category: tv
@@ -201,6 +448,10 @@
   created_time: '2021-12-10T01:48:12Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.4
+  rating_count: 29
+  brief: 剧中第一代埃及裔美籍穆斯林Ramy（Ramy Youssef饰）在政治分歧的新泽西作灵性旅程。在这埃及社区中分别有认为生活是道德考验的一群人，以及认为生活没有后果的千禧一代。
+  external_url: https://movie.douban.com/subject/30211742/
 - uuid: 3cvSNCuRadpvDZc4eBRxAb
   title: Le Tombeau De Couperin / Miroirs / Menuet Antique / Pavane
   category: music
@@ -208,6 +459,7 @@
   created_time: '2021-12-08T13:31:43Z'
   shelf_type: wishlist
   comment_text: ''
+  external_url: https://music.douban.com/subject/4709163/
 - uuid: 6ZKDf6szuaiuWE8Z3UMLk8
   title: 浮世绘女儿
   category: book
@@ -215,6 +467,19 @@
   created_time: '2021-12-05T17:29:50Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.0
+  rating_count: 21
+  brief: "\U0001F30A【编辑推荐】\n★\t直木赏得主朝井真果 时代小说代表作 首度绝赞引进！日本迷人俳优 宫崎葵 · 松田龙平 联袂主演同名日剧\n\
+    本作2016年获中山义秀文学奖，2017年NHK改编成日剧，豆瓣8.6高分。\n日本时代小说以历史时代为背景，多以传奇卓越人物为主角，耳熟能详的作家有司马辽太郎、藤泽周平、吉川英治等，同时他们也多擅写历史中的男性角色。而本作作者朝井真果堪称“时代小说女王”，从出道起就致力于时代小说的写作，她以独特细腻的视角描写历史中一贯被忽略的女性人物，斩获日本各类文学奖项：“小说现代长篇新人赏奖励赏”“直木赏”“织田作之助赏”“司马辽太郎赏”“舟桥圣一文学赏”“中央公论文艺赏”“大阪文化赏”“本屋选时代小说大赏”\
+    \ “中山义秀文学赏”等。\n提到浮世绘，就避不开大名鼎鼎的《神奈川冲浪里》，这正是由江户时代的浮世绘大师葛饰北斋所作。而鲜为人知的是，在这位浮世绘大师盛名光芒的背后，还有一位江户时代的女性浮世绘师的身影。她就是葛饰北斋的三女儿——葛饰应为。她天真倔强，不畏独行，浮生绘梦；她为画痴狂，梦想成为超越父亲葛饰北斋的绘师……\n\
+    ★\t“光之浮世绘师”葛饰应为一笔入魂、一生悬命：她是浮世绘巨匠葛饰北斋之女，更是时代困局中以艺术劈开命运的坚韧女性\n“我要把人生在世刹那的如火如荼，都托付给光亮与暗影。”\n\
+    在葛饰应为的绘画生涯中，她留下的个人作品极为有限，却被后世尊称为“光之浮世绘师”。在她的肉笔画（直接在纸或绢上手绘彩图）作品里，融入了强烈明暗对比、细节刻画等西洋技法，对光影的精准把握堪称一绝。\n\
+    ★\t江户风情×浮世艺术×创作者群像：在时代局限中如何造就自我？以生命烈焰燃尽梦想，照亮被历史遮蔽的女性之名\n《浮世绘女儿》展现了江户时代女性创作者长期被压抑的处境和为之付出的努力。葛饰应为对画画，从来都是抱着“仅有一次的此生，不如燃烧殆尽。踏上窄至无人能走的道路，绝不回头！”的心情。\n\
+    因时代小说的特点，本书字里行间充分流露出江户时代的风情风俗，以及当时环境下不同性别、身份、社会阶层的创作者遭遇的不同困境，记录下浮世艺术中的人物浮沉与时代价值。\n\
+    ★\t封面匠心设计：撕开时代束缚的坚韧之手，应为浮世绘作品首次授权\n葛饰应为代表作《夜樱美人图》得到日本美术馆首次授权，设计师汐和巧妙设计把葛饰应为的作品与封面结合。正封是劈开时代束缚，一只握着笔的手、一颗只想画画的心；内封则是通过挣扎与努力，在历史长河中留下的最美光影作品《夜樱美人图》。内文使用瑞典轻型纸，手感熨帖、细腻护眼。\n\
+    *\n\U0001F58C【内容简介】\n“除了画笔，我什么也不想拿。”\n于时代小说的波澜壮阔背景下，刻画女性意识的觉醒，写尽困在时代局限里的女性艺术家的梦想与执着，命运与自我，爱与愁。\n\
+    本书以赫赫有名的日本浮世绘画家葛饰北斋的三女儿葛饰应为为主角。应为是一位悖离传统、我行我素，对自己理想一往无前的女性。即使经历离婚归家、情人英年早逝、至亲离去、旁人误解等人事艰难，都不曾动摇过她坚定的信心——要成为一位超越父亲的画家，倾其一生追随艺术，寻找绘画中的光影色彩之路。"
+  external_url: https://book.douban.com/subject/35479659/
 - uuid: 6MF9WK4KWW7Ir0ooCK67IF
   title: 近代中国的催眠术与大众科学
   category: book
@@ -222,6 +487,36 @@
   created_time: '2021-12-05T16:12:33Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.3
+  rating_count: 9
+  brief: '缓解病痛、戒断烟瘾、感化罪犯、特务侦查……百年前，催眠术曾席卷中国上下，被广泛运用于军事、医疗、科技、实业、教育、政治等各领域，不仅是供人娱乐的奇观，还被赋予更多时代任务。
+
+    在这个世纪转换的动荡年代，西方催眠术经由日本传入中国并在各个阶层传播开来，师生、警察、军人、商人、职员、心理专家等各色人物积极实践，主动参与催眠知识的建构，学院与民间的声音相互竞逐，呈现对“科学”的多元解释，也形塑了当时的科学文化氛围。作者指出，时人对催眠术的理解与实践，在一定程度上为之后华人社会的心理学、精神医学等领域的发展，提供了历史、语言、制度和知识的准备；同时，在晚清救亡图存的背景下，国人通过催眠术形塑自我，想象符合时代所需的理想新人。
+
+    编辑推荐：
+
+    ★清末民初席卷全国的催眠术实验，究竟是蛊惑人心的“异端邪说”，还是来自西洋的“精神科学”？
+
+    ★展现一代人对精神世界与科学新知的另类探索。启蒙理性之外，国人也通过“无意识”的心理体验来形塑现代自我。
+
+    ★打破精英与大众的边界，改变传统科学史的精英视角，“普通人”不仅是科学知识的接受者，也是参与者与塑造者。
+
+    ★打破科学与玄学的边界，揭示“科学”概念变动不居的意涵及其在不同层面的流通途径。
+
+    评论推荐：
+
+    本书让我们看到在五四的“觉醒”话语之外，“无意识”的心理体验同样开启人们对自我和身体的全新理解，提供了现代性的另一个维度。
+
+    ——香港中文大学荣休讲座教授 李欧梵
+
+    这本书从一个全球史的观点考察催眠术由西方经日本传入中国的知识流动，以及催眠术在中国社会所发生的各种变化，将近代中国催眠术放在中西、古今交织的历史脉络之中来观察其多元之意涵……邦彦展示了与主旋律并存的多彩缤纷的催眠世界。我认为这一本书揭露了一部分催眠术的面纱，又引导我们再进一步思索沉吟，去探讨更为广阔而未知的世界。我相信许多读者会和我一样在捧读之下立刻觉得爱不释手。
+
+    —— “中央研究院”近代史研究所特聘研究员 黄克武
+
+    该书向我们展示了科学与玄学并不见得是截然对立的两极，大众科学也不只是科学的普及和通俗化那么简单，还意味着大众也是科学的参与者、实践者以及科学的社会文化属性的赋予者。不仅如此，该书还让我们看到了中国科学史叙事中罕见的“普通人”，及在近代中国语境中“大众”和“科学”概念的变动不居和独特意味。
+
+    ——南开大学历史学院院长 余新忠'
+  external_url: https://book.douban.com/subject/35672038/
 - uuid: 6HDnTZWOlmdjT1yF3pgozb
   title: 苏联解体亲历记
   category: book
@@ -229,6 +524,10 @@
   created_time: '2021-12-02T15:23:00Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.9
+  rating_count: 9
+  brief: 《苏联解体亲历记》的作者小杰克·F. 马特洛克作为美国驻苏大使，目击了苏联解体的历史过程。他在苏联11年，对苏联问题了解得透彻而明晰。
+  external_url: https://book.douban.com/subject/30246943/
 - uuid: 0SDXqlIbmhOuHO422HRvhB
   title: 桶川跟踪狂杀人事件
   category: book
@@ -236,13 +535,72 @@
   created_time: '2021-12-02T13:26:36Z'
   shelf_type: complete
   comment_text: ''
+  rating_score: 8.9
+  rating_count: 335
+  brief: "推动反跟踪骚扰法案出台的凶杀案件！\n是谁杀害了一个女孩三次？\n调查记者全程追踪，直击日本官僚体制的结构性罪恶\n日本纪实文学金字塔尖之作，日本记者会议大奖作品\n\
+    ◎编辑推荐\n“我的女儿被杀害了三次。”\n第一次是罪犯，\n第二次是怠于调查的警方，\n第三次是伤害她名誉的媒体。\n前男友跟踪骚扰、买凶杀害 + 警方坐视不理\
+    \ + 媒体污名化报道，无辜的受害人被一次次推向深渊。\n遭遇骚扰和暴力、受到死亡威胁的女性，保留证据，奋力求救，为何无人听见？\n饱受白眼的“三流”记者，为何挺身而出，站在公权力的对立面，揭露警方的一个又一个谎言？\n\
+    ■\t调查记者清水洁全程追踪，秉持“人”的良心而报道，传递受害人的真实声音。先于警方找到实行犯，揭露警察与官方媒体的罔顾事实、操纵舆论的“共犯”结构。\n\
+    ■\t十幅照片还原侦破过程，直击逮捕现场。\n■\t本作“日本记者会议（JCJ）大奖”“编辑选择杂志报道奖”，被誉为  “记者的教科书”“日本纪实文学的金字塔”。\n\
+    ■\t此案推动了日本《跟踪骚扰行为规范法》出台。\n◎内容简介\n一九九九年十月二十六日，年轻女子猪野诗织在日本埼玉县JR桶川站前遭人持刀刺死。\n受害者生前因长期受到跟踪骚扰而多次向警方报案，警方却未予重视，最终没能阻止悲剧的发生。记者清水洁在调查这一事件的过程中，依从受害者生前留下的“遗言”的引导，多方走访查证，在警方轻视线索、调查不力的情况下，以记者的身份找到了实行犯，进而揭露了警方对受害者生前报案的漠视、敷衍，以及案发后试图抹黑受害者、掩盖渎职事实的行为。\n\
+    此案引发强烈的社会反响，推动了日本《跟踪骚扰行为规范法》的出台。\n本书是该事件的全记录。\n◎媒体评论\n此书除了让我们重新审视公权力的体制内在、媒体载舟覆舟的能力，也揭示了这样的意义：每个人都可能是促成社会之恶的原因，但每个人也都可以有所选择、选择自己不去构成社会之恶，甚至可以交付一己之力成就善的一部分。\n\
+    ——2019台湾OPENBOOK年度好书推荐语\n清水先生是一位著名的记者，曾采访报道过“桶川跟踪狂杀人事件”“足利事件”等大案，放出过许多推翻警方与检方调查结论的独家特写。\n\
+    ——伊藤诗织在《黑箱》中评价清水洁\n用这种方式，清水洁在调查上面把警方绝对不愿意别人知道的内幕给揭露出来，当然他绝对来不及救回被害者，但他尽到了作为一个调查记者最重要的责任，他不放弃把警方不愿意被大众知道的事实给揭露出来。这本书值得大家看一下，想一下。\n\
+    ——《杨照读书》\n为了回应被害者的「遗言」而开始活动的清水记者，带着甚至是「愚直」的执念，最终将犯人和警察双方逼迫得走投无路，真的很精彩。我认为这才是记者的精神，这就是正义。我不常使用“感动”、“正义”等词语（而我这次使用了），所以我关于这部著作的感想，应该可以得到大家的信任。\n\
+    ——明治大学法科大学院教授 瀬木比吕志"
+  external_url: https://book.douban.com/subject/35094680/
 - uuid: 2KcW8qWIspmLusqy4WOUDt
-  title: 十字军之王3
+  title: Crusader Kings III
   category: game
   cover_url: https://neodb.social/m/item/doubangame/2024/07/16/85afd446-dafe-46cd-9baa-70c97738abf4.jpg
   created_time: '2021-11-26T08:19:11Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.3
+  rating_count: 30
+  brief: " Chapter III available now!     \n \n  Starter Edition     \n \n  About\
+    \ the Game    \n \n Your legacy awaits. Choose your noble house and lead your\
+    \ dynasty to greatness in a Middle Ages epic that spans generations. War is but\
+    \ one of many tools to establish your reign, as real strategy requires expert\
+    \ diplomatic skill, mastery of your realm, and true  cunning .  Crusader Kings\
+    \ III  continues the popular series made by Paradox Development Studio, featuring\
+    \ the widely acclaimed marriage of immersive grand strategy and deep, dramatic\
+    \ medieval roleplaying. \n \n  \n \n  \n      Take command of your house and expand\
+    \ your dynasty through a meticulously researched Middle Ages. Begin in 867 or\
+    \ 1066 and claim lands, titles, and vassals to secure a realm worthy of your royal\
+    \ blood. Your death is only a footnote as your lineage continues with new playable\
+    \ heirs, either planned… or not. \n    Discover a sprawling simulated world teeming\
+    \ with peasants and knights, courtiers, spies, knaves and jesters, and secret\
+    \ love affairs. An extensive cast of historical characters can be romanced, betrayed,\
+    \ executed, or subtly influenced.  \n    Explore a vast medieval map stretching\
+    \ from the snowswept Nordic lands to the Horn of Africa, and the British Isles\
+    \ in the west to the exotic riches of Burma in the east. Claim, conquer, and rule\
+    \ thousands of unique counties, duchies, kingdoms, and empires.   \n \n \n  \n\
+    \ \n  \n    Each character is larger than life, with traits and lifestyle choices\
+    \ determining their actions and schemes. Prompt fear and dread as you rule with\
+    \ an iron fist, or inspire your subjects with magnanimous deeds. Genetics can\
+    \ be passed along to your children, be it the gift of genius or crippling stupidity.\
+    \ \n    Groom your heir with the appropriate guardians or educate them yourself.\
+    \ If found wanting, marry them off or despatch them through other means. \n  \
+    \  Customize your ruler and noble house, from appearance to attributes, and create\
+    \ a monarch worthy of all their inherited virtues and vices.  \n \n \n  \n \n\
+    \  \n    Govern an ever-evolving realm and grant titles to whom you see fit -\
+    \ or usurp your liege to claim their crown as your own. Be wary of rivals, from\
+    \ restless serfs to revengeful concubines. \n    The shadows stir frequently,\
+    \ and danger lurks around every darkened corner. Recruit agents and other unsavory\
+    \ elements to undermine, blackmail, or murder those who stand in your path. Or\
+    \ be inspired by the bard and ballad, and seduce your way to power and influence.\n\
+    \    Blood will flow. Assemble men-at-arms units and powerful knights. Manage\
+    \ your battlefield tactics and armies. Raid and plunder nearby lands or hire mercenaries\
+    \ and Holy Orders for your major conflicts.   \n \n \n  \n \n  \n    Be a pious\
+    \ king to invite the religious powers to your side, or design your own faith as\
+    \ you battle between everlasting fame or eternal damnation.\n    Bring novel innovations\
+    \ to your culture and construct mighty castles and bastions to increase the wealth,\
+    \ prestige, and security of your realm. \n    The paths to follow are limitless:\
+    \ experience thousands of dynamic events and life-altering decisions tailored\
+    \ to each and every conceivable situation and character. There are countless ways\
+    \ of securing and keeping your place in the history books.   "
+  external_url: https://www.douban.com/game/34864364/
 - uuid: 7mLKD6EgGmrP4sIhuPrBre
   title: SOMA
   category: game
@@ -250,6 +608,23 @@
   created_time: '2021-11-25T14:12:13Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.1
+  rating_count: 14
+  brief: "SOMA is a sci-fi horror game from Frictional Games, the creators of Amnesia:\
+    \ The Dark Descent. It is an unsettling story about identity, consciousness, and\
+    \ what it means to be human.\n \n\n \nThe radio is dead, food is running out,\
+    \ and the machines have started to think they are people. Underwater facility\
+    \ PATHOS-II has suffered an intolerable isolation and we’re going to have to make\
+    \ some tough decisions. What can be done? What makes sense? What is left to fight\
+    \ for?\n \n\n \nEnter the world of SOMA and face horrors buried deep beneath the\
+    \ ocean waves. Delve through locked terminals and secret documents to uncover\
+    \ the truth behind the chaos. Seek out the last remaining inhabitants and take\
+    \ part in the events that will ultimately shape the fate of the station. But be\
+    \ careful, danger lurks in every corner: corrupted humans, twisted creatures,\
+    \ insane robots, and even an inscrutable omnipresent A.I.\n \nYou will need to\
+    \ figure out how to deal with each one of them. Just remember there’s no fighting\
+    \ back, either you outsmart your enemies or you get ready to run."
+  external_url: https://www.douban.com/game/26426294/
 - uuid: 4t4l17exdJJT4zGWTuxQTw
   title: Summer Time Rendering
   category: tv
@@ -257,6 +632,28 @@
   created_time: '2021-11-23T15:09:15Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.9
+  rating_count: 335
+  brief: '“潮死了。”
+
+
+    网代慎平收到发小——小舟潮的讣告后，回到了阔别两年的故乡——和歌山市日都岛。
+
+
+    慎平与亲人朋友重聚，葬礼也顺利地进行着。然而，好友告诉他“潮的死有疑点，可能是他杀”。
+
+
+    第二天，邻近的一家人突然全部失踪。与此同时，慎平听说了一个不祥的传闻。
+
+
+    “看到与自己一模一样的‘影子’就会被杀。会被影子杀死！”
+
+
+    而且，潮的妹妹——澪说“姐姐在去世的三天前看到了影子”。
+
+
+    纪淡海峡的夏日小岛上，跨越时间的科幻悬疑剧即将开幕。'
+  external_url: https://movie.douban.com/subject/35351365/
 - uuid: 4QLqqtkz70WXsEYQhNe9kJ
   title: Pragmata
   category: game
@@ -264,6 +661,29 @@
   created_time: '2021-11-20T04:33:19Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.1
+  rating_count: 9
+  brief: " PRAGMATA Sketchbook  The gameplay demo, Sketchbook, lets you try out this\
+    \ combat system that engages both sides of your brain, while you also get to experience\
+    \ what it's like to traverse the lunar research station.\n \n *This demo supports\
+    \ English and Japanese voice.\n *Some in-game features may differ from the full\
+    \ game.\n    \n \n  Pre-Purchase Offer  Pre-order Contents:\n ・Hugh Outfit - Neo\
+    \ Bushido\n ・Diana Outfit - Neo Kunoichi\n \n Play as Hugh and Diana in samurai\
+    \ and ninja inspired costumes from the Sengoku Period.\n \n The above content\
+    \ may also become available at a later date.\n    \n \n  PRAGMATA Deluxe Edition\
+    \  *The licenses for the items in this set can be purchased individually. Please\
+    \ be careful of duplicate purchases.\n \n The Deluxe Edition is a bundle that\
+    \ includes the main game and the Shelter Variety Pack.\n \n Shelter Variety Pack\
+    \ Contents:\n ・Hugh Outfit - Heavy Lifter\n ・Hugh Outfit - Lunar Cat\n ・Diana\
+    \ Outfit - Mecha Builder\n ・Diana Outfit - Fluffy\n ・Weapon Skin - Grip Gun DS\n\
+    \ ・Shelter BGM - Memories Are You (Lo-fi Ver.)\n ・Shelter BGM - Dawn (EDM Ver.)\n\
+    \ ・Shelter BGM - Shelter (Jazz Ver.)\n ・Diana Gesture - Drowsy\n ・Diana Gesture\
+    \ - Pumped Up\n ・Diana Gesture - Stepping\n ・Data Library - Artwork\n \n    \n\
+    \ \n  About the Game Capcom’s newest IP—PRAGMATA. An all-new Science Fiction action\
+    \ adventure with its own unique hacking twist! \n It is the near future, and protagonists\
+    \ Hugh and his android companion Diana, must work together as they make their\
+    \ way through the cold lunar research station."
+  external_url: https://www.douban.com/game/35097628/
 - uuid: 306nP0IgOnqA4W2lHT3cm2
   title: This War of Mine
   category: game
@@ -271,6 +691,19 @@
   created_time: '2021-11-16T01:25:29Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 9.1
+  rating_count: 205
+  brief: "This War of Mine is a war survival video game developed by 11 bit studios,\
+    \ which is based on the Siege of Sarajevo.\r\n\r\nThis War of Mine is a dark survival\
+    \ game where the player controls a team of civilians in a besieged city. The main\
+    \ goal of the game is to survive the war with the tools and materials the player\
+    \ can gather with the characters they control. The player will have to take care\
+    \ of each character's needs to keep them performing at their best so they may\
+    \ build tools, salvage resources, cook food, and stay alive. During the day, the\
+    \ player controls the civilians within the house to build their shelter to withstand\
+    \ the war. At night, the player is given the opportunity to venture out and resupply\
+    \ equipment and resources for their everyday survival."
+  external_url: https://www.douban.com/game/26269051/
 - uuid: 4UJJQkIDrcoRwkrjdObr03
   title: 善的脆弱性（修订版）
   category: book
@@ -278,6 +711,30 @@
   created_time: '2021-11-15T16:35:36Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.0
+  rating_count: 8
+  brief: '●“京都奖”获得者、“杰斐逊讲座”主讲人玛莎·C.纳斯鲍姆代表作品
+
+    ●权威学者历时两年全面修订，新增三万字导读，只为精益求精
+
+    ●知名学者查尔斯·泰勒、刘擎、周濂诚意推荐
+
+    善，为什么不能保护我们，免遭恶的侵袭？善的脆弱性到底是一种缺陷，还是一种黄金般的品质？纳斯鲍姆将带领 我们，探究善的真谛，洞察人性本质。
+
+    正义之士常常面对如下困境：他们一心追求善和公正，却因为外部因素的干扰，需要在个人的繁盛上做出妥协，甚至彻底否定自我。《善的脆弱性》直面这一道德困境，通过对古希腊文学和哲学文本的探讨，最终拒斥了柏拉图关于善能够保护人类免受恶之侵袭的观念，站在了古希腊悲剧家和亚里士多德一边，认为善的脆弱性正是实现善的关键所在。本书令纳斯鲍姆一举成名，不仅为她在学术界获得无数称誉，也将她的影响力拓展到公共领域。
+
+    这是一部内容广博、发人深省的佳作……纳斯鲍姆在下笔之初便打算写一部野心之作，探讨的亦是最为根本且历久弥新的问题……与大多数哲学著作不同，本书有着上佳的阅读体验。它必将在不止一个领域掀起变革之风。
+
+    ——查尔斯•泰勒（加拿大麦吉尔大学荣誉教授）
+
+    兼具敏锐的问题意识、严谨的文本解读、深邃的哲学思考与才华横溢的写作技艺，这种罕见的综合品质是纳斯鲍姆学术风格的最佳体现。问世三十年以来，这部著作在西方思想史、哲学与文学批评等多个领域中获得了卓著的声誉，堪称当代经典。
+
+    ——刘擎（华东师范大学政治哲学教授）
+
+    在运气与正义、情感与理性、戏剧与哲学、古代与现代之间，有一条久已废弃的秘密通道，纳斯鲍姆从“善的脆弱性”入手，带领我们拾级而上、拨云见日，不仅走通了这条路，而且给我们重构了一个异常迷人的古希腊伦理世界。
+
+    ——周濂（中国人民大学哲学院副教授）'
+  external_url: https://book.douban.com/subject/27575829/
 - uuid: 4vwUDf3NdFyBQKHribhhHw
   title: LOVE of KILL
   category: movie
@@ -285,6 +742,32 @@
   created_time: '2021-11-14T06:31:48Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 4.6
+  rating_count: 8
+  brief: '电视动画《#杀爱#》改编自Fe著同名漫画，由“Platinum Vision”公司负责制作，预计于2022年播出。近日，该动画公布了官网主视觉图【图1】、STAFF和人设等信息~
+
+    【STAFF】
+
+    原作 Fe（月刊コミックジーン/KADOKAWA 刊）
+
+    监督：大庭秀昭
+
+    系列构成・脚本：久尾歩
+
+    角色设计：佐藤阳子
+
+    动画制作：Platinum Vision
+
+    製作：#杀爱#制作委员会#
+
+    【简介】
+
+    高冷的女杀手和一直骚扰她的最强男杀手。这样执着的理由到底是…！？
+
+    互相以对方的性命为目标的赏金杀手宋良博和高冷的新来的赏金猎人夏朵。带着紧迫感和距离感，存在在二人之间的独特关系。这二人之间「杀爱」的形态是什么呢？
+
+    【官网】'
+  external_url: https://movie.douban.com/subject/35282326/
 - uuid: 4bGPeRLWa56Fvpr0uhOYVD
   title: INU-OH
   category: movie
@@ -292,6 +775,15 @@
   created_time: '2021-11-09T15:08:28Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.0
+  rating_count: 424
+  brief: 'Inu-Ou is a musical fantasy film based on Hideo Furukawa''s Heike Monogatari:
+    Inu-Ou no Maki (Tales of the Heike: Inu-Ou) novel. The film will screen in theaters
+    in Japan in 2021.  The historical novel is based on the life of Inu-Ou, a famous
+    Sarugaku Noh performer in the 14th-century. Inu-Ou tells the story of brotherhood
+    between the legendary playwright and a certain Biwa musician, incorporating both
+    modern song and dance.'
+  external_url: https://movie.douban.com/subject/34430141/
 - uuid: 237S3YR9hKDudagsTokhF9
   title: The Power of the Dog
   category: movie
@@ -299,6 +791,10 @@
   created_time: '2021-11-09T15:06:45Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.6
+  rating_count: 697
+  brief: 2021 film directed by Jane Campion
+  external_url: https://movie.douban.com/subject/33437152/
 - uuid: 4ltUNm533QHdphqWvnMMxU
   title: The Lost Daughter
   category: movie
@@ -306,6 +802,11 @@
   created_time: '2021-11-09T15:06:14Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.8
+  rating_count: 251
+  brief: A woman's seaside vacation takes a dark turn when her obsession with a young
+    mother forces her to confront secrets from her past.
+  external_url: https://movie.douban.com/subject/30344474/
 - uuid: 4AHHgOUjkBvDwx9HOuJ8eQ
   title: 挽救计划
   category: book
@@ -313,6 +814,10 @@
   created_time: '2021-11-09T13:14:44Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.9
+  rating_count: 233
+  brief: 'Source title: Project Hair Mary (Chinese Edition)'
+  external_url: https://book.douban.com/subject/35494160/
 - uuid: 2UROKrgNRxJxHonXJMOJdo
   title: Boardwalk Empire Season 1
   category: tv
@@ -320,6 +825,16 @@
   created_time: '2021-11-06T16:23:02Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.8
+  rating_count: 145
+  brief: On the eve of Prohibition in 1920, Atlantic City county treasurer Enoch "Nucky"
+    Thompson is looking to cash in. Prohibition may have outlawed alcohol, but in
+    Nucky's world it has opened up highly lucrative opportunities for gangsters and
+    rumrunners looking to provide "liquid gold" for a thirsty nation. In a city defined
+    by notorious backroom politics and vicious power struggles, Nucky battles a relentless
+    federal agent, ambitious underlings, and opportunistic rivals—including Arnold
+    Rothstein, Lucky Luciano, and Al Capone.
+  external_url: https://movie.douban.com/subject/3401355/
 - uuid: 11W871GSl9ISfNTeHCIZSQ
   title: 一个故事的99种讲法
   category: book
@@ -327,6 +842,38 @@
   created_time: '2021-11-01T07:50:34Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.8
+  rating_count: 36
+  brief: '风靡欧美的动漫画工作坊经典教科书，已被译为十几种语言在世界各地出版
+
+    作者马特·马登因漫画创作成就被法国政府授予文学艺术骑士勋章
+
+    国内读者期待多年，漫画版《风格练习》简体中文版首度公开
+
+    .
+
+    汉化经典原版设计，呈现讲述同一个故事的99种灵感
+
+    动漫画作者、广告文案、影视编剧、故事写作者必备的案头书
+
+    由《小说机杼》《破格：论文学与信仰》译者黄远帆翻译
+
+    英文版在豆瓣有近500人标记，评分9.0
+
+    .
+
+    这是知名漫画家马特•马登基于雷蒙•格诺的名作《风格练习》创作的漫画，以99种不同的漫画风格或形式讲述同一个简单的故事。它开发了讲故事的诸多可能性，每一种风格都是一个独特的设定：多视角，视觉与语言戏仿，格式变换，对故事内容的彻底重组，等等。马登这些不可思议的讲故事的方法，将给面临困境的讲故事的人带来全新的思考，为他们拓宽风格的限度。阅读本书，将开启一趟充满哲思的故事世界之旅，富有趣味，暗藏惊喜。
+
+    .
+
+    《一个故事的99种讲法》由美国漫画界最具创造力的头脑之一创作，巧妙而富有趣味地探索了漫画创作的各个层面，带给人形式上的纯粹乐趣。
+
+    ——斯科特·麦克劳德（美国著名漫画家、漫画理论家）
+
+    愉悦迷人，令人信服。这是一部幽默杰作，欣赏起来就像是罗伯特·斯蒂文森、伊塔洛·卡尔维诺以及动作漫画的结合体。
+
+    ——哈里·马修斯（美国作家，第一位入选“乌力波”的美国人）'
+  external_url: https://book.douban.com/subject/35561015/
 - uuid: 3lSPdxcCOrmUoC6uIMrKJ7
   title: Piranesi
   category: book
@@ -334,6 +881,31 @@
   created_time: '2021-10-29T12:41:33Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 9.2
+  rating_count: 15
+  brief: 'The long-awaited return from the author of the multi-million copy bestselling
+    Jonathan Strange & Mr Norrell
+
+    The Beautiful Orderliness of the House is what gives us Life.
+
+    Piranesi has always lived in the House; or, for as long as he can remember.
+
+    Day after day, Piranesi records in his notebooks with precision and carefulness
+    the House''s endless halls, their great and strange statues, the ebb and flow
+    of the tides within its walls. He speaks to the birds; and brings tributes of
+    food and waterlilies to the House''s Dead. Once in a while, he sees his friend
+    the Other. But mostly, he is alone.
+
+    Then messages begin to appear, scratched out in chalk and spelled out in pebbles.
+    A new person has come to the House, and there is something they are trying to
+    tell Piranesi.
+
+    But another story is unfolding, within the pages of Piranesi''s own journal. A
+    story written in his own hand, that he cannot remember writing; a story of a group
+    of strangers, in an unfamiliar world.
+
+    The Beauty of the House is immeasurable; its Kindness infinite.'
+  external_url: https://book.douban.com/subject/34909978/
 - uuid: 3DxPnqIWmp2RavgNh8oNTo
   title: Pretend It's a City
   category: tv
@@ -341,6 +913,10 @@
   created_time: '2021-10-29T06:39:34Z'
   shelf_type: progress
   comment_text: ''
+  rating_score: 8.7
+  rating_count: 360
+  brief: 弗兰·利波维兹与马丁·史柯西斯面对面对谈，带观众和这位善于揶揄的作家、幽默人士兼说书人一同漫步纽约街道，领会她的迷人思绪。
+  external_url: https://movie.douban.com/subject/35303841/
 - uuid: 3WIAzMoMnQfWakFf2p0Ytp
   title: 殺すな
   category: movie
@@ -348,6 +924,9 @@
   created_time: '2021-10-28T10:13:17Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 2
+  brief: 藤沢周平の短編小説を原作とする「殺すな」では、かつて妻を手に掛けてしまった浪人・小谷善左エ門と、同じ長屋に住む訳ありの男女、吉蔵とお峯の心模様が描かれる。
+  external_url: https://movie.douban.com/subject/35639936/
 - uuid: 4Ch65cXLgdH7MCIkllGVwv
   title: 'Anthony Bourdain: Parts Unknown Season 8'
   category: tv
@@ -355,13 +934,32 @@
   created_time: '2021-10-26T15:26:52Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 4
+  external_url: https://movie.douban.com/subject/26902086/
 - uuid: 1xQJwtwnXoTiNMosLoduMa
-  title: Kaiji (赌博默示录)
+  title: 'Kaiji: Ultimate Survivor'
   category: tv
   cover_url: https://neodb.social/m/movie/2021/09/1690ef1f5b-5c93-45ee-8684-4082eb8d4eba.jpg
   created_time: '2021-10-26T13:54:19Z'
   shelf_type: complete
   comment_text: ''
+  rating_grade: 8
+  rating_score: 8.6
+  rating_count: 189
+  brief: 'After one of his coworkers fails to repay a debt, apathetic bum Kaiji Itou
+    is pressured by loan sharks to settle the large sum of cash. Since Kaiji has little
+    money and no future prospects of his own, he is unable to return what his colleague
+    borrowed. Faced with massive financial burdens, Kaiji is given an offer to board
+    the illustrious Espoir—it is said that "one night aboard the ship, and all of
+    your debts will be paid."
+
+
+    What seems like a simple night of gambling quickly turns into a game of strategy
+    and betrayal. With the losers of the tournament being subjected to a backbreaking
+    life of indebted servitude, Kaiji must choose his actions—and allies—carefully.
+    However, this is only the beginning of a series of gambles that will wager Kaiji''s
+    life, testing the full extent of his wits and will to survive.'
+  external_url: https://movie.douban.com/subject/3035147/
 - uuid: 36uEFa0hH1p2SPIZqK7kix
   title: Singles
   category: music
@@ -369,6 +967,9 @@
   created_time: '2021-10-22T13:08:50Z'
   shelf_type: progress
   comment_text: ''
+  rating_score: 9.7
+  rating_count: 12
+  external_url: https://music.douban.com/subject/3624504/
 - uuid: 7c0aNWdz7VTQmAbWpTxaYh
   title: 群青
   category: music
@@ -376,6 +977,10 @@
   created_time: '2021-10-22T10:26:53Z'
   shelf_type: complete
   comment_text: 只听旋律只是悦耳而已，但是搭上MV和歌词，如果再看过漫画，就真的是意蕴丰富、表达力惊人的作品了
+  rating_score: 7.0
+  rating_count: 63
+  brief: 小説を音楽にする"ユニットYOASOBIの5th SG。マンガ大賞2020にも輝いた人気コミック「ブルーピリオド」(作・山口つばさ)の世界観をベースにしたブルボン「アルフォートミニチョコレート」CMソング。
+  external_url: https://music.douban.com/subject/35196003/
 - uuid: 7aDoarll90c0NlCRfJwjXf
   title: We
   category: book
@@ -383,6 +988,17 @@
   created_time: '2021-10-19T03:37:36Z'
   shelf_type: wishlist
   comment_text: ''
+  brief: '''The best single work of science fiction yet written'' Ursula K. Le Guin
+
+    The dystopian masterwork that inspired George Orwell''s Nineteen Eighty-Four,
+    We depicts a futuristic totalitarian society, ''OneState'', where humans have
+    become numbers. Suppressed in Russia for decades, it is a chilling vision of a
+    world enslaved by technology.
+
+    ''Zamyatin''s parable looked forward to climate change and surveillance culture
+    ... to peer into its future is to see modernity''s reflection gazing darkly back''
+    Economist'
+  external_url: https://book.douban.com/subject/35188983/
 - uuid: 3Fffz54eAMWtjTf5LsYIBD
   title: 最爱
   category: tv
@@ -390,6 +1006,10 @@
   created_time: '2021-10-18T15:40:48Z'
   shelf_type: progress
   comment_text: ''
+  rating_score: 6.7
+  rating_count: 283
+  brief: 企业家真田梨央（吉高由里子 饰）作为某连续杀人案件的重要关系人接受刑警宫崎大辉（松下洸平 饰）的调查，而这位刑警正是她时隔15年不见的初恋。这起案件还与15年前发生的失踪事件联系到了一起……
+  external_url: https://movie.douban.com/subject/35528931/
 - uuid: 0rOCLbLSTabO28DkInGAfx
   title: 一刀天堂
   category: movie
@@ -397,6 +1017,8 @@
   created_time: '2021-10-15T16:25:12Z'
   shelf_type: wishlist
   comment_text: ''
+  brief: 电影《一刀天堂》讲述了一位餐馆老板（段奕宏饰）因失去至亲追凶七年，途中结识了一位身世复杂的少年（史彭元饰），在猜疑与试探中，两人的关系开始朝着意想不到的方向发展。
+  external_url: https://movie.douban.com/subject/35135419/
 - uuid: 3V6PN3WzHeSUauuvO19L3Y
   title: Asakusa Kid
   category: movie
@@ -404,6 +1026,10 @@
   created_time: '2021-10-15T16:04:37Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.5
+  rating_count: 158
+  brief: 2021 film directed by Gekidan Hitori
+  external_url: https://movie.douban.com/subject/35262731/
 - uuid: 6H199osdmmBr0pUuiS1Cam
   title: The Witcher Season 2
   category: tv
@@ -411,6 +1037,11 @@
   created_time: '2021-10-13T07:08:43Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.0
+  rating_count: 159
+  brief: Geralt embraces his destiny as he protects Ciri from the forces battling
+    for control of the Continent — and from the mysterious power she possesses.
+  external_url: https://movie.douban.com/subject/34888567/
 - uuid: 5a4M5zJr63Abd6e1q60A2D
   title: The Heike Story
   category: tv
@@ -418,6 +1049,14 @@
   created_time: '2021-10-12T16:18:26Z'
   shelf_type: progress
   comment_text: ''
+  rating_score: 8.7
+  rating_count: 252
+  brief: '“祇园精舍钟声响，世间诸行总无常。沙罗双树花说法，盛极必衰是沧桑。”
+
+    平安末期。眼看平家一族将在权力、武力、财力等各方面极尽荣华。拥有看见亡者之眼的男人·平重盛，遇见了拥有看见未来之眼的少女·琵琶。少女预言道：“你们不久便要灭亡。”
+
+    由贵族社会转为武家社会——日本实现历史性变化的、动荡的15年拉开了序幕。'
+  external_url: https://movie.douban.com/subject/35590520/
 - uuid: 79wzumKsEKB7tKomdprWMC
   title: Memoir of a Murderer
   category: movie
@@ -425,6 +1064,10 @@
   created_time: '2021-10-08T06:01:14Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.3
+  rating_count: 150
+  brief: 2017 film directed by Won Shin-yun
+  external_url: https://movie.douban.com/subject/26391916/
 - uuid: 1hNTQoGDf3C9A36JxJNRTt
   title: '9/11: Inside the President’s War Room'
   category: movie
@@ -432,6 +1075,12 @@
   created_time: '2021-10-03T13:37:06Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.9
+  rating_count: 43
+  brief: Experience the events of September 11, 2001 through the eyes of President
+    Bush and his closest advisors as they personally detail the crucial hours and
+    key decisions from that historic day.
+  external_url: https://movie.douban.com/subject/35576386/
 - uuid: 0kRNorWLcusyAxWDM0LW5x
   title: '999'
   category: game
@@ -439,6 +1088,30 @@
   created_time: '2021-10-01T09:50:28Z'
   shelf_type: progress
   comment_text: ''
+  rating_score: 8.2
+  rating_count: 57
+  brief: 'The game is a murder mystery visual novel with a heavy story focus that
+    requires multiple playthroughs to figure out and involves puzzle rooms used to
+    progress through the story with dialogue choices to be made inbetween them.
+
+
+    "From somewhere far away, Junpei could hear the sound of metal squeaking.
+
+
+    He felt his stomach tighten. There were a thousand things the sound could have
+    been, but none of the things he could think of were good. In an attempt to distract
+    himself, Junpei looked around the room once more.
+
+
+    Set in the wall directly in front of him was a slightly dirty iron door.
+
+
+    The first thing Junpei noticed about the door was the number roughly emblazoned
+    across it.
+
+
+    On the surface of the door, in red paint, someone had written... 5"'
+  external_url: https://www.douban.com/game/26339702/
 - uuid: 648W0B7JJs2S2Ew32lZbnE
   title: 鹿川有许多粪
   category: book
@@ -446,6 +1119,19 @@
   created_time: '2021-10-01T06:26:40Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.9
+  rating_count: 347
+  brief: '李沧东封笔之作
+
+    直面错综复杂的生活本身，探索真正价值的可能性
+
+    从《烧纸》到《燃烧》，永恒的审视与追问
+
+    本书是韩国导演李沧东于1992年出版的中短篇小说集，借此他获得了《韩国日报》创作文学奖，并在第二年受导演朴光洙之邀进入电影界，随后他便转型并逐渐成为具有国际影响力的电影
+    大师。
+
+    这部小说集展现了一批裹挟在复杂多变的历史浪潮中的底层人物形象，他们艰辛地在生活中追求真正的价值，与现实中的痛苦进行抗争，同时寻找个人生活的意义。作者通过这些人物的遭遇审视韩国现实，但并非止步于讲述历史事件或故事本身，而是着重刻画了人物在此过程中发生的转变，他们逐渐开始对生活中的真正价值和自己的身份认同提出疑问并进行探索。'
+  external_url: https://book.douban.com/subject/35517022/
 - uuid: 5zktgJlIMouCLj1V5HLZBZ
   title: 绘画是什么？如何用炼金术语言思考油画
   category: book
@@ -453,6 +1139,42 @@
   created_time: '2021-09-29T17:23:36Z'
   shelf_type: wishlist
   comment_text: ''
+  brief: '-编辑推荐-
+
+    单子？二分体？贤者之石？魔法一般的炼金术等你探寻
+
+    画家与颜料搏斗，正如密室里的炼金术士与万物拼杀
+
+    中世纪炼金术士与文艺复兴艺术大师的灵魂共振
+
+    充满创造力的学术建构，窥见欧洲天才头脑的绝妙想象力
+
+    揭秘艺术史上沉埋已久的哲学内涵
+
+    视觉文化学科的开创性奠基杰作之一
+
+    本书破除艺术史常见的论述模式和理论陈套，潜入中世纪炼金学文献之中，挖掘了在现代科学（尤其是化学）知识体系建立以前，关心物质的分类、合成与性质的学科——炼金术中的神秘幽微的哲学和丰富广博的想象力。作者将炼金术对水、石等物质存在的处理方式与古老的蛋彩画、油画创作技法联系起来，艺术家和炼金术士之间的共通性远多于我们的想象。艺术家通过绘画材质本身进行思考和创作，艺术那抽象的“神性”从来不能脱离其微妙而充满污秽的物质性。
+
+    -内容简介-
+
+    炼金术被埃尔金斯称为“被遗忘的化学”，其文献记载中大量违反科学常识的知识和公式，却是一门用于思考物质及其内部运动过程的最发达的语言。因此，关注炼金术能帮助当代人反思和重构古典时期的绘画本质和艺术理论。
+
+    作为利用水与石混合的例证，绘画等视觉艺术是其一，炼金术是其二。在炼金术中，贤者之石是终极目标；而在绘画中，通过水与石的关系最终表现出独一无二的图像和色彩是终极目标。炼金术和绘画一样，其本质是实验室中复杂、肮脏、混乱而漫长的实验，这些实验的成功率不高，失败的案例也很多，并且绝非仅靠文本功夫就能深入探究，必须结合充分、专业、倾尽全力的实践。“物质性的记忆”构成了绘画的主体，而本书正是通过对炼金术常见步骤的分析解读，重现并反思油画画布上细腻的颜料纹路、笔触技巧和调配秘诀，从而有效地充实和巩固艺术史学的“理论地基”。
+
+    -媒体/名人推荐-
+
+    真正的原创之作。它会让你以不同的眼光看待画作，从不同的角度思考颜料。
+
+    ——《波士顿环球报》
+
+    最好的撰著常常能展示一个新世界。本书充满了详尽的描述和富有启发的洞见，向读者展示了绘画材料、笔触技巧与万物的炼金术。此书将永远改变您的看画方式。
+
+    ——《哥伦布电讯报》
+
+    漫游在大都市里，需要在看艺术之余小憩一下，我去书店买了《绘画是什么？》并坐下来开始阅读。当我再次起身时，艺术看起来不一样了。这部埃尔金斯的最佳作品教给你如何更近距离地看并看到更多。
+
+    ——《艺术期刊》，大卫•凯利'
+  external_url: https://book.douban.com/subject/35440586/
 - uuid: 7KJZzqvfzHYdGKVrfHqMrD
   title: 'Id:Invaded (ID: Invaded)'
   category: tv
@@ -460,6 +1182,16 @@
   created_time: '2021-09-28T08:51:52Z'
   shelf_type: complete
   comment_text: ''
+  rating_score: 8.3
+  rating_count: 588
+  brief: '利用检测杀意的系统“罔象女”搜查犯罪事件的组织，通称“仓”。
+
+
+    然后，神探·酒井户身为“罔象女”的操作员进入犯人的深层心理“杀意世界（井）”，对事件进行推理。
+
+
+    他不断追寻着频繁发生、谜团重重的凶恶事件，以及在其中若隐若现的连续杀人鬼制造者“约翰·沃克”的影子。'
+  external_url: https://movie.douban.com/subject/34456027/
 - uuid: 1gVqzsTLSu72hLfworEaWl
   title: 奥莉佛是狗，（天哪！！）这家伙
   category: tv
@@ -467,6 +1199,10 @@
   created_time: '2021-09-23T06:24:34Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.1
+  rating_count: 41
+  brief: 鑑識課警察犬係に所属する警察官で、この物語の主人公である青葉一平（池松壮亮）と、彼の相棒である警察犬オリバーが次々と発生する不可解な事件に挑んでいくのだが、様々な思惑が入り乱れ・・・。
+  external_url: https://movie.douban.com/subject/35497515/
 - uuid: 6TYZdqUVYJTCYnERldz03N
   title: 'Star Wars: Visions'
   category: tv
@@ -474,6 +1210,10 @@
   created_time: '2021-09-22T12:43:41Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 6.8
+  rating_count: 65
+  brief: '卢卡斯影业将打造全新星战短片合集《星球大战：幻象》(Star Wars: Visions，暂译)。10部短片将由日本几家不同的动漫工作室创作，将为星战引入不同文化视角。'
+  external_url: https://movie.douban.com/subject/35284557/
 - uuid: 3oKj71Rp6AIELjLfFWe6bk
   title: Psycho
   category: movie
@@ -481,6 +1221,12 @@
   created_time: '2021-09-18T14:45:39Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 9.0
+  rating_count: 1265
+  brief: When larcenous real estate clerk Marion Crane goes on the lam with a wad
+    of cash and hopes of starting a new life, she ends up at the notorious Bates Motel,
+    where manager Norman Bates cares for his housebound mother.
+  external_url: https://movie.douban.com/subject/1293181/
 - uuid: 7n1LMP8LwWXxLiHm5jWkMS
   title: 忠诚与反叛
   category: book
@@ -488,6 +1234,14 @@
   created_time: '2021-09-18T06:37:19Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 9.2
+  rating_count: 5
+  brief: '《忠诚与反叛——日本转型期的精神史状况》是日本思想史家丸山真男生前亲自编纂的最后一部著作。
+
+    从最初计划到最终出版历时8年，丸山精心选取了从思想史角度切入分析日本近世近代转型期的6篇论文和2篇有关方法论的文章。最早的一篇问世于1949年，最晚的一篇发表于1977年，执笔时间横跨近30年。书中收录的论文都是独立的，但所涉的历史时期和关心的问题是一致的：从幕末到近代民族国家形成期，面对日本被迫卷入国际社会、向近代民族国家转型的状况，日本的各种认识主体在思想上是如何认识、如何应对的。
+
+    这是一部兼具战后知识分子精神气质，又充分展现学术研究者缜密分析能力的著作。用为本书写解说的川崎修的话说，是“最具丸山真男特色的著作”。'
+  external_url: https://book.douban.com/subject/35542678/
 - uuid: 2vsTYKFSCBVFXS3aP3dQR4
   title: The Case Study of Vanitas
   category: tv
@@ -495,6 +1249,18 @@
   created_time: '2021-09-03T15:38:22Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 6.9
+  rating_count: 41
+  brief: '19世纪巴黎×吸血鬼×蒸汽朋克
+
+    ——您不曾听说过吗？
+
+    关于将诅咒散播于吸血鬼的那本、机械驱动的魔导书的故事。
+
+    现在被“瓦尼塔斯之书”所引导、演员们集结于巴黎。
+
+    「潘朵拉之心」的望月淳所带来的吸血鬼谭——开幕。'
+  external_url: https://movie.douban.com/subject/35410203/
 - uuid: 3qVYk85DXT7HpwcCy7oCOe
   title: Sonny Boy
   category: tv
@@ -502,6 +1268,10 @@
   created_time: '2021-09-03T15:38:09Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.8
+  rating_count: 365
+  brief: 漫长的暑假已然过半的8月16日。聚集在学校里的中学三年级学生·长良一行人突然被卷进从未设想过的事态之中。长良本人自不必说，神秘的转校生·希和瑞穗以及朝风等36名同班同学，都随着学校一起在异次元之中漂流。而且他们在漂流的同时也获得了各种各样的“能力”。有因为获得了超越常人的能力而心生欢喜，用能力肆意作乱的人，也有作为领导统帅着学生们，拼死寻找回到原本世界方法的人。相互质疑、无法克制的嫉妒心，还有支配欲引发了对立。接二连三发生的难以解决的事件面前，少年少女们突然被扔进了求生生活之中。长良他们究竟能否攻略这个世界，平安回到原本的世界呢……
+  external_url: https://movie.douban.com/subject/35427522/
 - uuid: 4mNO64umWK0ZYDWqzSSwnn
   title: 银河帝国：基地七部曲
   category: book
@@ -509,6 +1279,20 @@
   created_time: '2021-09-02T04:25:55Z'
   shelf_type: progress
   comment_text: ''
+  rating_score: 9.2
+  rating_count: 78
+  brief: '人类蜗居在银河系的一个小角落——太阳系，在围绕太阳旋转的第三颗 行星上，生 活了十多万年之久。
+
+    人类在这个小小的行星（他们称之为“地球”）上，建立了两百多个不同的行政区域（他们称之为“国家”），直到地球上诞生了第一个会思考的机器人。
+
+    在机器人的帮助下，人类迅速掌握了改造外星球的技术，开启了恢弘的星际殖民运动；人类在银河系如蝗虫般繁衍扩张，带着他们永不磨灭的愚昧与智慧、贪婪与良知，登上了一个个荒凉的星球，并将银河系卷入漫长的星际战国时代，直至整个银河被统一，一个统治超过2500万个住人行星、疆域横跨十万光年、总计数兆亿人口的庞大帝国崛起——银河帝国。
+
+    一个微妙的转折发生在银河帝国建国后的12020年。哈里·谢顿，这个刚满32岁的年轻数学家，开创了“心理史学”，这门学科能用数学公式准确推演全人类的未来——“预言”从此成为一门可以信任的科学，人类由此可以看见未来。
+
+    谢顿的第一个预言是：虽然毫无征兆，但已存在一万两千年之久的银河帝国即将灭亡。
+
+    一时间，银河震动，帝国飘摇；皇帝、宰相、夺权者、反叛星球，各方势力立刻剑拔弩张，人类银河时代最伟大的传奇就此开启……'
+  external_url: https://book.douban.com/subject/26389895/
 - uuid: 0xGQQXDlJUV57ovPJsa26Y
   title: The Legend of Zelda 25th Anniversary Symphony
   category: music
@@ -516,6 +1300,8 @@
   created_time: '2021-08-31T12:13:16Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 1
+  external_url: https://music.douban.com/subject/10465726/
 - uuid: 1QJD8FSIqlUgBDich454em
   title: 福楼拜的鹦鹉
   category: book
@@ -523,6 +1309,12 @@
   created_time: '2021-08-29T10:14:21Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.2
+  rating_count: 19
+  brief: '巴恩斯以一种非常奇特的方式探寻他视为灵魂导师的作家福楼拜。
+
+    福楼拜的两处故居都有一只鹦鹉标本，究竟哪一个才是福楼拜用过的那只？退休医生杰弗里•布拉斯韦特带着这样的疑问，开始了对福楼拜的鹦鹉的寻访之旅。断断续续的旅程中故事丛生，福楼拜的影子在陈年旧事中却愈发显得模糊。'
+  external_url: https://book.douban.com/subject/26701071/
 - uuid: 6qOsKoNVdybZ303CLSfFcv
   title: 时间的噪音
   category: book
@@ -530,6 +1322,14 @@
   created_time: '2021-08-29T10:12:05Z'
   shelf_type: complete
   comment_text: ''
+  rating_score: 7.7
+  rating_count: 50
+  brief: '1937年5月，列宁格勒某处公寓楼里，一位三十岁出头戴着眼镜的男子在电梯门前等待着，腿边靠着一个小行李箱。他们总是在午夜来抓你，与其穿着睡衣被从公寓里拽出来，他宁愿收拾妥当，一夜又一夜守在电梯门前，等着被捕。
+
+    他就是肖斯塔科维奇，一个终其一生都在等待枪决的人。他把怯懦给了权力，把勇气给了音乐。本书是朱利安·巴恩斯为自己的英雄写下的人生小传。
+
+    这也是巴恩斯继《终结的感觉》后首部长篇小说，肖斯塔科维奇诞辰110周年纪念，献给那怯懦却从未真正屈服的音乐之魂。入选《每日邮报》《金融时报》《卫报》《泰晤士报》《星期日泰晤士报》《新政治家》《观察家》年度好书！'
+  external_url: https://book.douban.com/subject/27064052/
 - uuid: 0595bzhKWb7EXf29Dfa6Mu
   title: Singing in the Wilderness
   category: movie
@@ -537,6 +1337,10 @@
   created_time: '2021-08-19T11:29:43Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.2
+  rating_count: 33
+  brief: 大山荒野中的苗族村寨合唱团，因为一个外来人的出现，他们的歌声一举成名。《旷野歌声》跟随两个苗族青年一起探寻，在外来的喧嚣中权衡对信仰、身份和爱情的追求。
+  external_url: https://movie.douban.com/subject/30381605/
 - uuid: 2lYhF66ptalEkmRvPrpS1i
   title: Worlds of Ursula K. Le Guin
   category: movie
@@ -544,6 +1348,17 @@
   created_time: '2021-08-12T02:04:51Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 9.3
+  rating_count: 47
+  brief: Decades before Hogwarts, Ursula K. Le Guin invited young readers to wizard
+    school in her classic Earthsea fantasy series, and dazzled the science fiction
+    world with masterworks like The Left Hand of Darkness and The Dispossessed. Worlds
+    of Ursula K. Le Guin tells the groundbreaking author's story in her own words,
+    sprinkled with stunning animation and commentary from literary luminaries like
+    Margaret Atwood, Neil Gaiman, David Mitchell, and Michael Chabon. Produced with
+    Le Guin's participation over ten years, Worlds of Ursula K. Le Guin is a breathtaking
+    journey through the late writer's career and her worlds, both real and fantastic.
+  external_url: https://movie.douban.com/subject/33394543/
 - uuid: 39kPZyYKNDbmZtEizm5tra
   title: Blue Period
   category: tv
@@ -551,6 +1366,10 @@
   created_time: '2021-08-10T10:33:55Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.7
+  rating_count: 77
+  brief: 为了备战下一场竞赛，东京美术学院的夜校学生前来参与可怕的下午课程。艺术考试让八虎的朋友们倍感压力。
+  external_url: https://movie.douban.com/subject/35304720/
 - uuid: 3IyEd9JLasKx2tXKRL6dij
   title: The North Water
   category: tv
@@ -558,6 +1377,11 @@
   created_time: '2021-08-07T17:50:49Z'
   shelf_type: progress
   comment_text: ''
+  rating_score: 8.3
+  rating_count: 61
+  brief: 改编自伊恩·麦奎尔所著同名获奖小说，聚焦19世纪一次灾难性的捕鲸活动。故事围绕帕特里克·萨姆纳（杰克·奥康奈尔 饰）展开，他是一名声名狼藉的前战地医生，后成为捕鲸船上的医生，在船上遇到了鱼叉手亨利·德拉克斯（科林·法瑞尔
+    饰），一个残忍、不道德的杀手。萨姆纳没有逃离过去的恐惧，而是被迫在北极荒原上为生存而进行残酷的斗争。
+  external_url: https://movie.douban.com/subject/26895436/
 - uuid: 7egTe6GddGkuRlKqMIeU1g
   title: 连接
   category: book
@@ -565,6 +1389,14 @@
   created_time: '2021-08-07T01:45:50Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 6.0
+  rating_count: 5
+  brief: '传统的观点认为，“社交媒体”一词意味着这些平台以用户为中心，关注的是“参与”和“人类协作”。但是，《连接：社交媒体批评史》的作者何塞·范·迪克更关心的是连接层次上的社交媒体。
+
+    本书是首部关于社交媒体批判史的专著，研究社交媒体“连接”的本体论（关系、社会资源）与平台理论（技术文化、社会经济、社会重组），展示了对社交媒体、社会关系和盈利机制三者微妙关系的独到发现与见解。
+
+    何塞·范·迪克在书中提出了生态系统法，其作为一种超前的框架，在微观上采用行动者网络理论来理解人类和非人类行动者之间的关系，又采取政治经济学方法，并引入了宏观经济因素，将二者有效地融会贯通。沿用这种框架，作者选择了五个最常见的网络平台Facebook、Twitter、Flickr、YouTube和Wikipedia作为分析对象，在梳理平台的发展历程和特征的基础上详细讨论了其背后隐含的技术文化元素，从所有权、治理和商业模式三个维度，研究了形成社交媒体的社会经济结构。对社交媒体感兴趣的读者，阅读本书当会有所收获。'
+  external_url: https://book.douban.com/subject/35382125/
 - uuid: 4hOxdu2vIFtS2pQl2edHNs
   title: Don't Call It Mystery
   category: tv
@@ -572,6 +1404,10 @@
   created_time: '2021-08-06T16:41:00Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.7
+  rating_count: 246
+  brief: 因天然卷而自卑的大学生久能整（菅田将晖饰），是个整天一个人、喜欢吃咖喱的怪怪大学生。久能整对“理所当然”抱着疑问，并以庞大的知识量、价值观阐述自身见解，不知不知觉中解开了许多困难事件，也解救了被黑暗袭罩的人心
+  external_url: https://movie.douban.com/subject/35288743/
 - uuid: 6p8ZRyQg3lUzm7reAuxQBE
   title: 画布下的乐园
   category: book
@@ -579,6 +1415,15 @@
   created_time: '2021-07-27T17:57:18Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 3
+  brief: '一个是大名鼎鼎的纽约现代美术馆“首席”策展人，一个是美术界的天才新秀，两个素不相识的人同时被一封神秘邀请函叫到瑞士巴赛尔，为了争夺一幅名画——《梦》。
+
+    名画的主人定下规则：七天时间，一本古书，两人每天各有一个半小时阅读古书中的一章，七天后，各自发表感言，并判断这幅画的真伪。能打动他的人，即可获得名画的所有权。
+
+    正当他们全身心地投入到这场争夺游戏中时，美术界也风起云涌，阴谋和丑闻渐渐包围二人。这是来自艺术的挑战：是放弃职业生涯，誓死捍卫？还是向权威低头，隐瞒秘密？还有古书中透露的关于画家的巨大谜团，真相是什么？
+
+    二人再次凝望这幅画，想问画中的女子：“你手中握着的秘密是什么？”'
+  external_url: https://book.douban.com/subject/26430273/
 - uuid: 1iVGB6r38z04lrzBm8yhhu
   title: 被禁锢的头脑
   category: book
@@ -586,6 +1431,10 @@
   created_time: '2021-07-24T08:37:10Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.8
+  rating_count: 42
+  brief: 本书是1980年度诺贝尔文学奖获得者米沃什写于1950年代初的经典作品，对于二战前后波兰以及波罗的海三国人的处境做了精彩的描述与反省。米沃什的许多真知灼见放到现今的语境下，其阐释力度依然强劲，甚至更富潜力与空间。中文世界对本书期盼不已，中文版从波兰文直接译出，同时汇集了德文版、英文版序，并请著名批评家崔卫平女士作导读，可谓善本。
+  external_url: https://book.douban.com/subject/7916069/
 - uuid: 6L6rJP8zRtdwnRiwEjzr6s
   title: Amy
   category: movie
@@ -593,6 +1442,13 @@
   created_time: '2021-07-23T09:17:27Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.5
+  rating_count: 146
+  brief: A documentary on the life of Amy Winehouse, the immensely talented yet doomed
+    songstress. We see her from her teen years, where she already showed her singing
+    abilities, to her finding success and then her downward spiral into alcoholism
+    and drugs.
+  external_url: https://movie.douban.com/subject/24532442/
 - uuid: 0HPJEdGQOHJXKBzkfDArTm
   title: 被牺牲的“局部”
   category: book
@@ -600,6 +1456,10 @@
   created_time: '2021-07-23T07:05:44Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 9.2
+  rating_count: 17
+  brief: 本书结合历史文献资料和作者多年来所做的田野调查，对明清以来淮北社会生态变迁的历程及其原因进行了深入探讨。分析了治水、漕运和盐务等政策对淮北的地理、河道、水文、物产、民性及经济结构与社会结构等的塑造乃至扭曲作用。认为淮北地区之所以从唐宋时代的鱼米之乡演变为穷乡瘠壤，主要是封建中央政府以“顾全大局”的名义而有意牺牲这一“局部利益”的结果。
+  external_url: https://book.douban.com/subject/5914478/
 - uuid: 6Mm7oAXMKnfDZp9D1NgC6u
   title: 古董局中局之掠宝清单
   category: tv
@@ -607,6 +1467,10 @@
   created_time: '2021-07-22T03:48:30Z'
   shelf_type: progress
   comment_text: ''
+  rating_score: 5.3
+  rating_count: 14
+  brief: 1928年，皇煞风席卷了北京城。京师警察厅厅长以做寿的名义囚禁了京城古董界的各位大佬，就在五脉陷入危机时刻，许一城临危解难，化解了五脉的危机。一波未平一波又起，昔日好友陈维礼惨死街头，临死前给许一城送来一张纸条，上面依稀可见“风”“土”印记，许一城对此展开调查，意外发现陈维礼之死竟与日本人有关。前朝贝勒爷毓方坦言东陵淑慎皇贵妃墓被盗，请求许一城帮助化解东陵危机，而许一城敏感的察觉东陵危机与好友陈维礼之死相关。为公避免中国国宝外流，为私查清好友死亡真相，许一城在宗室后人海兰珠、五脉小辈刘一鸣、黄克武以及好友付贵的帮助下，勇闯平安城，用实际行动阻止了中国国宝的外流。
+  external_url: https://movie.douban.com/subject/34810439/
 - uuid: 2CWx6xHesvHrm73zyQUZPX
   title: 最初的光明，最后的黑暗
   category: book
@@ -614,6 +1478,44 @@
   created_time: '2021-07-20T03:45:01Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.3
+  rating_count: 6
+  brief: '1888年的纽约，煤气灯依然闪烁在城市上方，但“电”的奇迹已经萌发。谁能掌握这种把黑夜变成白昼的技术，谁就能创造历史——并且获得巨大的财富。托马斯·爱迪生在这场赛跑中领先，他起诉了仅存的竞争对手乔治·威斯汀豪斯，索赔金额达到前所未见的十亿美元。威斯汀豪斯做出了一个令所有人震惊的选择：他聘用了年仅26岁、没有任何经验的新人律师保罗。爱迪生是一个强势、狡诈而危险的对手，保罗面对的挑战令人胆寒。但他与大名鼎鼎的对手之间有一个共同点，那就是不计任何代价也要获胜的冲动。
+
+    这桩官司让保罗有机会见识了镀金时代纽约上流社会的疯狂——他发现每个人都各有打算、每个人在表象之下都另有面目，直到他遇见尼古拉·特斯拉——一个脾气古怪却智慧超群的发明家，他手里很可能掌握着击败爱迪生的关键。
+
+    ———————————————★★★★★————————————————
+
+    ◆纽约时报畅销书、奥斯卡奖最佳编剧《模仿游戏》得主格雷厄姆·穆尔新作
+
+    ◆即将搬上银幕，由“小雀斑”埃迪·雷德梅恩领衔主演；同题对决——另一部电影由“卷福”主演
+
+    ◆《华盛顿邮报》《费城询问报》等年度最佳图书
+
+    ◆一部基于真实事件创作的惊悚小说，讲述天才的本质、野心的代价以及 将美国带入电气化时代的斗争，带我们回到那个魔幻时刻——那个奇迹发生的年代
+
+    ———————————————★★★★★————————————————
+
+    这部引人入胜的历史小说照亮了美国历史上一个美妙的时刻。
+
+    ——《人物》周刊
+
+    《最初的光明，最后的黑暗》精妙刻画了一系列美国发明家，小说支线的故事情节也具有《了不起的盖茨比》般的神秘魅力……穆尔构建了一个复杂的脉络，他魔术般地生动描绘出镀金时代的纽约，让一切恍如昨日。
+
+    ——《娱乐周刊》
+
+    《最初的光明，最后的黑暗》是历史惊悚小说的巅峰之作……故事发生在发明创造确实堪称奇迹的魔幻年代，穆尔知道如何牢牢吸引住读者不放，小说的核心爆发力正如电能一样惊人。
+
+    ——《自由撰稿明星报》
+
+    一次回望历史的辉煌旅程、优秀历史小说的范本……穆尔深入研究了被遗忘已久的史实，并带给我们一个令人兴奋并且震惊的故事。
+
+    ——《华盛顿邮报》
+
+    《最初的光明，最后的黑暗》发生在丰富而详实的历史所构成的大背景中，情节不断推进的同时，小说没有遗漏下任何细节，它在娱乐读物中极为出色、妙趣横生，令人心满意足……
+
+    ——《纽约时报书评》'
+  external_url: https://book.douban.com/subject/27092451/
 - uuid: 0r1IvJEjImsMDAvU4grc3X
   title: Prague Spring Festival Gold Edition Vol. II
   category: music
@@ -621,6 +1523,61 @@
   created_time: '2021-07-19T10:30:21Z'
   shelf_type: progress
   comment_text: ''
+  brief: 'We will also remain in the early decades of its history in the second selection
+    of excellent recordings from the concerts of the Prague Spring International Music
+    Festival. From that time there are a number of recordings from concerts of prominent
+    world artists, the level of which has not lost its relevance even after years.
+    Both films, which open each of the two CDs, capture the events for the festival
+    and the entire Czech musical life of the time that was completely extraordinary.
+
+    Antonín Dvořák: Symphony No. 8 in G major, Op. 88
+
+    Allegro con brio 9:28
+
+    Adagio 11:14
+
+    Allegretto grazioso 5:50
+
+    Allegro ma non troppo 9:40
+
+    Berlin Philharmonic, Herbert von Karajan - conductor. Recorded live in the Smetana
+    Hall of the Municipal House, Prague, May 30, 1966.
+
+    Fryderyk Chopin: Concerto for Piano and Orchestra in F minor, Op. 21
+
+    Maestoso 11:49
+
+    Larghetto 8:17
+
+    Allegro vivace 8:18
+
+    Wilhelm Kempff - piano, Czech Philharmonic, Karel Ančerl - conductor. Recorded
+    live in the Smetana Hall of the Municipal House, Prague, May 16, 1959.
+
+    Igor Stravinsky: Rite of Spring
+
+    I: Worship of the Earth 15:32
+
+    II: Sacrifice 16:27
+
+    Czech Philharmonic, Igor Markevitch? conductor. Recorded live in the Smetana Hall
+    of the Municipal House, Prague, May 30, 1959.
+
+    Dmitry Shostakovich: Symphony No. 9 in E flat major, Op. 70
+
+    Allegro 4:51
+
+    Moderato 5:56
+
+    Presto 2:45
+
+    Largo 2:46
+
+    Allegretto 6:18
+
+    Prague Radio Symphony Orchestra, Kiril Kondrašin? conductor. Recorded live in
+    the Smetana Hall of the Municipal House, Prague, June 5, 1960.'
+  external_url: https://music.douban.com/subject/35470456/
 - uuid: 26NCnBvDkozHaKnKUiLeT1
   title: 奶酪与蛆虫
   category: book
@@ -628,6 +1585,26 @@
   created_time: '2021-07-13T14:41:46Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.1
+  rating_count: 86
+  brief: '多梅尼科•斯坎代拉，一位普通的磨坊主，生活于16世纪意大利东北的弗留利地区。他能读会写，读过《十日谈》、意大利本国语言版《圣经》和曼德维尔游记之类的书，也能用自己的语言重述它们。他先后面对乡邻、神父和宗教法庭的法官，表达自己的情感，阐述自己对教会和世界的看法。如果有机会觐见教皇、国王，他也想要慷慨陈词。
+
+    他不相信基督救赎，怀疑圣经文本，讥讽洗礼等诸圣事不过是一桩生意。他说上帝是一缕空气，视众天使为奶酪中的蛆虫。他大声指斥压迫穷人的教士、贵族，呼吁教会放弃特权、返朴归贫，甚至渴望发起一场激进的宗教改革。对他的两次审判相隔十五年，亲朋的退避、教士的斥责和审判官的威吓，皆未动摇他“离经叛道”的立场和信心。
+
+    最终，在近乎默默无闻中度过一生之后，由于教皇的直接干预，他被宗教法庭下令烧死在火刑柱上，就死在大名鼎鼎的布鲁诺被烧死前夕。
+
+    金茨堡在错综复杂的审判档案和精英文化、低层文化之间穿梭游走，编织了一个结构巧妙、叙述迷人的故事。通过磨坊主多梅尼科的眼睛，我们看到的不仅仅是普通人的生活和思想世界，他的奇思异想、喜怒哀乐和挑战权威的决心，16世纪欧洲大众文化的瑰丽图景乃至欧洲宏大的历史画卷也徐徐展开。
+
+    编辑推荐：
+
+    ★史学巨擘金茨堡经久不衰的经典，出版45年来首次在中文世界出版
+
+    本书是几乎每一个学历史的人都知道或听过的名著，自1976年出版以来，享誉全球，至今已以意大利语、英语、法语、德语、葡萄牙语、加泰罗尼亚语、西班牙语、俄语、日语、韩语、捷克语、希伯来语、波兰语、爱沙尼亚语、芬兰语、克罗地亚语等多种文字出版了二十多个版本。本书不仅是微观史学三大代表作之一，经过半个世纪的检验，也已成为当之无愧的现代史学经典。
+
+    ★抽丝剥茧，探索个体的知识来源与世界观，呈现精英文化与大众文化的碰撞
+
+    在本书中，作者花了很大的力气去探讨主人公离经叛道的思想、读过什么书、可能接触过哪些思想和团体，展示了他读过的那些书与他阅读这些书的方式之间的差异，他以相当不同的方式重述（甚至扭曲）了他读过的内容。通过他的故事，我们不仅看到了他的生活，还看到了普通民众的宗教信仰、他以一己之力向宗教和政治权威发起的挑战，也可以感受到书面文化与口头文化之间的交织渗透：启蒙运动、宗教改革和印刷术都对这个“边缘小人物”产生了影响。'
+  external_url: https://book.douban.com/subject/35470123/
 - uuid: 7cd1yy8s6rBDmggNTNypa0
   title: Mobile Suit Gundam Hathaway
   category: movie
@@ -635,6 +1612,13 @@
   created_time: '2021-07-12T15:45:21Z'
   shelf_type: complete
   comment_text: 普通人視角的高達打鬥太特別了，轉換視角之後僅剩殘酷與破壞的戰鬥正是對男主正義的終極拷問吧
+  rating_grade: 8
+  rating_score: 7.5
+  rating_count: 160
+  brief: 12 years after Char's rebellion, Hathaway Noa leads an insurgency against
+    Earth Federation, but meeting an enemy officer and a mysterious woman alters his
+    fate.
+  external_url: https://movie.douban.com/subject/30201133/
 - uuid: 3x09hy9lAFMkgUnJKSYLug
   title: チェーザレ（1）
   category: book
@@ -642,6 +1626,13 @@
   created_time: '2021-07-12T15:37:33Z'
   shelf_type: complete
   comment_text: ''
+  rating_count: 1
+  brief: '新説チェーザレ・ボルジア伝
+
+    本邦未訳『サチェルドーテ版チェーザレ・ボルジア伝』（イタリア語原書）を精査し惣領冬実が描く、華麗なるルネッサンス絵巻。
+
+    歴史の闇に葬られた人類史上、最も美しき英雄、チェーザレ・ボルジアの真実が甦る。新鋭ダンテ学者・原基晶が監修。世界的に最も定評のあるサチェルドーテ版チェーザレ・ボルジア伝のイタリア語原書を翻訳し、精査を重ね生まれた全く新しい物語。'
+  external_url: https://book.douban.com/subject/3631241/
 - uuid: 56BG8rcMlTVL2t8mVl20H6
   title: ドロヘドロ 5
   category: book
@@ -649,6 +1640,12 @@
   created_time: '2021-07-12T15:30:54Z'
   shelf_type: complete
   comment_text: ''
+  rating_count: 4
+  brief: 'ちょっとコワい顔だけど、性格は意外とカワイイ!?　“爬虫類顔”のイイ男・カイマンが人間の姿を取り戻すべく、彼を異形に変えた「魔法使い」に立ち向かう!!
+
+    ▼第24話／ラララ怪人くん▼第25話／ゴージャス＆モリモリ▼第26話／ブルーナイト・ランド▼第27話／嗚呼、『花煙』▼第28話／すてきなミートパイ▼第29話／珍キノコ出現!!▼第30話／キノコちゃん、いらっしゃ～い！●主な登場人物／カイマン（魔法で爬虫類の頭に変えられた男。かけられた魔法を解こうとしている）、ニカイドウ（食堂を経営するカイマンの友達。武術の心得もあるし、実は魔法使いでもある？）●あらすじ／ニカイドウと別れて、ひとり「魔法使いの世界」にやってきたカイマン。一文無しになり、空腹で座り込んでいると、近くで何やらケンカ騒ぎが発生。丹波社長というレストランの主と、そこの店員・福山に助太刀したカイマンは、相手を倒したお礼に食事をご馳走してもらい、そのままここで住み込みのバイトをすることに…（第24話）。●本巻の特徴／「魔法使いの世界」で4年に一度の“ブルーナイト”が、ついに開幕！　数多くの魔法使いたちが集まってパートナーを更新する会場に潜入したカイマンは、果たして目的の“十字目の男（＝栗鼠）”を見つけることが出来るのか…!?●その他の登場人物／藤田（相方・松村とホールに魔法の練習に来て、カイマンに襲われた）、煙（藤田の上役。部下がカイマンに殺されたのが気に入らず、復讐を決意）、恵比寿（爬虫類の魔法を使う女。カイマンに顔を傷つけられた）、心（煙の雇った殺し屋。先輩格。何でもバラす）、能井（煙の雇った殺し屋。後輩格。こちらは何でも直す）
+    、栗鼠（カイマンの口の中の男。煙に生首で発見され復活するが、その後逃走）'
+  external_url: https://book.douban.com/subject/3073946/
 - uuid: 0u79AQ54uF4WkBS452kB7G
   title: 渾名をくれ
   category: book
@@ -658,6 +1655,33 @@
   comment_text: '不论是画面还是主题都令人心为之震颤的大作。
 
     新井老师在后记里说这是一个有关信仰的故事。它也是一个探寻爱的故事。爱一个人，一定要爱他的全部吗？只是爱他爱自己这一点，或只是把对方作为美的信仰而爱，难道就是不完全不够深沉的爱吗？爱的缘由也许并不重要，重要的是它可以推动着痛苦挣扎的个体突破禁锢，向另一个个体展露丑陋粗鄙的自我。虽然不是一个复杂的故事，却是一个把爱的自我怀疑画得极其动人，绝对值得反复重读的故事。'
+  rating_grade: 10
+  rating_score: 8.3
+  rating_count: 7
+  brief: 'ジョゼは
+
+    おれの
+
+    神様だった。
+
+    おまえを独占するなんて、
+
+    どんなに望んでも叶わないと思ってた―—。
+
+    有名イラストレーター・天羽（あもう）と超人気モデルのジョゼは同居中。
+
+    天羽は美しいジョゼを愛し、ジョゼが他の男と寝ても、帰らない日が続いても、召使いのように従順に受け入れる。
+
+    「愛されるより愛したい」。それが天羽という男だった。
+
+    しかし、ジョゼの恋心が自分に向かっていることを知り、天羽の心中は——。
+
+    愛されることを望まない絵描きと、
+
+    対等な恋人になりたいスーパーモデルの
+
+    純粋すぎるラブストーリー。'
+  external_url: https://book.douban.com/subject/26825437/
 - uuid: 2xiNxvfcdFT3GLJQXg5VpN
   title: 时间的全球史
   category: book
@@ -665,6 +1689,15 @@
   created_time: '2021-07-12T03:06:55Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 4
+  brief: '时间是如此重要，人们须臾不可或缺，世界的运转都要依靠时间的度量。可时间又是如此虚无缥缈，看不见摸不着。那么我们现代人要如何来判断时间的流逝，以及确定具体时间的呢？而且，时间是否能在世界范围内获得一个统一的标准呢？身处非洲的人为什么会跟中国人有着同样的时间概念？我们怎么知道今晚从北京出发的航班明天会在什么时候降落在伦敦机场？
+
+    铁路、轮船、航空和电报通信的新网络使相距遥远的地方变得前所未有的接近，人们相互联系的意识加深，而时间的约束因素使得这种相互联系性面临着实际挑战。为了消除这种妨碍全球化进程的因素，自19世纪以来，人们就开始致力于建立全球统一时间标准的努力。本书通过研究近现代以来人们对标准化时间的追求，探讨了时间观念如何在全球化过程中得到发展，关于时间的意识如何在全球获得趋同的形态。同时，时间的标准化又如何对全球化进程发挥了基础性作用。
+
+    本书同时指出，时间的标准化一直到20世纪40年代还未完成，统一的日历也未实现。这表明，全球化是一个缓慢而不平衡的采纳和变异的过程，这加强了国家间的差异。
+
+    本书荣获美国“社会科学历史协会总统奖”（“Social Science History Association President''s Award”）。'
+  external_url: https://book.douban.com/subject/35456844/
 - uuid: 3M85dnJDwKpYgV3J7mV3qC
   title: 灵契
   category: book
@@ -672,6 +1705,14 @@
   created_time: '2021-07-08T11:41:47Z'
   shelf_type: progress
   comment_text: ''
+  rating_score: 7.2
+  rating_count: 24
+  brief: '一个身陷囹圄的灵媒，一位渴望自由的富家小姐，一群被时代困住的女人。
+
+    富家小姐玛格丽特见到女囚塞利娜·道斯，惊为天人。她唤起了她对于被囚的痛感，对自由的渴望，对未知生活的向往。她无法控制地频繁前往监狱，对塞利娜关照有加，从同情到认同，从共鸣到爱意，玛格丽特对塞利娜的感情一发不可收拾。但这个谜一样的女孩，到底是信口雌黄的欺诈犯，还是天赋卓群的奇才？
+
+    该小说为萨拉·沃特斯维多利亚三部曲的第二部，是一部充满叙述力量和文字力量的作品，对女性身处的情感困境与社会困境的揭示深刻而尖锐。'
+  external_url: https://book.douban.com/subject/26961102/
 - uuid: 5ZFWaUPw9elwPuDY66rH8X
   title: 为什么相信达尔文
   category: book
@@ -679,6 +1720,9 @@
   created_time: '2021-07-06T01:39:27Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 1
+  brief: 《为什么相信达尔文》将遗传学、古生物学、地质学、分子生物学及解剖学现代研究结果的许多线索编织在一起，严谨而优雅地证明了为什么说进化论不止是一项正确的理论，更是一个事实。
+  external_url: https://book.douban.com/subject/35447380/
 - uuid: 0Arwt8RqbHUCrrlyIbC3O3
   title: 'Satoshi Kon: The Illusionist'
   category: movie
@@ -686,6 +1730,12 @@
   created_time: '2021-07-02T02:23:44Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 5.9
+  rating_count: 46
+  brief: A subtle portrait of Japanese director Satoshi Kon by the specialist of Japanese
+    cinema Pascal-Alex Vincent and a dive into a rich work. With interviews of the
+    greatest Japanese, French and American directors inspired by his work.
+  external_url: https://movie.douban.com/subject/35409350/
 - uuid: 5yt0vStRjfecERoy2Vk3GG
   title: Word of Honor
   category: tv
@@ -693,6 +1743,12 @@
   created_time: '2021-06-23T01:52:56Z'
   shelf_type: complete
   comment_text: ''
+  rating_grade: 8
+  rating_score: 7.5
+  rating_count: 350
+  brief: A disillusioned leader of assassins sets out for the martial arts world,
+    where he encounters a bosom friend and becomes entangled in a conspiracy.
+  external_url: https://movie.douban.com/subject/34923491/
 - uuid: 2XTjC4uAk6yQKWVaucsspS
   title: Gorogoa
   category: game
@@ -700,6 +1756,12 @@
   created_time: '2021-06-19T15:42:06Z'
   shelf_type: complete
   comment_text: ''
+  rating_score: 9.4
+  rating_count: 381
+  brief: Gorogoa is a puzzle video game in development by Jason Roberts for Microsoft
+    Windows, Mac OS, iOS, and Android. The Windows and Mac versions will be released
+    in 2014 with the mobile version some time after.
+  external_url: https://www.douban.com/game/25822935/
 - uuid: 7V3xZL4DQRVJyc6GDVcoro
   title: るろうに剣心 最終章 The Beginning
   category: movie
@@ -707,6 +1769,12 @@
   created_time: '2021-06-19T03:58:56Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.0
+  rating_count: 201
+  brief: Before he was a protector, Kenshin was a fearsome assassin known as Battosai.
+    But when he meets gentle Tomoe Yukishiro, a beautiful young woman who carries
+    a huge burden in her heart, his life will change forever.
+  external_url: https://movie.douban.com/subject/33407124/
 - uuid: 3fwUCg9X4LWnVVdHM7IGnT
   title: Halston
   category: tv
@@ -714,6 +1782,12 @@
   created_time: '2021-06-19T02:19:36Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.5
+  rating_count: 42
+  brief: 限定剧集《侯斯顿传奇》讲述了这位传奇时装设计师（伊万·麦克格雷格饰）的故事，他用同名自创品牌建立起象征奢侈、性、地位和名声的时尚帝国，并定义了他所生活的时代（即
+    20 世纪 7、80 年代的纽约）— 直到一次恶意收购威胁要夺走“侯斯顿“这个名字，迫使他为保住自己最宝贵的资产而战。该剧集的监制团队包括瑞恩·墨菲、伊安·布瑞南、亚历克西斯·马丁·伍德尔、丹尼尔·米纳汉、伊万·麦克格雷格、克里斯婷·瓦陈、Killer
+    Films 的帕梅拉·科夫勒、埃里克·科夫通和沙里·怀特。米纳汉同时担任该剧集导演。
+  external_url: https://movie.douban.com/subject/30421253/
 - uuid: 0NrAR345AuUW8XdDMJgnhV
   title: Velvet Goldmine
   category: movie
@@ -721,6 +1795,12 @@
   created_time: '2021-06-15T15:50:32Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.1
+  rating_count: 467
+  brief: Almost a decade since larger-than-life glam-rock enigma Brian Slade disappeared
+    from public eye, an investigative journalist is on assignment to uncover the truth
+    behind his former idol.
+  external_url: https://movie.douban.com/subject/1294136/
 - uuid: 3I81q4duyoIUKuKwxLkfdk
   title: 古畑任三郎 最后之舞
   category: movie
@@ -728,6 +1808,13 @@
   created_time: '2021-06-03T09:06:34Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.9
+  rating_count: 40
+  brief: '“加贺美京子”是活跃在影视界的双胞胎姐妹花大野红叶（松岛菜菜子 饰）和大野枫（松岛菜菜子 饰）作为编剧所共用的笔名，姐姐红叶内向沉稳，善写对白，妹妹枫外向干练，精于构思，多年来姐妹俩互帮互助，合作无间，最新根据古畑任三郎（田村正和
+    饰）取材的剧集《鬼警部古驱三四郎》也大受好评。可是红叶疲惫之极，打算和妹妹分道扬镳，撰写自己喜欢的剧本。多年来的积怨，终于促使她向强势的妹妹举起手枪，并与之互换身份，伪装成“红叶”自杀的假想。此前借刑事剧的关系，单身的古畑似乎和枫产生些许的暧昧与好感，而今他却必须面对这一充满悲剧气息的双胞胎谋杀案……
+
+    本片为新春完结篇第三部。'
+  external_url: https://movie.douban.com/subject/10558406/
 - uuid: 1m0Vhn2ua0U9IxJ1b6VCJV
   title: Stranger Season 1
   category: tv
@@ -735,6 +1822,12 @@
   created_time: '2021-05-27T15:15:24Z'
   shelf_type: complete
   comment_text: ''
+  rating_grade: 8
+  rating_score: 9.2
+  rating_count: 630
+  brief: An unlikely partnership is forged, between a passionate cop and an emotionless
+    prosecutor, to bring an evasive serial killer to justice.
+  external_url: https://movie.douban.com/subject/26934346/
 - uuid: 66Ze8VIWIxW89GfGhQ4jY5
   title: Cencoroll
   category: movie
@@ -742,6 +1835,14 @@
   created_time: '2021-05-27T15:15:11Z'
   shelf_type: complete
   comment_text: ''
+  rating_grade: 8
+  rating_score: 7.6
+  rating_count: 126
+  brief: A giant monster sends a town's citizens into a panic, except for a girl named
+    Yuki and her schoolmate Tetsu. Tetsu happens to have his own strange creature
+    named Cenco as a pet. Another boy named Shuu controls the monster threatening
+    the town, and the stage is set for a battle.
+  external_url: https://movie.douban.com/subject/3861833/
 - uuid: 5j00Fc1va2b9B9lYCPpy6Z
   title: Knights of Sidonia Season 1
   category: tv
@@ -749,6 +1850,14 @@
   created_time: '2021-05-27T15:14:52Z'
   shelf_type: progress
   comment_text: ''
+  rating_score: 8.4
+  rating_count: 106
+  brief: '曾几何时，神秘生物奇居子入侵太阳系，致使人类流离失所，只能乘坐行星般大小的巨型飞船希德尼娅流浪在茫茫宇宙中。如是过了漫长的一千年，而今希德尼娅的居民们已有一百年未曾遭遇奇居子，不过他们从未放松警惕，培养了一代又一代操纵人形兵器“卫人”的驾驶员。某天，居住在地下的青年谷风长道（逢坂良太
+    配音）迫于饥饿爬到地面，偷米后被人抓住，后在舰长（大原沙耶香 配音）的授意下成为卫人驾驶员第628期的训练生，在这里他见到了有过一面之缘的善良女孩星白闲（洲崎绫
+    配音）、友好的第三性人科户濑伊扎那（丰崎爱生 配音）以及高傲刚愎的岐神海苔夫（樱井孝宏 配音）等人。未几，少年们外出执行采集任务，甚至却遭逢百年不见的奇居子。沉寂已久的宇宙战争再度拉开帷幕……
+
+    本片根据贰瓶勉的漫画原作改编。'
+  external_url: https://movie.douban.com/subject/24700703/
 - uuid: 1Q0agAU8zInrie6qyAsGTj
   title: Yarn
   category: movie
@@ -756,6 +1865,13 @@
   created_time: '2021-05-27T15:13:04Z'
   shelf_type: complete
   comment_text: ''
+  rating_score: 6.0
+  rating_count: 71
+  brief: Ren Takahashi and Aoi Sonoda were both born in 1989. They met for the first
+    time at the age of 13 and became each other's first love, but they separated.
+    At the age of 21, they met again. They were unable to undo their past. Now, they
+    are 31 years old.
+  external_url: https://movie.douban.com/subject/34281687/
 - uuid: 4HTuHPvVV1pkYt9LollWH7
   title: The Imperial Coroner
   category: tv
@@ -763,6 +1879,14 @@
   created_time: '2021-05-26T03:43:18Z'
   shelf_type: complete
   comment_text: ''
+  rating_grade: 8
+  rating_score: 7.8
+  rating_count: 420
+  brief: Born into a coroner family, Chu Chu teams up with the seemingly frail but
+    brilliant Prince Xiao Jinyu, who oversees criminal cases within the court. With
+    limited manpower and authority, the unlikely pair join forces to investigate a
+    mysterious case buried for 18 years.
+  external_url: https://movie.douban.com/subject/32581207/
 - uuid: 6qRa9OfBtCaRK7Yso0HzDh
   title: Wilderness
   category: movie
@@ -770,6 +1894,10 @@
   created_time: '2021-05-25T12:49:32Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.9
+  rating_count: 207
+  brief: 2017 Japanese two-part film by Yoshiyuki Kishi
+  external_url: https://movie.douban.com/subject/26842503/
 - uuid: 303KEcjHHNMIGD0of2OGct
   title: 心灵侦探城塚翡翠
   category: book
@@ -777,6 +1905,30 @@
   created_time: '2021-05-25T12:23:27Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.7
+  rating_count: 135
+  brief: '★2020年这本推理小说真厉害（宝岛社） TO1
+
+    ★2020年本格推理小说（原书房） TO1
+
+    ★2020年本格推理大奖（本格推理作家俱乐部） TO1
+
+    ★2019年SR之会推理小说奖（推理书友会） TO1
+
+    ★2019年Apple Books推理类佳小说 TO1
+
+    日本推理圈惊叹之作！
+
+    作者寄语+印签，献给中国读者！
+
+    日本插画师远田志帆精心绘制封面！
+
+    绫辻行人、有栖川有栖、青崎有吾、今村昌弘、斜线堂有纪、似鸟鸡、叶真中显……各大名家赞不绝口！
+
+    内容简介：
+
+    在能够通灵的女子——城塚翡翠的帮助下，推理小说作家香月史郎协助警察破获了一起又一起杀人案。城塚翡翠靠灵视获知凶手，香月史郎以此倒推作案手法，构建推理。随着他们的合作越来越密切，死亡也在慢慢地向城塚翡翠靠近……'
+  external_url: https://book.douban.com/subject/35296788/
 - uuid: 6NbRZHp15mhuXWQwj7mKrF
   title: 逊色
   category: book
@@ -784,6 +1936,35 @@
   created_time: '2021-05-21T15:42:10Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.4
+  rating_count: 19
+  brief: '！面对任何基于性别刻板印象产生的不公偏见，请在本书指导下予以回击！
+
+    《逊色：科学对女性做错了什么》旨在通过还原生命科学领域性别研究的基本路径，揭示出人们对性别（尤其女性）的刻板影响。在人类历史上，性别差异带来的社会差异使女性在很长一段时间内处于次等地位。人们普遍认为，她们体格虚弱、思想软弱，她们只是男性的附属品。连达尔文也声称女性处于进化的较低阶段。在科学研究领域，科学家们（主要是男性）不断发现所谓新的证据来支持这种既有主张。从智力到情感，从认知到行为，科学在不断地告诉我们，男人和女人是根本不同的。但这并不是故事的全部。一波巨大的研究浪潮如今正在刷新我们的固有偏见。两性之间的差异正在被重新定义。
+
+    本书作者安吉拉·萨伊尼将一系列令人着迷且极其必要的关于女性的新科学编织在一起，揭示女性的身体和思想是如何被重新发现的。她结合生物学、心理学、神经科学和人类学中的性别研究，探索了更加深层的个人和社会意义。与此同时，作者以一种较为中立的科学表述向读者还原性别研究在科学领域的困难之处，借此传达出克制且理性的科学态度，这也是所有科普作品应有的价值内涵。
+
+    ---------------------------------------------------
+
+    媒体推荐：
+
+    这是一本打破性别刻板印象的、具有启发性的好书。萨伊尼利用大量数据，为读者提供了一个迫切需要的解释，以此来说明长久以来，即使是最为公正的科学研究领域，也不知不觉成为了父权制社会偏见的助推器。这本书也给科学界的其他成员造成了重要的挑战：承认并纠正根深蒂固的性别偏见，重新审视女性在人类进化史上的作用，对任何性别都是有益的。
+
+    ——《英国独立报》
+
+    启蒙运动带来了科学、哲学和艺术革命，同时也引发了人们对宗教信仰的尊重。但这个时代也创造了一个关于女性的叙事——她们在智力上不如男性。科学记者萨伊尼认为，科学界长久以来排斥女性，科学的过程充斥着固有偏见，
+    萨伊尼表示，新的科学成果和社会意识正在推翻大量的性别刻板影响，但很多问题仍然从技术与观念上悬而未决。
+
+    ——《科学美国人》
+
+    这是一本颇有分量的著作，语言优美、叙事引人入胜，萨伊尼从人类学、演化史、心理学和神经科学等多个角度为其论点提供了确凿的证据。她对无意识偏见的论证几乎难以反驳，所以，不管你对性别和平等有什么看法，先读读这本书。
+
+    ——《经济学人》
+
+    我们应当从认识上确立一些对性别区别的判断标准，这种标准必然应当从科学认识入手。
+
+    ——《卫报》'
+  external_url: https://book.douban.com/subject/35321248/
 - uuid: 5MVYur38w5td5asMzQR9Xk
   title: We. the Revolution
   category: game
@@ -791,6 +1972,27 @@
   created_time: '2021-05-21T15:35:32Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 4
+  brief: 'We. The Revolution is a unique game with a singular art style set in the
+    blood-soaked and paranoid world of the French Revolution, where often you could
+    not tell a friend from an enemy. As a judge of the Revolutionary Tribunal, you
+    will have to trudge through this setting passing sentences, playing a dangerous
+    political game, and doing everything in your power to not to be guillotined as
+    an enemy of revolution. At the end of a day you will also confront your decisions
+    with your family and very often they will see it differently.
+
+
+    We. The Revolution will put you in morally ambiguous situations in which there
+    are no obvious solutions, and the decisions you make are never unambiguous...
+
+
+    Paris, the times of the French Revolution. The Player controls a Judge - an alcoholic
+    and a gambler - of The Revolutionary Tribunal. His objective is to preside over
+    court proceedings, judging people brought in front of him - revolutionaries and
+    their enemies, criminals and ordinary citizens. Along the course of the story,
+    the protagonist will be expanding his influence over XVIIIth-century Paris, but
+    at the same time will be forced to fight for the lives of his family and his own.'
+  external_url: https://www.douban.com/game/27173106/
 - uuid: 279zmWkeqQ1I3zBo6cEr42
   title: The Hundred Years' War on Palestine
   category: book
@@ -798,6 +2000,31 @@
   created_time: '2021-05-19T02:08:54Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 1
+  brief: 'A landmark history of one hundred years of war waged against the Palestinians
+    from the foremost US historian of the Middle East, told through pivotal events
+    and family historyIn 1899, Yusuf Diya al-Khalidi, mayor of Jerusalem, alarmed
+    by the Zionist call to create a Jewish national home in Palestine, wrote a letter
+    aimed at Theodore Herzl: the country had an indigenous people who would not easily
+    accept their own displacement. He warned of the perils ahead, ending his note,
+    “in the name of God, let Palestine be left alone.” Thus Rashid Khalidi, al-Khalidi’s
+    great-great-nephew, begins this sweeping history, the first general account of
+    the conflict told from an explicitly Palestinian perspective.Drawing on a wealth
+    of untapped archival materials and the reports of generations of family members―mayors,
+    judges, scholars, diplomats, and journalists―The Hundred Years'' War on Palestine
+    upends accepted interpretations of the conflict, which tend, at best, to describe
+    a tragic clash between two peoples with claims to the same territory. Instead,
+    Khalidi traces a hundred years of colonial war on the Palestinians, waged first
+    by the Zionist movement and then Israel, but backed by Britain and the United
+    States, the great powers of the age. He highlights the key episodes in this colonial
+    campaign, from the 1917 Balfour Declaration to the destruction of Palestine in
+    1948, from Israel’s 1982 invation of Lebanon to the endless and futile peace process.
+    Original, authoritative, and important, The Hundred Years'' War on Palestine is
+    not a chronicle of victimization, nor does it whitewash the mistakes of Palestinian
+    leaders or deny the emergence of national movements on both sides. In reevaluting
+    the forces arrayed against the Palestinians, it offers an illuminating new view
+    of a conflict that continues to this day.'
+  external_url: https://book.douban.com/subject/32815562/
 - uuid: 21piFddz0SdXpEGRt8KhS9
   title: Modern Masters (现代艺术大师)
   category: tv
@@ -805,6 +2032,11 @@
   created_time: '2021-05-17T10:06:08Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 9.1
+  rating_count: 62
+  brief: 《现代艺术大师》是英国广播公司BBC推出的一档电视系列节目，它由四部分组成，分别详细介绍了20世纪的四位重要的艺术大师：安迪·沃霍尔（Andy Warhol）、马蒂斯（Henri
+    Matisse）、毕加索（Pablo Picasso）和达利（Salvador Dali）的工作与生活。在片中，镜头跟随主持人Alastair Sooke的脚步，走访了四位艺术家们生前的居所、艺廊及博物馆，甚至是他们最爱的餐厅等地，向观众展示了他们伟大的艺术贡献以及惊人的后世影响力。环顾四周，麦当娜的专辑封面、米菲兔的文具、甚至是你家的沙发和电话，也许就来源于这四位大师的创作……
+  external_url: https://movie.douban.com/subject/4850393/
 - uuid: 2z709fwbShuQnmXQ0Ff8K3
   title: Memories
   category: movie
@@ -812,6 +2044,13 @@
   created_time: '2021-05-17T08:40:25Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.6
+  rating_count: 603
+  brief: In this anime anthology, a salvage ship crew happens upon a haunted vessel
+    in "Magnetic Rose"; a cold tablet turns a lab worker into a biological weapon
+    in "Stink Bomb"; and an urban populace carries on an endless war with an unseen
+    foe in "Cannon Fodder."
+  external_url: https://movie.douban.com/subject/1307897/
 - uuid: 7kN9XmR8qt1ZrfM433f8SY
   title: 86 Eighty-Six
   category: tv
@@ -819,6 +2058,11 @@
   created_time: '2021-04-26T08:39:22Z'
   shelf_type: progress
   comment_text: ''
+  rating_score: 7.5
+  rating_count: 88
+  brief: When the Republic is attacked, a group of pilots considered subhuman by their
+    own country go to war under the command of a sympathetic officer.
+  external_url: https://movie.douban.com/subject/33392923/
 - uuid: 4HFlEj5fF8w4Zxa6y3xgQq
   title: Odd Taxi
   category: tv
@@ -826,6 +2070,10 @@
   created_time: '2021-04-25T05:09:22Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 9.2
+  rating_count: 982
+  brief: 41岁的出租车司机小户川没有家人，不太跟他人有瓜葛，没几个熟人。他的乘客都是一些怪人。跟乘客看似无关痛痒的对话当中，隐藏着一名失踪少女的线索。
+  external_url: https://movie.douban.com/subject/35332568/
 - uuid: 1E9sYdRuYV7thqCEg5uEdN
   title: 煋红
   category: tv
@@ -833,6 +2081,18 @@
   created_time: '2021-04-25T05:09:18Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 6.8
+  rating_count: 12
+  brief: '时值大正十二年，东京的夜晚，那些将会出现。他们是潜藏在黑暗中，啜饮人类鲜血的吸血鬼，在更久远的时代就隐身居住在这个世界。陆军内部创设了第十六特务队来管理他们，通称「零机关」。
+
+    这个部队是中岛中将为了对抗近代化列强诸国的情报战而创设，但眼下零机关的任务，是对应暗藏在东京的吸血鬼事件。被分配到此项工作的是──最强人类的前田义信大佐，国内等级最高的吸血鬼且机关新人栗栖秀太郎，智力是规格外的山上德一，从江户时代就存在至今的须和（暂译，原文スワ），喜爱未衰老大脑的疯狂科学家竹内（暂译，原文タケウチ）。
+
+    ──以上，是零机关实行部队的成员。
+
+    不断增加的吸血鬼们，暗中行动的影子，神秘人工血液的存在，冷眼静观这些事态的是，虽然年龄超过300岁，外表却与小孩无异的S等级吸血鬼戴夫罗特（暂译，原文デフロット）。
+
+    零机关今日，穿梭于大正浪漫的夜晚之中。'
+  external_url: https://movie.douban.com/subject/34966370/
 - uuid: 77t8AvUOWSnKHrSWXYUgxk
   title: 编剧心理学
   category: book
@@ -840,6 +2100,47 @@
   created_time: '2021-04-14T06:07:42Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 3
+  brief: '一套以经典心理学理论建构的编剧法则
+
+    剖析剧本背后冲突结构，完善角色心理轨迹
+
+    ◎应用弗洛伊德精神官能冲突原理构建剧情，强化人物深度
+
+    ◎以荣格原型理论塑造电影角色，满足观众潜意识需求
+
+    ◎完整呈现“英雄旅程”结构模型，创作真实可信的故事情节
+
+    [ 内容简介 ]
+
+    这是一本从心理学 角度分析剧本创作原理的编剧教程。书中分别从西格蒙德·弗洛伊德、埃里克·埃里克森、卡尔·荣格、阿尔弗雷德·阿德勒等心理学名家的理论出发，对人物塑造、故事构建和冲突发展进行了全面分析与讲解。每章章末皆配有相关习题，加强读者对知识点的理解，激发崭新的创作灵感。你将从本书中学习到如何创造有说服力的动机和令人信服的认同发展，以及塑造拥有真实情感的人物原型。
+
+    [ 推荐语 ]
+
+    当尹迪克博士致力于将电影剧本的写作便利化时，每一位喜爱电影的人都会发现，对我们而言，情节与角色背后的心理学分析真是一场盛宴。编剧、电影制作人、心理学家以及电影狂热者们都会发现他的书很吸引人，而且充满启示。
+
+    ——肯德尔·桑顿博士，美国道林学院心理学助教
+
+    本书对编剧、电影制作人、电影分析者以及电影学和心理学的学生而言，是一本必读的书。本书的目的就是要成为那些渴望写出成功剧本，或拍出成功电影之人的宝典。尹迪克博士对那些复杂的心理学概念、角色特征以及情节线的叙述是清晰而且直接的。他的书直接对角色发展、人物塑造以及剧本分析提供了具体的帮助。
+
+    ——苏珊娜·约翰逊博士，心理学教授，《女同性恋父母》、《男同性恋婴儿潮》作者
+
+    尹迪克博士的书对心理学知识如何阐明与引导电影拍摄的论述，是全面且深具洞察力的。毫无疑问，本书对于编剧和任何有兴趣了解电影工业中故事讲述的复杂性的人来说，是一本必读的书。
+
+    ——莫拉·皮洛蒂博士，美国道林学院心理学助教
+
+    在电影心理学方面，你无法找到另一个更清晰或更精确的引导了。对于电影编剧和铁杆粉丝而言，这是一个既杰出又深具启示的伴侣。书中透彻而深情的论述，为我们这个时代的文艺心理学理论如何被运用在无数伟大的影片中，做了一次极佳的展示与导览。
+
+    ——马库斯·C·泰尔博士，临床心理学家，美国道林学院心理学副教授
+
+    即使是最有经验的作家，可能也会遗忘那些重要的知识，即用来对写作方向错误的剧本，或太接近于人类表面冲突的剧本进行改正的知识。对电影编剧来说，尹迪克的书好比是海洋上的信风，带领他们在孤独的航行中，于预期时间之内驶进港口。
+
+    ——斯图尔特·费斯修夫博士，编剧，《媒介心理学期刊》资深编辑，美国加州州立大学洛杉矶分校媒介心理学教授
+
+    这不仅是一本关于剧作的书。对于任何对电影制作产业有兴趣的人，这都是一本必读的书。在理解情节、角色发展，以及故事讲述艺术等背后的心理学知识方面，本书是一本全面性的指引手册。
+
+    ——罗伯特·C·迪莱，作家，锡达格罗夫娱乐公司'
+  external_url: https://book.douban.com/subject/25885237/
 - uuid: 1ixBSCM4W7JFPoOEIUOXCf
   title: 音乐是怎么变成免费午餐的
   category: book
@@ -847,6 +2148,20 @@
   created_time: '2021-04-08T14:40:00Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.6
+  rating_count: 16
+  brief: '《华盛顿邮报》《金融时报》《时代》《福布斯》年度最佳图书奖
+
+    当整个世代犯下同一个罪行会造成怎样的后果？
+
+    过去，我们听音乐需要购买磁带、CD，那时的音乐是要付费的；但不知从何时开始，音乐居然成了网络上点一下鼠标即可享用的免费午餐！
+
+    本书作者斯蒂芬•维特花费五年时间、飞越美 欧亚三大洲写成这本“盗版音乐发展史”，抽丝剥茧，探究数字音乐盗版的真正源头。
+
+    维特从德国开始，造访了发明MP3音频格式的声音工程师们；接着来到纽约，找到捧红美国“国民天后”泰勒•斯威夫特等流行歌手的唱片业大亨；再转向苏格兰场和美国联邦调查局，然后一路追查到北卡罗莱纳州西部小镇的一名CD制造厂员工，及其背后在11年时间里泄露超过两万张专辑的“音乐爱好者小组”；最后进入互联网的黑暗深处，挖掘出音乐产业从巅峰迅速没落的惊人真相。
+
+    这不仅是一个关于音乐产业的故事，更是一段从未被讲述过的互联网历史。'
+  external_url: https://book.douban.com/subject/34650132/
 - uuid: 6SBJscqU4bxPKq1obo8Y3n
   title: Murder Among the Mormons
   category: tv
@@ -854,6 +2169,10 @@
   created_time: '2021-04-06T03:29:03Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.8
+  rating_count: 33
+  brief: Netflix纪录剧集《摩门教谋杀案》(Murder Among the Mormons，暂译)释出繁体中字正式预告！该剧由贾里德·赫斯、泰勒·米森执导。剧集以前所未有的全面角度，回顾摩门社群内最令人惊骇的罪案，审视背后的犯罪首脑。剧集细探盐湖城发生的三起炸弹爆炸案，罪案导致两人死亡，盐湖城人心惶惶。第三名受害者马克·霍夫曼是一位知名收藏家，专门收藏珍稀的古籍文献，包括不甚光彩的《蝾螈手札》，内容足以撼动摩门教的根基。这几起谋杀案件冲击了摩门教的核心，加上调查人员在霍夫曼车上发现众多毁损的早期摩门手札与日记，使得整个摩门社群掀起轩然大波。霍夫曼在生死关头挣扎，调查人员则加紧脚步，设法查出真相。该剧将于3月3日登陆Netflix。
+  external_url: https://movie.douban.com/subject/35371736/
 - uuid: 0AIegBdrwIAGiuyMcRaUKj
   title: 'The Penthouse: War in Life (The Penthouse : War in life 2)'
   category: tv
@@ -861,6 +2180,15 @@
   created_time: '2021-04-06T03:27:47Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 6.6
+  rating_count: 67
+  brief: Seo Jin and Dan Tae eventually get rid of everyone who was in their way.
+    They shamelessly frame Yoon Hee for the murder of Su Ryeon and even cover up the
+    death of Seol A. The residents of Hera Palace believe everything will return to
+    how it used to be. However, the tides change when Yoon Hee escapes prison and
+    Eun Byeol discovers the truth. Their mysterious fates are still yet to be seen.
+    Will they manage to protect their precious palace until the very end?
+  external_url: https://movie.douban.com/subject/35306371/
 - uuid: 2B8BhGvJCMDdHXW3Pz5Ino
   title: 关于那个人的备忘录
   category: book
@@ -868,6 +2196,22 @@
   created_time: '2021-03-31T13:26:46Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.8
+  rating_count: 100
+  brief: '◎脑子里的记忆可信，还是写下来的文字可信？
+
+    ◎电波系推理小说  超能力与反超能力
+
+    看完整本书后再翻回开头，或许会感到脊背发凉。
+
+    ★内容介绍
+
+    青年二吉在家中醒来，一时茫然，直到打开一个笔记本，他才意识到问题的严重性：自己患有记忆方面的疾病，为了融入正常生活，会把重要事项都记在笔记本上。
+
+    二吉接受了这个现实，打算努力依靠笔记本活下去，却没想到偶遇了一位“怪人”，并被扯入一桩故意伤人事件之中。
+
+    二吉能凭借这本笔记本让真凶归案吗？完全相信笔记本上的内容又真的明智吗？'
+  external_url: https://book.douban.com/subject/35309262/
 - uuid: 5LDEu1MIIfTaKUkwPSKcgi
   title: 中国人必须走
   category: book
@@ -875,6 +2219,44 @@
   created_time: '2021-03-20T06:32:59Z'
   shelf_type: wishlist
   comment_text: ''
+  brief: '1885年，美国西部爆发反华暴力。怀俄明领地，华人矿工惨遭屠杀；全加利福尼亚州的社区与西北太平洋地区，上千名华人移民被骚扰、袭击，惨遭驱逐。贝丝•廖-威廉姆斯阐释了美国的移民政策是如何煽动这一系列的暴力，以及这些暴力如何反过来催生了美国新的排他主义政策。廖
+    -威廉姆斯最终认为，对华人的驱逐和排斥使得现代美国诞生了“外国人”的概念。
+
+    .
+
+    《中国人必须离开》的时间线起始于19世纪50年代，适逢联邦边境控制严格区分美国公民与外国人的前夕。在美国西部，华工数十年来砍树、铺路，面临着日益加剧的种族冲突和动乱侵扰。为应对骚乱，国会通过了1882年《排华法案》，首次尝试以种族和阶层为标准禁止外国移民。由于这一史无前例的联邦边境管控试验并未成功减缓华人移民入境，民团介入，试图亲自掌控事态。又因担心群众暴动进一步扩散，美国政策制定者变本加厉，试着将中国人拒之门外。他们不仅全面改革了移民法，还从此改写了美国同中国的外交关系。
+
+    .
+
+    通过在这个暴力时代重新找回现代美国的“外国人”，廖-威廉姆斯重申了排华史在美国历史上的重要地位。正如《中国人必须离开》所阐明的那样，反华法律及反华暴力仍影响着今天在美的外国移民。如今，仇外心理在美国重新抬头，其源头或可追溯至过去对于“异教徒中国佬”的巨大恐惧心理。
+
+    .
+
+    【本书获誉】
+
+    “《中国人必须离开》展现了一个曾不断拓展被奴役者和印第安人公民身份的国家，是如何以一种细碎、断续的方式，否定其他阶层的群体被纳入国籍的权利……种族暴力和社区的回避读起来相当残忍。廖-威廉姆斯尤其擅长调用驱逐法案通过之后，对居住在美国的华人心理上的影响。”——Rebecca
+    Onion, 美国Slate杂志
+
+    .
+
+    “本书重述了19世纪中后期美国白人工人针对华人移民的暴力，以及开始限制、后来驱逐华工这一系列法律的制定。贝丝•廖-威廉姆斯以她颇具技巧性的叙事，编织出种族歧视和排外主义的历史故事，在今天依然能引起读者的共鸣。”——Andrea
+    Worden,《南华早报》
+
+    .
+
+    “细致入微的调查和大胆运用概念，廖-威廉姆斯利用‘规模’透镜焦距的微妙变化，从地方、区域和国家等不同层面比照了反华运动。这段社会史通过强调反华暴力和地方自治的目标变化（从限制到驱逐），及两者在推进华人移民管制方面的作用，极大地重塑了既有的排华编年史。”——Madeline
+    Y. Hsu，《亚裔美国人历史：一段非常简短的介绍》作者
+
+    .
+
+    “《中国人必须离开》所呈现的关于种族暴力的有力论证再及时不过。它说明了为什么19世纪美国西部针对华人的大屠杀在今天仍能引起共鸣。白人民族主义者将华人移民视作他们家园和工作的威胁，并指责美国政府未能成功封锁边界。”——Richard
+    White，《其所代表的共和国：重建和镀金时代（1865-1896）的美国》作者
+
+    .
+
+    “《中国人必须离开》从地方层面无缝过渡到国际层面，提供了一个关于排华的引人入胜、文笔优美的新叙事，这种叙事铺陈了中国人的声音和经历，为我们理解移民和边界做出了重要贡献。”——Karl
+    Jacoby，哥伦比亚大学'
+  external_url: https://book.douban.com/subject/34889905/
 - uuid: 1s1mt5v10bfCLCqaHkWHZj
   title: ITO
   category: movie
@@ -882,6 +2264,10 @@
   created_time: '2021-03-19T08:24:20Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.1
+  rating_count: 9
+  brief: 16岁的高中女生相马丝（驹井莲）的特长是弹三味线。有一天，她开始在津轻的女仆咖啡店打工，她的生活也发生了翻天覆地的变化。
+  external_url: https://movie.douban.com/subject/35173912/
 - uuid: 3nwBQJcG71Lf8frCtsQvIq
   title: The Capture Season 2
   category: tv
@@ -889,6 +2275,11 @@
   created_time: '2021-03-15T10:36:10Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 9.0
+  rating_count: 224
+  brief: When a British soldier is charged with a crime, the tenacious young detective
+    handling his case begins to uncover a multi-layered conspiracy.
+  external_url: https://movie.douban.com/subject/35088783/
 - uuid: 4vgQtQeE19kO86LiipBqAv
   title: 冰上的尤里 剧场版
   category: movie
@@ -896,6 +2287,8 @@
   created_time: '2021-03-15T10:33:42Z'
   shelf_type: wishlist
   comment_text: ''
+  brief: 『Yuri on ICE』完全新作剧场版制作决定。
+  external_url: https://movie.douban.com/subject/27034769/
 - uuid: 2dH04O297p4vpu6JhYFhk9
   title: 'Knights of Sidonia: The Star Where Love is Spun'
   category: movie
@@ -903,6 +2296,10 @@
   created_time: '2021-03-15T10:31:42Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.4
+  rating_count: 25
+  brief: 2021 Japanese anime film
+  external_url: https://movie.douban.com/subject/35128768/
 - uuid: 4sIUbRoO9jlOlPBLJquYua
   title: 新神
   category: book
@@ -910,6 +2307,30 @@
   created_time: '2021-03-10T17:03:13Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 4
+  brief: '一個時代的逝去，意味著某些神靈的消散……在這信仰式微的時代，我們需要另一種「信仰的可能」！
+
+    聯合文學小說新人獎、教育部文藝創作獎、瀚邦文學獎、金車奇幻小說獎得主──邱常婷，從「怪物之鄉」到「新神」，跨越奇幻、兒童、類型、文學書寫，對台灣社會百態的著墨、
+    對環境議題的關注、對文化現象的體悟。
+
+    張亦絢（作家）：常婷或許就是未來二十年裡，將帶來最強刺激與最大可能性的台灣小說家之一。」
+
+    蕞爾小島在各種族裔、文化與信仰間相互震盪下，處處充滿微小信仰、流動各種信念，舊的鬼魅形貌已隨著時代隱沒，新的神靈意涵於焉而生。
+
+    邱常婷的中篇小說集《新神》，收入五則中篇小說，集現實與奇幻於一體，各自獨立卻又巧妙串接：
+
+    〈千萬傷疤〉中阿麗莎與小麥的水火邂逅，融道教乩童文化╱BDSM密教儀式的肉身苦痛，開啟另一扇長大成人的門扉；
+
+    〈花〉爬梳家族生命記憶的酒店女子，在現實生活與記憶朦朧間，一步步接近外婆口中「花精」的真相；
+
+    〈火夢〉描繪出身東部的戴姨，為抽絲剝繭女兒遭逢的意外，再度喚起童年與部落火神首次連結的命定時刻；
+
+    〈殺死香蕉樹〉敘說車禍意外撞來的謎樣女子品琴和大學生透露的家族祕密、是非矛盾，都將被砍殺如香蕉樹塊莖，在死亡前懺悔；
+
+    〈群山白且冷〉遭逢風災的小鎮，死傷、失蹤未知，鎮警巴布與老神父盧卡欲追索失蹤的孩童，在亡魂鬼魅徘迴的山林間，意外地發現了濕漉漉的祖靈之境……
+
+    《新神》五則中篇小說，角色間微妙連結，以不同的面相照見人們生活中微小的信仰，或有歷史文化的脈絡可循，或純然只是他們自己的幻想，這些面貌不清的嶄新神靈，都將引領眾人前往未知遠方。'
+  external_url: https://book.douban.com/subject/34433453/
 - uuid: 1RXkTv6F3WLxS82XxvQYXu
   title: 'Evangelion: 3.0+1.0'
   category: movie
@@ -917,6 +2338,10 @@
   created_time: '2021-03-08T14:23:07Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.8
+  rating_count: 760
+  brief: 2021 film directed by Hideaki Anno
+  external_url: https://movie.douban.com/subject/10428501/
 - uuid: 5xe7qNrtNZmN83ngQSp6wH
   title: 希腊内战
   category: book
@@ -924,6 +2349,27 @@
   created_time: '2021-03-06T05:07:13Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 2
+  brief: '二战临近尾声之际，德军撤退后尚未来得及喘息片刻的希腊社会又陷入夺取战后主导权之争，原本截然对立的两个政治派别间的零星冲突迅速升级为血腥的全面内战。
+
+    .
+
+    而英国、苏联、南斯拉夫、保加利亚、阿尔巴尼亚、美国势力的插足，让内战变成了一场代理人战争，一场“国际内战”。
+
+    .
+
+    但是 ，这场希腊人的自相残杀是否不可避免 ?
+
+    .
+
+    现代希腊在严重经济危机中痛苦挣扎，折磨希腊社会的分歧永不会沉睡。
+
+    .
+
+    .
+
+    这是一部研究希腊内战及其对第二次世界大战后世界深刻影响的历史书。作者利用亲历者的采访、回忆录、日记，以及大量希腊、美国和英国的解密档案，对希腊近代史中的民众分裂、极端化进行了极具深度的剖析，并描绘了在希腊大地上，英国、苏联、南斯拉夫、保加利亚、阿尔巴尼亚、美国等大国是如何进行政治博弈，进而影响了整个希腊内战进程的。'
+  external_url: https://book.douban.com/subject/35272749/
 - uuid: 1QJFRkzZ79fiCsE674YUkg
   title: 简约主义音乐家
   category: book
@@ -931,6 +2377,8 @@
   created_time: '2021-03-05T13:12:30Z'
   shelf_type: wishlist
   comment_text: ''
+  brief: 简约主义可算是在二十世纪后期出现的、受欢迎的音乐会音乐风格，赢得了各类听众—摇滚乐歌迷、爵士迷和古典乐爱好者的喜爱。但简约主义美学不乏争议：反对者讨厌它的重复和单调，批评它不过是流行乐戴上了艺术的假面具；支持者认为它令人愉悦、充满活力，把古典、流行和非西方音乐元素结合在一起，修补了作曲家与听众之间存在已久的裂痕。&amp;middot;亚当斯、梅乐迪斯杨以及欧洲作曲家如迈克尔奈曼、路易斯安德里森和阿帕特)的语境中才能得到正确认识。本书是第一本写给普通大众的关于简约主义的书，追踪简约主义作曲家们的生平，讨论他们杰出的作品，并且考察他们得以成长的艺术氛围。
+  external_url: https://book.douban.com/subject/35265763/
 - uuid: 5VvfCul9SSJ2thCKrSRjLZ
   title: Klara and the Sun
   category: book
@@ -938,6 +2386,14 @@
   created_time: '2021-03-04T11:01:03Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.0
+  rating_count: 20
+  brief: From the bestselling and Booker Prize winning author of Never Let me Go and
+    The Remains of the Day, a stunning new novel - his first since winning the Nobel
+    Prize in Literature - that asks, what does it mean to love? A thrilling feat of
+    world-building, a novel of exquisite tenderness and impeccable restraint, Klara
+    and the Sun is a magnificent achievement, and an international literary event.
+  external_url: https://book.douban.com/subject/35113983/
 - uuid: 4ur6cjGvtZA5TLaJ3b4NHw
   title: My Best Friend’s Story
   category: tv
@@ -945,6 +2401,13 @@
   created_time: '2021-02-28T15:07:18Z'
   shelf_type: complete
   comment_text: ''
+  rating_grade: 4
+  rating_score: 5.6
+  rating_count: 114
+  brief: '蒋南孙（刘诗诗 饰）和朱锁锁（倪妮 饰）出生在两个截然相反的家庭之中，但这并没能阻碍她们成为彼此最要好的朋友。她们从很小的时候起就相识了，相互陪伴着度过了无忧无虑的童年时光。蒋南孙是衔着金汤匙出生的千金小姐，虽然从小就是乖乖女的人设，但她的内心里其实潜藏了一股叛逆的力量。朱锁锁成长于破碎的家庭之中，因此对婚姻和家庭有着无限的渴望。
+
+    家庭和爱情的双重变故让蒋南孙无所适从，在这个节骨眼上，是朱锁锁挺身而出收留了无处可去的蒋南孙，在朱锁锁的帮助之下，蒋南孙坚持完成了学业，踏入职场。而终于如愿以偿结婚成家的朱锁锁，却在婚后遭遇了情感变故，此时蒋南孙就成为了她唯一的避风港湾，两个女孩相互扶持，相互治愈。'
+  external_url: https://movie.douban.com/subject/30122638/
 - uuid: 10M9qnZaiX6A0mS9GFVS8p
   title: The Courier
   category: movie
@@ -952,6 +2415,10 @@
   created_time: '2021-02-26T13:26:09Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.2
+  rating_count: 98
+  brief: 2020 film directed by Dominic Cooke
+  external_url: https://movie.douban.com/subject/30212001/
 - uuid: 6u1fA2O1kTZRQtrihzzb1V
   title: 玉龙雪山
   category: book
@@ -959,6 +2426,8 @@
   created_time: '2021-02-23T14:34:36Z'
   shelf_type: wishlist
   comment_text: ''
+  brief: 以清代和云南为背景的侦探小说，令人耳目一新。
+  external_url: https://book.douban.com/subject/35370387/
 - uuid: 7aSM5tZoHrGlR0AKpeuzTd
   title: 蜘蛛女之吻
   category: book
@@ -966,6 +2435,10 @@
   created_time: '2021-02-21T16:36:24Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.8
+  rating_count: 27
+  brief: 瓦伦丁，一个追求正义的左派革命青年；莫利纳，一个不关心政治却沉溺于电影的人。两人性情迥异，却一同被关在布宜诺斯艾利斯的一间囚室里。为了缓解孤独、忧惧，他们只能靠没完没了的聊天来打发漫长的时间。在交谈中，莫利纳不断地回忆起他钟爱的电影，而瓦伦丁也逐渐坦露自己的心声……
+  external_url: https://book.douban.com/subject/35136485/
 - uuid: 3Nc3DNGPkMycUmU2cdTmYU
   title: Economics Rules
   category: book
@@ -973,6 +2446,39 @@
   created_time: '2021-02-18T16:33:35Z'
   shelf_type: progress
   comment_text: ''
+  brief: 'In the wake of the financial crisis and the Great Recession, economics seems
+    anything but a science. In this sharp, masterfully argued book, Dani Rodrik, a
+    leading critic from within, takes a close look at economics to examine when it
+    falls short and when it works, to give a surprisingly upbeat account of the discipline.
+
+    Drawing on the history of the field and his deep experience as a practitioner,
+    Rodrik argues that economics can be a powerful tool that improves the world―but
+    only when economists abandon universal theories and focus on getting the context
+    right. Economics Rules argues that the discipline''s much-derided mathematical
+    models are its true strength. Models are the tools that make economics a science.
+
+    Too often, however, economists mistake a model for the model that applies everywhere
+    and at all times. In six chapters that trace his discipline from Adam Smith to
+    present-day work on globalization, Rodrik shows how diverse situations call for
+    different models. Each model tells a partial story about how the world works.
+    These stories offer wide-ranging, and sometimes contradictory, lessons―just as
+    children’s fables offer diverse morals.
+
+    Whether the question concerns the rise of global inequality, the consequences
+    of free trade, or the value of deficit spending, Rodrik explains how using the
+    right models can deliver valuable new insights about social reality and public
+    policy. Beyond the science, economics requires the craft to apply suitable models
+    to the context.
+
+    The 2008 collapse of Lehman Brothers challenged many economists'' deepest assumptions
+    about free markets. Rodrik reveals that economists'' model toolkit is much richer
+    than these free-market models. With pragmatic model selection, economists can
+    develop successful antipoverty programs in Mexico, growth strategies in Africa,
+    and intelligent remedies for domestic inequality.
+
+    At once a forceful critique and defense of the discipline, Economics Rules charts
+    a path toward a more humble but more effective science.'
+  external_url: https://book.douban.com/subject/26653891/
 - uuid: 7UeiTOA9TsMtZ8FdrPjlgT
   title: 羣青 上
   category: book
@@ -980,6 +2486,10 @@
   created_time: '2021-02-18T15:13:12Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 9.0
+  rating_count: 11
+  brief: 自らの夫を殺させた女と、愛する人の頼みで殺したレズビアン。共犯者となった2人の女は“他人"を巻き込みながら逃避行を続けるが…!? 圧倒的なリアリティーで漫画界を震撼させる衝撃作!!
+  external_url: https://book.douban.com/subject/4327885/
 - uuid: 45ZnfhBuq1bLw1isGBmlSc
   title: Long Long Time Ago
   category: movie
@@ -987,6 +2497,15 @@
   created_time: '2021-02-17T16:05:25Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.5
+  rating_count: 26
+  brief: The story spans from 1965 to the early 1970s. Heavily pregnant Zhao Di, the
+    unwanted second wife of an older man, was chased out by her husband's family and
+    forced to return to her own family. She gave birth to a pair of twins, Shun Fatt
+    and Su-mei. As Su-mei had two moles on her face, which was said to be bad luck,
+    she decided to give her up due to the pressure of wanting to build a better life
+    for the rest of her family.
+  external_url: https://movie.douban.com/subject/26705744/
 - uuid: 1KRqXoHhX7mU8EutuDnkAD
   title: 殺し愛 8
   category: book
@@ -994,6 +2513,17 @@
   created_time: '2021-02-17T09:15:39Z'
   shelf_type: complete
   comment_text: 有趣但紧张感不够强
+  rating_count: 1
+  brief: '僕から離れないで。お願い。
+
+    いまだ続くリャンハとシャトーの潜伏生活。そんな二人にコンタクトをとってきたのは、シャトーの相棒・インド人と、因縁あるあの男…。
+
+    くしくも4人での逃避行となった中、さっそくドニ―の派遣した武装集団が襲撃する。
+
+    今度のターゲットは、リャンハではなく、シャトー。
+
+    ドニ―の思惑はいかに……。'
+  external_url: https://book.douban.com/subject/34812193/
 - uuid: 4Km5MWR5IqUdO73lG9Lnw7
   title: 時光流逝，向橋前行 3
   category: book
@@ -1001,6 +2531,10 @@
   created_time: '2021-02-17T09:09:53Z'
   shelf_type: complete
   comment_text: ''
+  rating_grade: 8
+  rating_count: 2
+  brief: 日本橋在大雨滂沱中進行了通車大典。經過大膽改裝的「三星和服店」，在當天藉由出借番傘造成店內盛況空前。虎三郎乘勝追擊，又將祭出什麼樣妙招──？對時子抱持好感的當紅作家白石辰春，決定在報上連載一篇以在和服店工作之女店員為主角的小說。由於「小說中女主角是否就是以時子為原型？」之傳聞引發話題，吸引許多顧客上門，使得「三星」店裡頓時熱鬧非凡。正當時子奮力投身於工作、自由地活著之時，卻出現了一個人狠狠地批判她…
+  external_url: https://book.douban.com/subject/35310723/
 - uuid: 3fUWkhCpdAvhE50zIToyI4
   title: 喷火器
   category: book
@@ -1008,6 +2542,70 @@
   created_time: '2021-02-14T14:54:46Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.8
+  rating_count: 8
+  brief: '🔥 “地狱归来的结晶，疯狂世界的完美呈现和永恒预言”
+
+    🔥 一部堕落之书、阴郁之书、绝望之书
+
+    🔥 “阿根廷的陀思妥耶夫斯基”，与博尔赫斯并称的天才作家 罗伯特·阿尔特 代表作
+
+    🔥 豆瓣热门图书《七个疯子》续集
+
+    🔥 本书建议18岁以上读者阅读
+
+    ——————————
+
+    “一个谜在他的内脏画出炽热的括弧，这个谜是生活的理由。”
+
+    一场莫名所以的绑架案，一群绝望深渊的受难者。当秘密社会的图景越来越清晰，疯子们作何抉择？“默然忍受命运暴虐的毒箭，或是挺身反抗人世无涯的苦难”，抑或用毒气消亡这破碎大地的一切？生存还是毁灭？
+
+    暗黑美学的奔流涌现，闪耀冷峻气息的天才之作。所有的痛苦，所有的刺激，在短暂的几天中被密密塞满：童年阴影、婚姻不忠、身体受刑、精神控制、堕胎、犯罪、臆想癫狂、战争之殇。屈辱不断繁衍，痛苦层层叠叠。绝望深渊，万物溶解，黑暗焰火在他灵魂中绽放。
+
+    ——————————
+
+    名人推荐：
+
+    那年罗伯特·阿尔特逝世后，阿根廷现代文学就此终结，那之后的阿根廷文学就是一片荒漠。
+
+    ——里卡多·皮格利亚《人工呼吸》
+
+    阿尔特总是习惯着眼于一般的事物，他看到的布宜诺斯艾利斯是这样的：一个人在那里走路，在那里生活，在那里相爱，在那里受苦；博尔赫斯看到的却是一个有着神秘命运的布宜诺斯艾利斯……他的长处是具有巨大的创造力，在这个意义上说，博尔赫斯的创造力要小一些，但是通过智力的思考得到了补偿。
+
+    ——胡里奥·科塔萨尔《科塔萨尔论科塔萨尔》
+
+    阿尔特无疑是一位伟大的作家……他是拉美第一位真正的都市小说家……这就是激发文学创作的力量。
+
+    ——《卫报》
+
+    美洲西班牙语文学的另一重要特征即是它永恒的见证：暴力与不公平的见证，集体与个体的见证，现实与虚构的见证，往昔与现今的见证。在美洲，写作总是兼有诗意与政治的功能，写作从来不是一种无谓的游戏，即便在表面看来最形式化的表达中，它也从不逃遁于幻觉中。
+
+    ——《理想藏书》
+
+    ——————————
+
+    【前作《七个疯子》豆瓣评论】
+
+    如白痴般梦游在地狱般底层的主角，被内心的犯罪冲动牵引着，频繁地和各种被侮辱和被损害的人们接触，最终沦为无政府主义的地下组织的成员，要参加一场一开始就注定会失败的暴动，不愧阿根廷的陀思妥耶夫斯基，一本小说融合了陀氏多本小说的主题，而且主人公和陀氏人物一样都有着乔治桑情结，都妄图通过爱情拯救失足异性。
+
+    ——豆瓣读者 东方亚菱角
+
+    用谵妄、发狂来反抗肉体、生活上受到的屈辱，发疯与奇迹竟然如此接近。作者把自身的痛苦、羞辱与疏离感融进了这名会计的生命中。“疯子”们的设定圣经的意象味很足。逃离自身，因为憎恶去靠近，用堕落带来的新变化刺激麻痹的自身。
+
+    ——豆瓣读者 懋
+
+    阿尔特的小说充满了内心独白的絮语，却不像陀思妥耶夫斯基那样冗长、绵密，他的叙事对位法，更为克制、凝炼且充满诗意。放在1920年代的世界文学范围内，“向内转”是现代小说诞生的标志之一，某种程度上，阿尔特应该归入20世纪的现代主义小说大师系列，和卡夫卡、普鲁斯特、乔伊斯、托马斯·曼并列。
+
+    ——豆瓣读者 林培源
+
+    确如陀氏一样粗砺浑浊，但又保留了拉美文学的神秘飘逸。能感觉到那种隐藏在生命深处的痛苦力透纸背。热情的南美竟然也能产出如此黑暗阴郁的作家，没有跟恶魔的合作，就没有真正的艺术作品。
+
+    ——豆瓣读者 Atlas Galt
+
+    “作家中的作家”写的书。无论是叙事、文笔、结构以及思想处处都能调动读者的大脑，哪怕这个脑子有多迟钝。所以这本书读起来着实吃力，也容易被畅想的思绪带到别处。可某些桥段又异常抓人，让人欲罢不能。
+
+    ——豆瓣读者 六条'
+  external_url: https://book.douban.com/subject/35229865/
 - uuid: 0IJbklY1Sy0SuPmX5dRfmT
   title: 银河英雄传说外传：螺旋迷宫
   category: tv
@@ -1015,6 +2613,12 @@
   created_time: '2021-02-11T15:55:10Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 9.5
+  rating_count: 26
+  brief: '宇宙历788年，二十一岁的杨威利越级升为少校。受到卡介伦的委托，杨开始调查第二次提亚马特会战中使银河帝国完全败北的同盟军总指挥官“七三零年党”领袖布鲁斯·阿修比上将的死因，是否如投书所指有谋杀的嫌疑。
+
+    描绘了七三零年党的事迹，以及杨同后来的部下派特里契夫、姆莱等人结识的经过。还叙述了杨的童年。'
+  external_url: https://movie.douban.com/subject/3566526/
 - uuid: 44yd3v4SEhSc3CPpo72Y48
   title: 'Banking on the Body: The Market in Blood, Milk, and Sperm in'
   category: book
@@ -1022,6 +2626,14 @@
   created_time: '2021-02-09T05:44:17Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 1
+  brief: 'Scientific advances and economic forces have converged to create something
+    unthinkable for much of human history: a robust market in human body products.
+    Every year, countless Americans supply blood, sperm, and breast milk to "banks"
+    that store these products for later use by strangers in routine medical procedures.
+    These exchanges entail complicated questions. Which body products are donated
+    and which sold? Who gives and who receives? And, in the end, who profits?'
+  external_url: https://book.douban.com/subject/25909571/
 - uuid: 1ehJWrRhLpxvdvtigEFLdh
   title: 40%的工作沒意義，為什麼還搶著做？
   category: book
@@ -1029,6 +2641,88 @@
   created_time: '2021-02-06T10:53:20Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.4
+  rating_count: 35
+  brief: '狗屁工作的蔓延與膨脹如同病毒，充塞在我們社會的每一個角落。
+
+    沒有什麼比自己的工作從根本上就無用、對這個世界毫無貢獻更讓人沮喪的了。
+
+    恐怖的是，這是多數人所面臨的命運……
+
+    敬告全體冗員：廢的不是你，是那些毫無價值的狗屁工作！
+
+    ★　德國亞馬遜政治及社會學類、政治經濟類排行榜第一名
+
+    ☆　德國時代週報選書
+
+    ★　美國亞馬遜財金類排行榜第一名
+
+    ☆　英國亞馬遜經濟類排行榜第一名
+
+    ★　法國亞馬遜政治、企業投資類排行榜第一名
+
+    狂掃多國亞馬遜排行榜 No.1，報刊媒體瘋狂熱議，全球社畜含淚推薦
+
+    《債的歷史》大衛．格雷伯最新力作，顛覆你對工作的想像！
+
+    「《狗屁工作》是現代職場的大揭露，充滿各行各業從業人員真心告白。「涼差」不一定是「爽缺」，無所事事的工作不只是「廢」，員工還得費力假裝忙碌，瞎忙於一些瑣碎無聊的細節。這一類的狗屁工作誤國誤民，有時還帶來更例如金融海嘯的災難。」──何明修，臺灣大學社會學系教授
+
+    專文介紹　　臺灣大學社會學系教授　何明修 ／文化與政治評論人　張鐵志
+
+    有用推薦　　   　　清華大學人類學系助理教授　方怡潔
+
+    社會學家、作家　李明璁
+
+    主持人　陳嘉行（焦糖）
+
+    台灣勞動與社會政策研究協會執行長　張烽益
+
+    清華大學經濟學系教授　劉瑞華
+
+    -----------------------------------------------------------------------------------------------------
+
+    ◆ 為何這份工作明明爛透了，卻無法說出口？
+
+    ◇ 強調效率利益至上的私營企業，冗員數竟然會比公部門還多？
+
+    ◆ 「怨人有，笑人無」的全球民粹反智氛圍，居然也跟工作有關？
+
+    工作好無聊！這工作根本就是狗屁，有做沒做哪有差！你是不是也這樣怒吼千百次了？1930 年凱因斯曾預言，科技發展將讓人類工時變短，但這個願景並未實現：全世界發明了各式各樣叫不出名堂的「服務性」職業，各種諮詢、顧問、仲介、行政……根據統計，竟有高達
+    40% 的人在做這類工作。受訪者對自己工作的枯燥乏味感到絕望，感覺不出自身貢獻，「少了我根本沒差」。
+
+    上述「狗屁工作論」的發想源自 2013 年格雷伯一篇網路刊文。該文一推出後轟動全球，兩周內轉發逾百萬次，更在短時間內被譯成十幾種語言，甚至驚動主流財經媒體為文回應。全世界各地人士紛紛寄信給格雷伯，分享自身的狗屁工作經驗，讓他決定擴大該文篇幅，撰寫成一本書。本書中他援引諸多真實案例，將數年來的觀察、研究與反思悉數呈現。他舉出狗屁工作的五大類型，分析職員無可奈何的困頓心態，更回到歷史追溯資本社會及馬克思勞動價值論隱含的瑕疵，探討此類工作大量增生之因，以及為何政府不去遏止這類現象。他認為，狗屁工作貶抑了人的存在價值，更助長了當前社會反智民粹對立。狗屁工作是理解當代社會病徵的一個重要現象，所有人都應該正視這個從來沒人願意好好關注的問題。承繼他的犀利風格，本書將再度扭轉既定觀念，是新時代必讀的工作思維書。
+
+    -----------------------------------------------------------------------------------------------------
+
+    國外讚譽
+
+    機敏，極富魅力。──《紐約客》雜誌（The New Yorker）
+
+    開創全新想法、激發群眾辯論的大師。—Slate
+
+    令人驚奇的原創思想家……總能以機敏風趣的口吻，傳達複雜的想法。—The Telegraph (UK)
+
+    對我們的工作生活一次發人深省的盤檢。──《金融時報》
+
+    記錄諸多悲慘個案之餘，這本書就像一幅肖像畫，畫出了這個社會忘了自身存在為何的面貌。──《衛報》
+
+    這本書想問，是否有個更好的方式能組織起全世界的工作──確實是個好問題。──《紐約時報》
+
+    既滑稽又活靈活現，點出了我們既定價值的一次文化轉移。──《紐約郵報》
+
+    這可能會是你今年讀到最棒的一本非小說書。記得別告訴你老闆就好。──The Globe and Mail
+
+    每一位千禧世代及Z世代的新科畢業生都該讀這本書……格雷伯以學院式的嚴謹但清爽易讀的文筆，帶我們理解這些似是而非又容易被誤解的狗屁工作。──網路媒體 Salon.com
+
+    先不管皮凱提或馬克思了。在社畜經濟底下，格雷伯說這一切都是狗屁……對那些做類似機器人煎肉排這種鳥工作、每分每秒都是煎熬的白領階級來說，這本書提供了一些指引。──科克斯書評（Kirkus
+    Reviews）
+
+    國內推薦
+
+    揭露無用勞動的空虛價值，逼視無謂工作對人性消耗。──張烽益，台灣勞動與社會政策研究協會執行長
+
+    我早知道有些人做的事根本是狗屁工作，這本書提醒我，應該想想自己做的事會不會也是如此。──劉瑞華，清華大學經濟學系教授'
+  external_url: https://book.douban.com/subject/30437833/
 - uuid: 1RK959D5hOhARf2bkvH5jK
   title: 玫瑰的名字
   category: book
@@ -1036,6 +2730,24 @@
   created_time: '2021-02-05T09:21:17Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.4
+  rating_count: 22
+  brief: '翁贝托•埃科代表作，密码型推理小说的始祖
+
+    日本“这本推理小说了不起“20年总评榜第一名
+
+    日剧《轮到你了》，《唐人街探案》剧集助攻
+
+    曾被改编为同名电影和电视剧，全明星阵容
+
+    作者修订版，提升阅读体验
+
+    内容升级，收入《玫瑰的名字注》
+
+    《玫瑰的名字》是翁贝托•埃科的代表作，被誉为“密码型推理小说”的始祖，在推理文学大国日本甚至被选为“这本推理小说了不起”大奖创设20年以来总评榜第一名。在出版三十年后，作者针对读者关于拉丁语引文、知识背景过于广博等反馈意见，做了些许修订和删改。为了丰富阅读体验，全新修订版亦将收入《玫瑰的名字注》一文。
+
+    《玫瑰的名字》发生在中世纪的一座修道院，修士威廉与弟子阿德索来到修道院，为皇帝与教皇的调解做准备。二人刚一到达，修道院就发生了命案。精于推理的威廉受院长委托着手调查，但命案并没有停止，每天都有一个人死于非命。修道院里那座迷宫一样的藏书馆蕴含着诸多秘密。当秘密被揭穿之际，命案也真相大白。最后，修道院在大火中付之一炬。'
+  external_url: https://book.douban.com/subject/26704404/
 - uuid: 4MYPNNUOf5Ej9Za0NvspvH
   title: alan JAPAN PREMIUM BEST & MORE LIVE 2011
   category: music
@@ -1043,6 +2755,8 @@
   created_time: '2021-02-04T15:03:48Z'
   shelf_type: complete
   comment_text: 赶在了歌姬时代的尾巴
+  brief: 東京のみで行われた「alan JAPAN PREMIUM BEST & MORE LIVE 2011」を完全収録!! デビューから撮りためた、未公開映像含むオフショット満載の特典映像収録。
+  external_url: https://music.douban.com/subject/6755224/
 - uuid: 4NbfINwjHCKGeEXIjC71WU
   title: Story of My Family!!!
   category: tv
@@ -1050,6 +2764,10 @@
   created_time: '2021-02-04T15:02:40Z'
   shelf_type: progress
   comment_text: ''
+  rating_score: 8.6
+  rating_count: 179
+  brief: 观山寿一（长濑智也）是以「暴风雪寿」为名而活跃的职业摔角手，曾属于大型摔角团体十分人气，也得到波多黎各的冠军，但因为受伤和年龄渐长，现在只能参与小规模团体在小型的比赛中出场，就在此时他收到父亲病危的消息。他的父亲・观山寿三郎（西田敏行）以二十七世观山流宗家的身份，保持着「能乐」这重要无形文化财产，被称为人间国宝，全国有超过1万名弟子。本来他希望寿一继承家业，但因为其指导非常严格，让寿一反抗及离家出走，20年间断绝来往。寿一久别回家后，家人看到他都十分惊讶，之后寿三郎奇迹地被救回一命，就向大家介绍他身边的一名协助照护的看护・志田樱（户田惠梨香），并宣布已和她有婚约，要把所有遗产留给她。寿一因为感到自己在摔角的实力和人气已到极限，也决定引退回家，协助父亲的照护。观山家虽然设定上有点奇特，但也有着每个家族都有的烦恼和喜悦，在每日的辛苦之中，越来越多人会想到人生是否可以舍弃的东西，在各有想法合不来的家人再度聚集开始，虽然麻烦但也有着爱与关怀，在看护及遗产继承这擂台的钟声响起之时，带出一部新形式的家庭剧。
+  external_url: https://movie.douban.com/subject/35202738/
 - uuid: 3uGWlUSUP23huqE3R7yVlF
   title: 使女的故事
   category: book
@@ -1057,6 +2775,11 @@
   created_time: '2021-02-01T03:41:37Z'
   shelf_type: complete
   comment_text: ''
+  rating_score: 8.7
+  rating_count: 207
+  brief: 奥芙弗雷德是基列共和国的一名使女。她是这个国家中为数不多能够生育的女性之一，被分配到没有后代的指挥官家庭，帮助他们生育子嗣。和这个国家里的其他女性一样，她没有行动的自由，被剥夺了财产、工作和阅读的权利。除了某些特殊的日子，使女们每天只被允许结伴外出一次购物，她们的一举一
+    动都受到“眼目”的监视。更糟糕的是，在这个疯狂的世界里，人类不仅要面对生态恶化、经济危机等问题，还陷入了相互敌视、等级分化和肆意杀戮的混乱局面。女性并非这场浩劫中唯一被压迫的对象，每个人都是这个看似荒诞的世界里的受害者。
+  external_url: https://book.douban.com/subject/27113801/
 - uuid: 5jnEhE98THN4tBavqJ5o7H
   title: The Red Strings Club
   category: game
@@ -1064,6 +2787,28 @@
   created_time: '2021-01-24T05:20:42Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.7
+  rating_count: 190
+  brief: " The Red Strings Club  is a cyberpunk narrative experience about fate and\
+    \ happiness featuring the extensive use of pottery, bartending and impersonating\
+    \ people on the phone to take down a corporate conspiracy. \n \n The professed\
+    \ altruistic corporation Supercontinent Ltd is on the verge of releasing Social\
+    \ Psyche Welfare: a system that will eliminate depression, anger and fear from\
+    \ society. However, the bartender of a clandestine club and a freelance hacker\
+    \ don't regard this evolution as an improvement but as brainwashing. Alongside\
+    \ unwitting company employees and a rogue empathy android, the duo will pull all\
+    \ the strings they can to bring down this scheme.         Cyberpunk Thriller Narrative\
+    \ Uncover a mysterious corporate program that promises a blissful existence while\
+    \ debating what does happiness means and what lengths are permissible to obtain\
+    \ it.         Psychological Bartending Read your customer's’ mood and mix the\
+    \ perfect cocktail to manipulate the client's emotions in order to gather the\
+    \ information you want and progress your agenda of stopping Supercontinent's plans.\
+    \         Genetic Implant Pottery Design genetic implants at a high-tech lathe\
+    \ to change the attitude and direction of the corporation’s most influential executives.\
+    \         Vocal Corporate Espionage Assume the voice of important figures in the\
+    \ Social Psyche Welfare project and play their own motivations against each other\
+    \ over the phone to uncloak their plans.     "
+  external_url: https://www.douban.com/game/27619920/
 - uuid: 6FZwgVMX12wqMhoIfAE3LC
   title: 勃朗特姐妹
   category: book
@@ -1071,6 +2816,26 @@
   created_time: '2021-01-22T09:40:11Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 6.8
+  rating_count: 5
+  brief: '这三姐妹踏出约克郡教区那片文明飞地，进入无人保护的世界，她们被迫成为家庭教师，把自己所受的教育作为商品兜售。她们身上记录了文明与粗蛮的冲突、教养与劳作的冲突、自我表达与自我压抑的冲突，无处不彰显出社会存在的新形式。
+
+    这是当时我所写过的最有理论雄心的一本书，尽管它关注的是经典作家，但我觉得它在理论上是有突破的。
+
+    ——特里·伊格尔顿
+
+    -------------------------
+
+    《权力的神话》是英国著名批评家伊格尔顿关于勃朗特姐妹的几部为人所熟知的作品——《简·爱》《呼啸山庄》《谢莉》《教师》《维莱特》《艾格妮丝·格雷》的解读。伊格尔顿从小说文本和勃朗特姐妹所生活的历史背景与家庭环境出发，试图回答这样一个问题：在勃朗特姐妹的小说和她们所处的社会之间，是一种怎样的关系？
+
+    勃朗特姐妹生活在18世纪与19世纪之交，也即从田园牧歌式的浪漫主义，向英国工业资本主义开始转型的时代。一方面，身为牧师的女儿，她们有机会接受体面的教育，却因为迫于生计不得不做家庭教师，寄人篱下；另一方面，当工业革命正在她们家的门口如火如荼地展开，大规模的劳工运动也就此复兴。这种时代的交替在她们身上留下明显的烙印，“对异见者既同情又恐惧，对当局既心存不满又满怀敬仰”，恰如其分地体现了她们作为中低阶层在转型时代所特有的一种摇摆立场。
+
+    站在新时代的端口，在迈向城市化的英国社会里，人们正在学习新的感受方式，压抑、顺从和形塑自我；人们也有新的主体模式，既热情不断又挫折不断，既孤立无依又聪明自立，此般分裂式的处境在她们的小说中有充分而自由地展现。
+
+    当然，勃朗特姐妹的个性迥异，这也造就了她们的小说内容的不同发展趋势。相比夏洛特·勃朗特的“适度妥协”，艾米丽·勃朗特的性格则更显“激烈决绝”，正如他们的主人公在《简·爱》和《呼啸山庄》中表现出来的一样。
+
+    本书于1975年在英国首次出版，当时这种把作品放到作家生活的历史背景中去看的眼光还是独到而先锋的。哪怕是经历过1968年巴黎文化运动的年轻人，对他们来说，《权力的神话》也还是一种不成熟的构想，犹如政治疾风中的一芥稻草。到了1988年再版时，这本书引起了众多人的重视，女性主义者已开始批评伊格尔顿的作品忽视了勃朗特姐妹的性别特征。2005年又出了30周年纪念版，伊格尔顿在序言中坦陈女性身份的特质确实应作为重要因素考虑在其中。'
+  external_url: https://book.douban.com/subject/30482036/
 - uuid: 1ccpR67GWU4ZWrraDAQS2q
   title: 15至18世纪的物质文明、经济和资本主义（全三卷）
   category: book
@@ -1078,6 +2843,9 @@
   created_time: '2021-01-22T09:32:49Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 1
+  brief: 《15至18世纪的物质文明、经济和资本主义》分为“日常生活的结构”、“形形色色的交换”和“世界的时间”三卷。分别描述了15至18世纪世界范围内的人口、粮食、食品、能源、货币、城市等；分析了交易的根据、市场、生产、资本主义组织、社会各统治集团；叙述了先后控制世界经济的国家和地区的国内外市场及经济特点，最后以英国工业革命结束。
+  external_url: https://book.douban.com/subject/1038279/
 - uuid: 56qkiZlZZaGSyucX7iUqRL
   title: The Meritocracy Trap
   category: book
@@ -1085,6 +2853,32 @@
   created_time: '2021-01-22T09:32:21Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 3
+  brief: 'A revolutionary new argument from eminent Yale Law professor Daniel Markovits
+    attacking the false promise of meritocracy It is an axiom of American life that
+    advantage should be earned through ability and effort. Even as the country divides
+    itself at every turn, the meritocratic ideal - that social and economic rewards
+    should follow achievement rather than breeding - reigns supreme. Both Democrats
+    and Republicans insistently repeat meritocratic notions. Meritocracy cuts to the
+    heart of who we are. It sustains the American dream. But what if, both up and
+    down the social ladder, meritocracy is a sham? Today, meritocracy has become exactly
+    what it was conceived to resist: a mechanism for the concentration and dynastic
+    transmission of wealth and privilege across generations. Upward mobility has become
+    a fantasy, and the embattled middle classes are now more likely to sink into the
+    working poor than to rise into the professional elite. At the same time, meritocracy
+    now ensnares even those who manage to claw their way to the top, requiring rich
+    adults to work with crushing intensity, exploiting their expensive educations
+    in order to extract a return. All this is not the result of deviations or retreats
+    from meritocracy but rather stems directly from meritocracy''s successes. This
+    is the radical argument that Daniel Markovits prosecutes with rare force. Markovits
+    is well placed to expose the sham of meritocracy. Having spent his life at elite
+    universities, he knows from the inside the corrosive system we are trapped within.
+    Markovits also knows that, if we understand that meritocratic inequality produces
+    near-universal harm, we can cure it. When The Meritocracy Trap reveals the inner
+    workings of the meritocratic machine, it also illuminates the first steps outward,
+    towards a new world that might once again afford dignity and prosperity to the
+    American people.'
+  external_url: https://book.douban.com/subject/34430633/
 - uuid: 5XcpmfXrOEexncH1NpyG7T
   title: 喀耳刻
   category: book
@@ -1092,6 +2886,104 @@
   created_time: '2021-01-20T09:43:26Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.6
+  rating_count: 81
+  brief: '我拥有别人认为我不该有的欲望、叛逆和力量。
+
+    我拥有会引雷霆上身的一切。
+
+    我也会劈开这一切！
+
+    ----------
+
+    【内容简介】
+
+    神明、女巫、母亲、凡人
+
+    无视、流放、孤立、选择
+
+    毁灭者、幸存者、守护者 、重塑者
+
+    被驱逐的人、被欺侮的人、抗衡父权和神权的人
+
+    ……
+
+    勇敢掌握自己命运的人！
+
+    在太阳神赫利俄斯的神殿中，喀耳刻是古怪至极的孩子——既不像她的父亲那样神性完满，也不像她的母亲那样魅惑诱人。她出生时没能得到祝福和喜爱，连亲生兄妹都排挤她，被众神拒之门外的喀耳刻只好转向凡人世界寻求理解和陪伴。在与凡人的接触中，她逐渐发掘自己的天赋——巫术，其威力甚至能威胁到众神。
+
+    宙斯恐惧她的力量，将她流放到偏远的埃亚岛。她在那里磨炼技艺、驯服野兽，并与神话世界中鼎鼎有名的角色相遇——与奥林匹斯神中极其狡诈的赫尔墨斯周旋；去往克里特岛，帮助帕西法厄收服牛头怪米诺陶诺斯；与传奇工匠代达罗斯短暂却收获巨大内心能量的露水情缘；见证美狄亚的疯狂；当然，值得浓墨重彩的还是希腊英雄奥德修斯的造访……
+
+    喀耳刻的一生，黑暗又深邃，但她并不是那绝望黑暗的一部分，而是其中奋力逃脱，以期掌控自己命运的生物。这位被弃绝的女性，灵魂如金子般闪耀，迸发出灼人的炽热和光明，用一生谱写了一曲普罗米修斯式捍卫自由的慷慨悲歌。
+
+    ----------
+
+    【编辑推荐】
+
+    ◆2012年柑橘奖得主、《阿基里斯之歌》作者马德琳•米勒最新作品
+
+    ◆2019年独立选择奖得主！入围2019年女性小说奖！
+
+    ◆美国图书馆协会亚历克斯奖！红触手奖！2018Elle大奖！
+
+    ◆《纽约时报》畅销榜连续在榜16周，全美热卖50万册
+
+    ◆ Goodreads 2018“读者选择奖”，35万读者评分，评分高达4.2
+
+    ◆《卫报》《纽约时报》《独立报》《星期日邮报》《华盛顿邮报》等25家媒体年度书单！
+
+    ◆HBO 改编为8集系列剧，由里克·雅法（《侏罗纪世界》）和阿曼达·西尔弗（《猩球崛起》）担任编剧
+
+    ◆严歌苓力荐：世上有一种作家，能够化古老的传说为神奇的故事。她让我们不是爱上历史，而是爱上那历史里的人！这就是玛德琳·米勒。
+
+    ◆让他们见识见识我们的真实面目吧！
+
+    ◆我拥有别人认为我不该有的欲望、叛逆和力量。
+
+    我拥有会引雷霆上身的一切。
+
+    我也会劈开这一切！
+
+    ◆向往自由的女性，为了掌握自己的命运，必须打破与生俱来的枷锁，无论是几千年前，还是现在。
+
+    ◆永远不要让别人定义你，即使那个人是众神之神宙斯！
+
+    ----------
+
+    【媒体/名人评论】
+
+    “对女神故事的一次大胆而颠覆的重构，”这本纽约时报NO.1畅销书“在神话史诗和当下的语境内，重塑了《奥德赛》中最臭名昭著的女巫形象，使之成为一个英雄形象。”
+
+    ——亚历山大•阿尔特 《纽约时报》
+
+    《喀耳刻》将现代女权主义的观念赋予古典文本……看到这个喀耳刻自迷雾中浮现是令人惊叹的，她富有同情心，并且具有21世纪的行为动机。
+
+    ——《时代周刊》
+
+    引人入胜……喀耳刻是属于她自己的英雄。米勒大胆开创了一个女性主义经典叙事……它的核心人物跟我们每个人一样：一位自由的女性，为了掌握自己的命运，必须打破与生俱来的枷锁，无论是几千年前，还是现在。
+
+    —— O Magazine
+
+    狂喜。彻底的狂喜。优雅细腻，真实前卫。故事跌宕起伏，汹涌澎湃。……米勒从荷马的挂毯上抖落灰尘，赋予它光亮、辉煌的色彩和纹理。一部了不起的小说。
+
+    ——A.J费恩，《窗里的女人》作者
+
+    玛德琳·米勒是讲故事的大师，她使喀耳斯容光焕发，栩栩如生——并使古希腊的众神、仙女和英雄们披甲而出。丰富的细节，和如此让人喘不上气来的故事，你会被完全迷住。一部激动人心的小说。
+
+    ——海伦▪西蒙森，《小矮星少校的最后一站》的作者
+
+    《喀耳刻》拥有颠覆性的魔力，这种魔力来自于米勒对美丽、冒险和重塑的敏锐眼光。通过一个与现实格格不入的女主人公的魅力，神明的世界开始鲜活，我们人的世界——它的问题、爱和羁绊——也被照亮。这本书是给所有在阅读中寻找勇气和追求的人的一份厚礼。
+
+    ——艾菲尼提▪柯娜，《混血儿》的作者
+
+    充斥着女性愤怒的喧嚣：被忽视的、理想主义的或令人兴奋的矛盾声音。玛德琳·米勒在她的后续作品《喀耳刻》中反映了女权主义、修正主义的情绪，这部作品让《奥德赛》中的女巫不再是一个男人史诗中的小角色，而是她自己作品中的明星。
+
+    ——克莱尔每日电讯报，年度选书评语
+
+    对于神话和前现代文学的创造性重述来说，这是重要的一年;其中最受欢迎的一部是玛德琳·米勒的《喀耳刻》，这是一部独特的抒情小说，讲述了权力、力量和责任，故事的视角是这位狡黠而又饱受误解的女神。
+
+    ——艾米丽▪威尔逊，泰晤士报文学增刊，年度选书评语'
+  external_url: https://book.douban.com/subject/35268450/
 - uuid: 3GPIzcIPMVtEGvI01K6u6K
   title: 绝叫
   category: book
@@ -1099,6 +2991,44 @@
   created_time: '2021-01-20T09:40:50Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.6
+  rating_count: 455
+  brief: '罗翔老师推荐！“这本书深刻地揭示了日本的社会问题，日本40多年来社会变迁的各种缩影。”
+
+    豆瓣「2020年度读书榜单」推理·悬疑类top1！
+
+    怀才者的自怜是天鹅的挽歌， 平庸者的崩坏是野兽的绝叫。
+
+    -
+
+    ★同名日剧位居豆瓣“2019评分最高日本剧集”榜单Top10
+
+    ★日本现象级社会派推理小说
+
+    ★长达四十年的恶女编年史
+
+    ★绝对现实，却超乎想象！
+
+    -
+
+    【内容简介】
+
+    铃木阳子死了，死在独居的公寓里。正确说来，是铃木阳 子几个月前死了。因为发现她时，不但遗体遭到屋内的十一只猫啃食，连猫也全数饿死了。铃木阳子显然是「孤独死」的最佳范例，但这名女子为何落到这步田地？她的亲人、朋友、同事在哪里？她的人生轨迹又是如何？
+
+    -
+
+    【编辑推荐】
+
+    《绝叫》是日本新锐社会派推理作家叶真中显创作的推理小说，讲述了女主人公阳子在平庸懦弱的表象之下，隐密的跌宕、罪恶人生。该书揭露常被人们忽视的社会问题，深刻而引人深思，刻画人物思想的变化细腻而一针见血，以阳子的离奇经历，连缀了日本四十年来社会变迁的各种缩影，是日本近年来具有代表性的优秀推理小说。
+
+    该书在日本一经出版就引起极大反响，入围第68回日本推理作家协会奖、第36回吉川英治文学新人奖、第27回“这本推理小说了不起”大奖 、第12回书店大奖、第11回启文堂大奖、周刊文春年度推理小说榜。
+
+    后《绝叫》繁体版问世，使国内推理小说爱好者得以一探究竟。《绝叫》繁体版在豆瓣获得8.6的高评分，是少有的在有简体中文版之前就广受好评的外国小说。
+
+    2019年，根据《绝叫》改编的同名日剧播出，又获得了豆瓣逾万人点评、8.4分的好成绩，并入围豆瓣“2019评分最高日本剧集”榜单Top10。
+
+    2020年7月，《绝叫》简体中文版正式上市，以飨读者。'
+  external_url: https://book.douban.com/subject/35031587/
 - uuid: 6cYbeM1iGE6AM0WeEeorMW
   title: 醉步男
   category: book
@@ -1106,6 +3036,33 @@
   created_time: '2021-01-20T09:40:32Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.3
+  rating_count: 317
+  brief: '本书收录时间旅行小说《醉步男》+日式恐怖小说《玩具修理者》。
+
+    ——————————————
+
+    血沼，我以后大概都不会和你相遇了。
+
+    话没说完，小竹田在我眼前消失了。不仅仅是人消失不见，连他放在桌子上的威士忌也消失了。仿佛从头到尾都只有我一个人孤孤单单地坐在酒馆里。
+
+    一阵寒意袭上身来。
+
+    大概别人的一生中从 来都不会碰上遇到自己不认识的好友的事，但是我却碰上了。这可真是一件至死都忘不了的事情。不过，这件事情真的发生过吗？那个名叫小竹田的男子——今天第一次见的老朋友，真的存在过吗？
+
+    看起来，我到底是醉得不轻了。
+
+    ——————————————
+
+    今后若是论及小林泰三的唯一性，《醉步男》与《玩具修理者》的这本合集会是一个象征性的事件。至今我还能回想起读完《醉步男》时那种真切的眩晕感，在所有的意义上，《醉步男》都是打破定型的作品。——井上雅彦（日本小说家）
+
+    《醉步男》在当时出版的时候是一部非常独特的作品，它让我们在一部可怕而令人心碎的科幻小说中阅读逻辑幻想。——大野万纪（日本科幻评论家、书评人、翻译家）
+
+    这是作者小林泰三充满“逻辑恐怖”的作品。登场人物越是讨论关于现代物理学所采取的时间论和意识的问题，越会朝着噩梦般的、绝望的结论而坠落。当被问到“让梦想坠落的恐怖”时，这是我最先推荐的作品。——ミニキャッパー周平（JUMP
+    j BOOKS编辑）
+
+    作为恐怖杰作而闻名的《玩具修理者》是日本恐怖小说大奖获奖作品，但更可怕、令人兴奋的杰作是同时收录的《醉步男》。读完之后，你会想回到开头再读一遍。——纪伊国屋书店'
+  external_url: https://book.douban.com/subject/30359030/
 - uuid: 1OE4uU6ACTmxVtprKSEOIJ
   title: Transistor
   category: game
@@ -1113,6 +3070,10 @@
   created_time: '2021-01-19T16:33:03Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.6
+  rating_count: 71
+  brief: 2014 video game by Supergiant Games
+  external_url: https://www.douban.com/game/25892303/
 - uuid: 76B1DWhm7tspGe2XuNpvvW
   title: The Handmaid's Tale Season 1
   category: tv
@@ -1120,6 +3081,12 @@
   created_time: '2021-01-19T03:37:51Z'
   shelf_type: complete
   comment_text: ''
+  rating_score: 8.8
+  rating_count: 644
+  brief: 'Offred must navigate between Commanders, their cruel Wives, domestic Marthas,
+    and her fellow Handmaids – where anyone could be a spy for Gilead – with one goal:
+    to survive and find the daughter who was taken from her.'
+  external_url: https://movie.douban.com/subject/26784967/
 - uuid: 24232qfTrCYrUj3mUf69Mp
   title: The Longest Day In Chang'an
   category: tv
@@ -1127,6 +3094,10 @@
   created_time: '2021-01-19T03:37:12Z'
   shelf_type: complete
   comment_text: 沒看到結局。前面長安市井的部分實在太好了。
+  rating_score: 7.5
+  rating_count: 532
+  brief: 上元节前夕，长安城混入可疑人员。身陷囹圄的张小敬临危受命，与少年天才李泌携手务必要在十二时辰内破除隐患。
+  external_url: https://movie.douban.com/subject/26849758/
 - uuid: 5HLlN9hG4fiWuLaoaOCE37
   title: 不知也无妨
   category: tv
@@ -1134,6 +3105,10 @@
   created_time: '2021-01-19T03:37:01Z'
   shelf_type: complete
   comment_text: 周刊編輯的生活還蠻有趣的。感情線就只能歎氣。但是！通過這部劇get了柄本佑！
+  rating_score: 7.1
+  rating_count: 56
+  brief: 八卦杂志「周刊East」工作的记者・真壁凯特。每天过着工作、爱情都超顺遂的日子。然而，某天只身扶养她长大的她母亲却突然去世。而她母亲临终前最后一句告诉她的话，是从未告诉过她的她生父的名字。而这个名字竟是一名无人不知的好莱坞大明星的名字。另外，每集故事也会涉及到与现代社会时事性很高的话题。不仅描述凯特做为记者的成长，也描述她做为人的成长。
+  external_url: https://movie.douban.com/subject/34905761/
 - uuid: 3LSOaAmcvhglpOl7KXfSSk
   title: The Bletchley Circle Season 1
   category: tv
@@ -1141,6 +3116,12 @@
   created_time: '2021-01-19T03:34:06Z'
   shelf_type: complete
   comment_text: ''
+  rating_score: 8.5
+  rating_count: 200
+  brief: '这是一部悬疑剧，虚构了四个拥有特殊技能的女人Susan、Millie、Lucy和Jean，她们曾帮助盟军提前取得二战胜利。
+
+    战争结束后，她们的生活渐渐平淡。一件凶杀案的发生，引起了她们的注意。'
+  external_url: https://movie.douban.com/subject/11620863/
 - uuid: 6T3Zqy1gJ8AuLjnXTLD9Io
   title: 法语文学
   category: book
@@ -1148,6 +3129,8 @@
   created_time: '2021-01-18T14:37:05Z'
   shelf_type: wishlist
   comment_text: ''
+  brief: 法语文学遗产丰富多样，吸引着全世界的读者。从11世纪到21世纪，从法国到西非再到加勒比，世界许多地方的作家都在用法语写作。约翰·D.莱昂斯关注小说、戏剧和诗歌等文本，介绍了这个活跃的文学世界，这些文本的主角们的冒险和冲突揭示了文学、社会实践和价值观的转变，让我们了解了在广阔的法语世界里，作家和读者们对什么感兴趣。
+  external_url: https://book.douban.com/subject/35325460/
 - uuid: 5E64F2aUbCrgk1HdXAVFpl
   title: Anna Karenina
   category: movie
@@ -1155,6 +3138,13 @@
   created_time: '2021-01-17T13:43:33Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 6.7
+  rating_count: 260
+  brief: In Imperial Russia, Anna, the wife of the officer Karenin, goes to Moscow
+    to visit her brother. On the way, she meets the charming cavalry officer Vronsky
+    to whom she is immediately attracted. But in St. Petersburg’s high society, a
+    relationship like this could destroy a woman’s reputation.
+  external_url: https://movie.douban.com/subject/6110546/
 - uuid: 0LuwDt5lnjTdpQrZp8pW7G
   title: 'Martha Argerich - The Collection 2: The Concerto Recordings'
   category: music
@@ -1162,6 +3152,9 @@
   created_time: '2021-01-17T13:42:34Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 9.8
+  rating_count: 9
+  external_url: https://music.douban.com/subject/3898058/
 - uuid: 6c5qG1fGgobNQBudWhd9T6
   title: 复杂生命的起源
   category: book
@@ -1169,6 +3162,72 @@
   created_time: '2021-01-17T10:02:01Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 9.4
+  rating_count: 32
+  brief: '英国皇家学会科学图书奖和生物化学学会奖得主全新力作
+
+    从生物能量学新探简单细菌一跃变成复杂真核细胞的内共生事件
+
+    追问40亿年间生命到底为何这样演化
+
+    ◎ 编辑推荐
+
+    ☆一次异乎寻常的偶然事件，
+
+    一段走向必然的演化路径
+
+    ☆地球生命是否是宇宙中绝对孤立的存在？
+
+    星际间是否还在默默 推进其他演化试验？
+
+    ☆从回顾式的历史描述，到可验证的科学预测，
+
+    一场不亚于又一次生物学革命的生命起源雄辩
+
+    ◎ 内容简介
+
+    地球生命在地球形成约5亿年后就已出现，然而在这之后的20亿年内，生命一直停滞在简单的细菌水平。在大约20亿~15亿年前，一种拥有精细内部结构和空前能量代谢水平的复杂细胞一跃而出。这份复杂性遗传给了大树和蜜蜂，也遗传给了人类中的你和我。我们与蘑菇有着天壤之别，但在显微镜下观察到的细胞又如此相似。从有性生殖到细胞衰老再到细胞凋亡，复杂生命共有的一套细胞特征在不同的物种间有着惊人的相似程度。生命为什么是现在这个样子？在40亿年的漫长岁月中，从简单的细菌到令人敬畏的复杂生命，这样的演化飞跃事件为何只发生了一次？不得不承认，在生物学的核心地带，横亘着一个巨大的认知黑洞。
+
+    生命究竟为何沿着这么令人困惑的路径演化？生物化学家尼克·莱恩从生物能量角度，交给了我们一把有望解开生物起源之谜的钥匙。怪异的生物能量生产机制从各方面限制了细胞，而一次罕见的一个细菌入住到一个古菌体内的内共生事件，打破了这些限制，使得复杂细胞的演化成为可能。看似偶然发生的单次事件，却因为能量的约束而必经一种演化历程，许多最重要也最基础的生命特征，也由此可以通过基本的生物化学规律进行推断。我们在演化过程中取舍权衡生殖力和年轻时的健康，换来衰老和罹患疾病的代价。生命的起源、人类的健康乃至生死，都可以从能量角度重新发问。
+
+    ◎ 媒体推荐
+
+    对生命起源令人叹为观止的追问。这本书让我折服。
+
+    ──比尔·盖茨
+
+    近年来出版过的最深度、最有启发性的生命史著作。
+
+    ──《经济学人》（Economist）
+
+    莱恩的理性推论如果是正确的，那将和哥白尼革命一样重要。
+
+    ──彼得‧福布斯（Peter Forbes），《卫报》（Guardian）
+
+    一本大胆、雄辩式的、充满自信的作品……莱恩是很稀有的物种，一个可以用明晰、清楚的文字解说生物学中令人困惑的复杂性的科学家。
+
+    ──亚当‧卢瑟福（Adam Rutherford），《观察者报》（Observer）
+
+    几乎快要成功地解开生命的演化之谜，这本书的深度可以对任何一个古老哲学家的大脑产生冲击。
+
+    ──马特‧里德利（Matt Ridley），《泰晤士报》（The Times）
+
+    关于生命新理论的绝顶高超的综合。
+
+    ──克莱夫‧库克森（Clive Cookson），《金融时报》（Financial Times）
+
+    创新科学的杰作。
+
+    ──菲利普‧鲍尔（Philip Ball），《展望》（Prospect）
+
+    ◎ 获奖信息
+
+    ★入围前一百本“坪山自然博物图书奖”
+
+    ★入选“21世纪年度好书（2020）终极书单”
+
+    ★第十六届“文津图书奖”推荐图书'
+  external_url: https://book.douban.com/subject/35221093/
 - uuid: 6JmMsL0glsRkzdPqEJvNq2
   title: 喪失＜通常盤＞
   category: music
@@ -1176,6 +3235,15 @@
   created_time: '2021-01-15T09:48:59Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 1
+  brief: 'この自責、果して、雨に流れていくのだろうか、、、』
+
+    たくさん失われた2020年、1人きりの時間に寄り添う1枚。
+
+    amazarashiなどを手掛ける出羽良彰プロデュース「夕立ち」、TK (時雨)プロデュース「image _____」を収録、メジャーデビュー後初、眩暈SIREN約5年ぶりのフルアルバム『喪失』。
+
+    ボーナストラックにライブで定評のあるボーカル京寺の『語り』を音源収録。'
+  external_url: https://music.douban.com/subject/35279436/
 - uuid: 1BVZN41XLyLNgXH4xo5JXr
   title: Picture a Scientist
   category: movie
@@ -1183,6 +3251,12 @@
   created_time: '2021-01-14T11:14:10Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 9.6
+  rating_count: 29
+  brief: Despite the minimal news coverage, sexual harassment and gender inequality
+    against women are no less prevalent in science than they are in pop culture and
+    corporate America.
+  external_url: https://movie.douban.com/subject/35052211/
 - uuid: 04rn8IGbsdU9UmL7EUvEYb
   title: 体育馆之谜
   category: book
@@ -1190,6 +3264,20 @@
   created_time: '2021-01-13T15:34:08Z'
   shelf_type: complete
   comment_text: 节奏轻快，诡计一般
+  rating_score: 7.7
+  rating_count: 83
+  brief: '大雨滂沱的一天 ，风之丘高中的老体育馆内发生了一起命案。
+
+    现场是密室状态，当时唯一在场的乒乓球队队长被当作了嫌疑犯——
+
+    乒乓球队队员柚乃为解救队长，向天才少年里染天马求救。
+
+    然而被誉为天才的里染竟然是一名住在学校里的无用宅男？！
+
+    校园案件与被卷入其中的几名高中生的命运将朝着怎样的方向发展？
+
+    注意：当帷幕升起，便是好戏开场。'
+  external_url: https://book.douban.com/subject/27054451/
 - uuid: 1quz4x5d8NYeLVJQKwWP8h
   title: A Memory Called Empire
   category: book
@@ -1197,6 +3285,25 @@
   created_time: '2021-01-11T15:54:01Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.6
+  rating_count: 15
+  brief: 'Ambassador Mahit Dzmare arrives in the center of the multi-system Teixcalaanli
+    Empire only to discover that her predecessor, the previous ambassador from their
+    small but fiercely independent mining Station, has died. But no one will admit
+    that his death wasn''t an accident—or that Mahit might be next to die, during
+    a time of political instability in the highest echelons of the imperial court.
+
+
+    Now, Mahit must discover who is behind the murder, rescue herself, and save her
+    Station from Teixcalaan''s unceasing expansion—all while navigating an alien culture
+    that is all too seductive, engaging in intrigues of her own, and hiding a deadly
+    technological secret—one that might spell the end of her Station and her way of
+    life—or rescue it from annihilation.
+
+
+    A fascinating space opera debut novel, Arkady Martine''s A Memory Called Empire
+    is an interstellar mystery adventure.'
+  external_url: https://book.douban.com/subject/34846924/
 - uuid: 5hX2EDnnXOUqUk4sIPOgDN
   title: 夜天[完全生産限定盤]
   category: music
@@ -1204,6 +3311,11 @@
   created_time: '2021-01-11T15:50:28Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 1
+  brief: '女王蜂、完全生産限定プレミアムプロダクツをリリース
+
+    2月にリリースしたAlbum『BL』から約1年弱ぶりのリリース。'
+  external_url: https://music.douban.com/subject/35268923/
 - uuid: 5s992hH0eNDQSZ8WKiz2ZB
   title: 夢の端々 上
   category: book
@@ -1211,6 +3323,9 @@
   created_time: '2021-01-10T16:22:20Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 1
+  brief: 心中未遂後の70年――。時代に許されなかった女性同士の恋と人生を、令和から戦後まで遡って辿るドラマチック一代記！伊藤貴代子、85歳。認知症で家族の顔さえわからなくなる日々の中、突然訪ねてきたのは、忘れるはずもないかつての恋人・園田ミツだった――。貴代子とミツは、戦後の女学校時代に心中を図った恋人同士だった。心中が失敗しても恋愛関係は続いたが、貴代子は28歳で見合い結婚を決めてしまう。ミツは傷つくも、貴代子の悲壮な理由を知り、婚前最後の旅行を提案するが――？
+  external_url: https://book.douban.com/subject/35085991/
 - uuid: 5YxFdWiZILjgUrNUlIsw0G
   title: 魔女 1
   category: book
@@ -1218,6 +3333,22 @@
   created_time: '2021-01-10T16:12:24Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.0
+  rating_count: 5
+  brief: '強く、儚く、螺旋を描く満たされぬ想い。そして人々は未知なるものを求め、魂の世界へと誘われゆく…。幻想と恐怖が、大いなるイマジネーションによって解き放たれる連作短編。
+
+    ▼第1話/SPINDLE(前・後編)
+
+    ▼第2話/KUARUPU
+
+    ▼騎鳥魔女
+
+    ●主な登場人物/シラル(遊牧民族の少女。織り上げた「伝言」を伝えるため首都に赴く)、ニコラ(欲しいものを手に入れるには手段を選ばない女性。首都のバザールを潰そうと企む)、クマリ(深遠なる森を守る少女。開発者に滅ぼされた部族の弔い[クアルプ]のため闘う)
+
+    ●あらすじ/30年前・アジア西端の小国。その首都に滞在する英国人の少女ニコラは、バザールで働く青年ミマールに恋するが、結局は彼に振り向かれることなく帰国した。だが、自尊心の高いニコラは屈辱をずっと忘れず、富と名声、そして“世界の秘密”を手に入れた後、“力”を使いバザールの相談役たちを怪死させる事件を引き起こす。ニコラの復讐の魔の手は、次いでミマールの愛する孫娘・ハセキへと…(第1話・前編)。
+
+    ●本巻の特徴/スピンドル(紡ぎ器)で織られた布に「伝言」を託す。それを読み解けるのは“古く大きな知恵”を授かり、伝言を織り成した少女・シラルただ一人のみ……。シラルとニコラの不可思議な物語「SPINDLE」ほかを収録した連作魔女奇譚・第1集。'
+  external_url: https://book.douban.com/subject/2354860/
 - uuid: 2EaN1tPI5ao8yctBZ69EiC
   title: 約定的夢幻島 14
   category: book
@@ -1225,6 +3356,10 @@
   created_time: '2021-01-10T16:11:03Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.2
+  rating_count: 12
+  brief: 為了拯救眼前逐漸虛弱的同伴，艾瑪前往由幾個鬼所管理的農場去拿藥。冒著危險潛入設施的她所目睹的是…？永遠不放棄的孩子們，勇敢面對絕望吧！令人震撼的逃獄奇幻劇！
+  external_url: https://book.douban.com/subject/34432489/
 - uuid: 5F6cSQzsPGtJF9PwPyuPCY
   title: サターンリターン 1
   category: book
@@ -1232,6 +3367,30 @@
   created_time: '2021-01-10T16:09:19Z'
   shelf_type: wishlist
   comment_text: ''
+  brief: '『先生の白い嘘』鳥飼茜、衝撃最新作。
+
+    書けない小説家・加治理津子(かじりつこ)。
+
+    ある日、かつて最も心を許した男友達・アオイが夢に現れ、
+
+    理津子に問いかけた。
+
+    「それ ほんとうに お前の人生?」
+
+    電話の着信で目が覚めた理津子は、
+
+    アオイが自殺したことを知らされる。
+
+    昔輝いていた夢、現在の夫婦生活、大切な人の死…
+
+    目を背けていた“喪失”の人生が
+
+    動き始めるーー
+
+    【サターンリターン/土星回帰】
+
+    意味…土星の公転周期が約30年であること。そのことから占星術では、約30年に一度、人生での大きな転機が訪れると言われる。土星は「凶」の象徴であり、この時期に人は自殺しやすいとも言われる。'
+  external_url: https://book.douban.com/subject/33421171/
 - uuid: 7fzZLqHag4wpZ21BYnqH1w
   title: 春心萌動的老屋緣廊1
   category: book
@@ -1239,6 +3398,30 @@
   created_time: '2021-01-10T16:01:59Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.7
+  rating_count: 9
+  brief: '和亡夫結伴造訪過、充滿回憶的咖啡廳，不知何時已歇業；偶然走進許久不曾踏入的書店，發現過往擺放料理書的櫃位變了。那裡放的是不曾看過的書──75歲老太太邂逅的對象，是描述少年戀情的ＢＬ漫畫。
+
+    一直想和人聊聊喜歡的東西，卻不知如何開口。一同長大的兒時玩伴，現在談著自己只在漫畫中看過的戀情──17歲女高中生在打工書店邂逅的對象，是首次接觸ＢＬ世界的老奶奶。
+
+    書店的相遇，喚起久違的心動。「喜歡」這種共通心情，繫起不同世代。
+
+    75歲老太太和17歲書店店員，因少年們的戀情譜出忘年情誼，為一成不變的生活帶來微小又美好的刺激。
+
+    得獎紀錄
+
+    ★寶島社「這本漫畫真厲害！2019」女性類別第一名。
+
+    ★Freestyle雜誌「THE BEST MANGA 2019  這本漫畫必讀！」第一名。
+
+    ★榮獲「Bros. Comic Award 2018」大賞。
+
+    ★榮獲第22屆日本文化廳媒體藝術祭漫畫部門新人獎。
+
+    ★「2019漫畫大賞」第八名。
+
+    ★推特票選「我的漫畫大賞」第二名。'
+  external_url: https://book.douban.com/subject/33411273/
 - uuid: 3zxRHaQQfMq5cik7Nabvgv
   title: チェンソーマン 1
   category: book
@@ -1246,13 +3429,24 @@
   created_time: '2021-01-10T15:59:49Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.2
+  rating_count: 143
+  brief: 悪魔のポチタと共にデビルハンターとして借金取りにこき使われる超貧乏な少年・デンジ。ド底辺の日々は、残忍な裏切りで一変する!! 悪魔をその身に宿し、悪魔を狩る、新時代ダークヒーローアクション、開幕!
+  external_url: https://book.douban.com/subject/30435215/
 - uuid: 3QtIUHhlWREHLebzLXXhxC
-  title: SK8
+  title: SK8 the Infinity (SK8)
   category: tv
   cover_url: https://neodb.social/m/movie/2021/09/1580ff0a23-84e4-4e93-9357-29e924d0cebd.jpg
   created_time: '2021-01-10T06:58:35Z'
   shelf_type: progress
   comment_text: ''
+  rating_score: 6.9
+  rating_count: 119
+  brief: '喜屋武历（畠中祐 配音）是一位非常热爱滑板运动的少年，对于名为“S”的滑板竞技比赛格外的热衷，一次偶然中，历和名为驰河兰加（小林千晃 配音）的加拿大转学生一起参加了被称为“BEEF”的滑板决斗，就此被卷入了一段疯狂的经历之中。
+
+    年纪虽小但实力可怖的知念实也（永冢拓马 配音）、无论是外形还是性格都充满了反叛精神的比嘉广海（三宅健太 配音）、身份神秘技术高超的樱屋敷薫（绿川光 配音）、虽然身形庞大却有着惊人速度的南城虎次郎（松本保典
+    配音），在比赛中，历和加兰结识了一群和他们志同道合的好友们，也遇见了不容小觑的劲敌。'
+  external_url: https://movie.douban.com/subject/35208431/
 - uuid: 0H7iGE9LiIZyRkHtE2jBYz
   title: 铁之骨
   category: tv
@@ -1260,6 +3454,11 @@
   created_time: '2021-01-06T14:34:26Z'
   shelf_type: complete
   comment_text: 大时代下的人物命运
+  rating_grade: 8
+  rating_score: 6.5
+  rating_count: 8
+  brief: 供职于建筑公司、入社第四年的社员富岛平太（神木隆之介 饰），被调入被称为“政商关说的窗口”的业务部，因此接触到了公司争夺公共事业标案的内幕。富岛平太凭着自己的正义揭发了官商勾结的黑幕，也无异于和建筑界的黑暗面宣战。
+  external_url: https://movie.douban.com/subject/34894557/
 - uuid: 3aFf8DKbiKYzhgBjOpeHLG
   title: 群星
   category: book
@@ -1267,6 +3466,42 @@
   created_time: '2021-01-06T03:23:16Z'
   shelf_type: complete
   comment_text: ''
+  rating_score: 7.6
+  rating_count: 45
+  brief: '当你凝视宇宙时，宇宙也在凝视着你。
+
+    要知道，文明之间，没有对抗，只有碾压！
+
+    【内容简介】
+
+    五年前，FAST 收到神秘信号，揭开宇宙真相的一角。
+
+    五年后，德国格拉苏蒂镇全镇蒸发，一点辐射都没留下。
+
+    如 今，十九国峰会即将在成都召开，但天府之国却面临一场灭顶之灾。
+
+    为保护一千多万市民，国安局两名干探临危受命，开始了一场前所未有的二十四小时反恐行动！
+
+    然而，他们的对手行踪诡异，举止另类，所作所为完全不像恐怖分子。
+
+    就在两人接近真相之时，人类文明来到了命运的岔路口……
+
+    【名家推荐】
+
+    郭帆、那多、陈楸帆诚意推荐！
+
+    七月将精巧的科幻构思融入紧张刺激的故事中，不仅有宏大设定和人文关怀，更有分镜般的叙事，充满了画面感。故事从一场反恐行动讲起，穿插小人物的现实挣扎，最终上升到宇宙文明的高度，颠覆了我们大量的认知，带来最纯正的科幻阅读体验。《群星》既是文学的，也是电影的。
+
+    ——《流浪地球》导演 郭帆
+
+    《群星》是一部科幻和悬疑有机结合的作品，它的科幻创意宏大，故事落点在成都。作者七月通过一场紧张刺激的反恐行动，打破了这个国民网红城市的刻板印象，挖掘出成都的另一种魅力，并将这种魅力融入故事之中，为科幻赋予了现实的质感。《群星》就是科幻版的《反恐24小时》。
+
+    ——中国著名悬疑作家 那多
+
+    《群星》是一本向人类文明发问的科幻小说。优秀的科幻小说不仅能让读者在阅读过程中产生对惯常世界的怀疑，更会在故事结束之后，将这些问题带回真实世界，持续发问，引发更多的思考。从科幻元初的《弗兰肯斯坦》到经典的《2001：太空漫游》，无不如此。
+
+    ——中国著名科幻作家 陈楸帆'
+  external_url: https://book.douban.com/subject/34841937/
 - uuid: 149Ytygo86qudDEk3f5tCw
   title: カラオケ行こ! [Karaoke Iko!]
   category: book
@@ -1274,3 +3509,8 @@
   created_time: '2021-01-04T12:38:00Z'
   shelf_type: complete
   comment_text: ''
+  rating_score: 9.5
+  rating_count: 62
+  brief: "歌がうまなるコツ教えてくれへん？\n \n 合唱部部長の聡実はヤクザの狂児にからまれて歌のレッスンを頼まれる。\n 彼は、絶対に歌がうまくなりたい狂児に毎週拉致されて嫌々ながら\n\
+    \ 歌唱指導を行うが、やがてふたりの間には奇妙な友情が芽生えてきて……？\n 話題の作品が描き下ろしを加えて待望のコミックス化!!"
+  external_url: https://book.douban.com/subject/35085995/

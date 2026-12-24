@@ -124,16 +124,9 @@ def fetch_shelf_items(shelf_type: str, category: str, token: str) -> List[Dict[s
     }
 
     while True:
-        # User requested URL format: /api/me/shelf/all?category={category}&type={shelf_type}&page={page}
-        url = f"{NEODB_API_BASE}/me/shelf/all?category={category}&type={shelf_type}&page={page}"
+        url = f"{NEODB_API_BASE}/me/shelf/{shelf_type}?category={category}&page={page}"
         try:
             resp = requests.get(url, headers=headers, timeout=20)
-            
-            # Fallback if type parameter name is shelf_type or endpoint varies
-            if resp.status_code != 200:
-                alt_url = f"{NEODB_API_BASE}/me/shelf/{shelf_type}?category={category}&page={page}"
-                resp = requests.get(alt_url, headers=headers, timeout=20)
-
             if resp.status_code != 200:
                 logging.warning(f"Failed fetching {category}/{shelf_type} page {page}: HTTP {resp.status_code}")
                 break
@@ -193,6 +186,7 @@ def process_items(raw_items_by_shelf: Dict[str, List[Dict[str, Any]]]) -> Dict[s
                     author = ", ".join(author)
 
                 publisher = item_info.get("publisher") or item_info.get("platform") or ""
+                rating_grade = raw.get("rating_grade")
                 rating_score = raw.get("rating_score") or item_info.get("rating_score") or item_info.get("rating") or None
                 rating_count = item_info.get("rating_count") or None
                 brief = item_info.get("brief") or item_info.get("description") or ""
@@ -223,6 +217,8 @@ def process_items(raw_items_by_shelf: Dict[str, List[Dict[str, Any]]]) -> Dict[s
                     "shelf_type": shelf_type,
                     "comment_text": comment_text,
                 }
+                if rating_grade is not None:
+                    item_entry["rating_grade"] = rating_grade
                 if author:
                     item_entry["author"] = author
                 if publisher:
@@ -250,11 +246,25 @@ def process_items(raw_items_by_shelf: Dict[str, List[Dict[str, Any]]]) -> Dict[s
 def merge_and_save(grouped_new_data: Dict[str, Dict[str, Dict[str, Any]]], data_dir: str):
     """
     Merge fetched data with local data/neodb/{year}.yaml files.
-    Preserves existing title, cover_url, comment_text if present locally.
+    Updates shelf_type, created_time, rating_grade, and comments from NeoDB,
+    and removes stale duplicates if an item moved to a different year.
     """
     os.makedirs(data_dir, exist_ok=True)
 
-    for year, new_uuid_map in grouped_new_data.items():
+    # Track the latest authoritative year for every fetched uuid across all shelves
+    uuid_target_year: Dict[str, str] = {}
+    for year, uuid_map in grouped_new_data.items():
+        for uuid in uuid_map:
+            uuid_target_year[uuid] = year
+
+    # Include all existing year files so stale entries moved to a newer year get cleaned up
+    all_years = set(grouped_new_data.keys())
+    for fname in os.listdir(data_dir):
+        if fname.endswith(".yaml") and fname[:-5].isdigit():
+            all_years.add(fname[:-5])
+
+    for year in sorted(all_years):
+        new_uuid_map = grouped_new_data.get(year, {})
         yaml_path = os.path.join(data_dir, f"{year}.yaml")
         existing_items: List[Dict[str, Any]] = []
 
@@ -279,19 +289,26 @@ def merge_and_save(grouped_new_data: Dict[str, Dict[str, Dict[str, Any]]], data_
                 loc_item = existing_map[uuid]
                 merged = {
                     "uuid": uuid,
-                    "title": loc_item.get("title") or new_item.get("title") or "",
-                    "category": loc_item.get("category") or new_item.get("category") or "",
-                    "cover_url": loc_item.get("cover_url") or new_item.get("cover_url") or "",
-                    "created_time": loc_item.get("created_time") or new_item.get("created_time") or "",
-                    "shelf_type": loc_item.get("shelf_type") or new_item.get("shelf_type") or "",
-                    "comment_text": loc_item.get("comment_text") or new_item.get("comment_text") or "",
+                    "title": new_item.get("title") or loc_item.get("title") or "",
+                    "category": new_item.get("category") or loc_item.get("category") or "",
+                    "cover_url": new_item.get("cover_url") or loc_item.get("cover_url") or "",
+                    "created_time": new_item.get("created_time") or loc_item.get("created_time") or "",
+                    "shelf_type": new_item.get("shelf_type") or loc_item.get("shelf_type") or "",
+                    "comment_text": new_item.get("comment_text") if new_item.get("comment_text") else (loc_item.get("comment_text") or ""),
                 }
+                for opt_key in ("rating_grade", "author", "publisher", "rating_score", "rating_count", "brief", "external_url"):
+                    val = new_item.get(opt_key) if new_item.get(opt_key) is not None else loc_item.get(opt_key)
+                    if val is not None and val != "":
+                        merged[opt_key] = val
                 merged_list.append(merged)
                 del existing_map[uuid]
             else:
                 merged_list.append(new_item)
 
-        for remaining_item in existing_map.values():
+        for rem_uuid, remaining_item in existing_map.items():
+            # Skip if this uuid moved to a different year on NeoDB
+            if rem_uuid in uuid_target_year and uuid_target_year[rem_uuid] != year:
+                continue
             merged_list.append(remaining_item)
 
         merged_list.sort(key=lambda x: str(x.get("created_time", "")), reverse=True)

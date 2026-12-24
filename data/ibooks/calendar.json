@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-05T00:48:29.972736",
+  "generated_at": "2026-12-20T23:48:48.215117",
   "inspiration": {
     "year": 2026,
     "month": 10,
@@ -174,7 +174,7 @@
           "cover_slug": "witness_8.jpg",
           "pages": 400,
           "color": "#e63946",
-          "cover_url": "/images/ibooks/covers/witness_8.svg"
+          "cover_url": "/images/ibooks/covers/witness_8.jpg"
         }
       ],
       "16": [
@@ -8147,22 +8147,6 @@
             "notes": []
           }
         ],
-        "23": [
-          {
-            "asset_id": "A062BE16ED15F930DAB98159D89C387D",
-            "title": "非法调情",
-            "author": "ABEI233",
-            "genre": "Fanworks",
-            "pages": 1,
-            "rating": null,
-            "progress": 13.6,
-            "last_opened": "2026-04-23T17:20:11.825978",
-            "date_finished": null,
-            "cover_url": "/images/ibooks/covers/a78e3dbb500d.svg",
-            "notes_count": 0,
-            "notes": []
-          }
-        ],
         "26": [
           {
             "asset_id": "0C4E3A44DB03390452801625192517F9",
@@ -8460,7 +8444,7 @@
         ]
       },
       "stats": {
-        "books_count": 24,
+        "books_count": 23,
         "total_pages": 1024,
         "pages_per_day": 34
       }
@@ -9211,20 +9195,6 @@
             "cover_url": "/images/ibooks/covers/cafdd7506169.jpg",
             "notes_count": 0,
             "notes": []
-          },
-          {
-            "asset_id": "4DFC9213E146256BF5B320DDC60519B6",
-            "title": "The Gender Knot",
-            "author": "Allan Johnson",
-            "genre": "",
-            "pages": 320,
-            "rating": null,
-            "progress": 0.9,
-            "last_opened": "2026-10-16T12:40:01.757582",
-            "date_finished": null,
-            "cover_url": "/images/ibooks/covers/35f87d18a3df.jpg",
-            "notes_count": 0,
-            "notes": []
           }
         ],
         "20": [
@@ -9245,9 +9215,9 @@
         ]
       },
       "stats": {
-        "books_count": 9,
-        "total_pages": 619,
-        "pages_per_day": 20
+        "books_count": 8,
+        "total_pages": 587,
+        "pages_per_day": 19
       }
     },
     "2024-09": {
@@ -10536,27 +10506,6 @@
             "notes": []
           },
           {
-            "asset_id": "569B7166A7A02E1F24AC90BAC5AD9BCF",
-            "title": "密室杀人游戏1.0：将军抽车",
-            "author": "",
-            "genre": "",
-            "pages": 320,
-            "rating": null,
-            "progress": 36.3,
-            "last_opened": "2026-07-29T01:06:01.093742",
-            "date_finished": null,
-            "cover_url": "/images/ibooks/covers/36dd3dbe3542.jpg",
-            "notes_count": 1,
-            "notes": [
-              {
-                "highlight": "千代田区？就是皇居和国会议事堂所在的那个区域吗？原来还有人住在那里啊。” 残虐君的预期有些惊讶。",
-                "note": null,
-                "created_at": "2026-04-25T18:07:23.805757",
-                "date": "2026-04-25"
-              }
-            ]
-          },
-          {
             "asset_id": "256214FDD63809A0C9B4D1D832C01A05",
             "title": "骑士与死灵法师3：碎海",
             "author": "A.H. Lee",
@@ -10667,9 +10616,9 @@
         ]
       },
       "stats": {
-        "books_count": 9,
-        "total_pages": 711,
-        "pages_per_day": 23
+        "books_count": 8,
+        "total_pages": 595,
+        "pages_per_day": 19
       }
     },
     "2025-04": {
@@ -10859,20 +10808,6 @@
             "notes": []
           },
           {
-            "asset_id": "49136BCF1DCFBE29A4AA4E10100A0169",
-            "title": "【澜久】二水娘",
-            "author": "MAXILLAONNK",
-            "genre": "Fanworks",
-            "pages": 320,
-            "rating": null,
-            "progress": 0.0,
-            "last_opened": "2026-02-08T15:30:22.481832",
-            "date_finished": null,
-            "cover_url": "/images/ibooks/covers/436db11ab191.svg",
-            "notes_count": 0,
-            "notes": []
-          },
-          {
             "asset_id": "CF44CFD82F7F3E510F1249B6855CF7C6",
             "title": "系金环",
             "author": "GabaCai",
@@ -10949,9 +10884,9 @@
         ]
       },
       "stats": {
-        "books_count": 9,
-        "total_pages": 324,
-        "pages_per_day": 12
+        "books_count": 8,
+        "total_pages": 292,
+        "pages_per_day": 10
       }
     },
     "2026-09": {
@@ -12418,6 +12353,84 @@
         "pages_per_day": 1
       }
     },
+    "2026-12": {
+      "year": 2026,
+      "month": 12,
+      "month_name": "DECEMBER",
+      "days_in_month": 31,
+      "start_weekday": 1,
+      "days": {
+        "1": [
+          {
+            "asset_id": "49136BCF1DCFBE29A4AA4E10100A0169",
+            "title": "【澜久】二水娘",
+            "author": "MAXILLAONNK",
+            "genre": "Fanworks",
+            "pages": 320,
+            "rating": null,
+            "progress": 0.0,
+            "last_opened": "2026-12-01T01:53:08.144301",
+            "date_finished": null,
+            "cover_url": "/images/ibooks/covers/436db11ab191.svg",
+            "notes_count": 0,
+            "notes": []
+          }
+        ],
+        "18": [
+          {
+            "asset_id": "9F446C9D53104016BA93A97366493592",
+            "title": "三国演义(校注本)",
+            "author": "罗贯中",
+            "genre": "",
+            "pages": 320,
+            "rating": null,
+            "progress": 18.0,
+            "last_opened": "2026-12-18T14:05:09.663852",
+            "date_finished": null,
+            "cover_url": "/images/ibooks/covers/02a08dfbb286.jpg",
+            "notes_count": 0,
+            "notes": []
+          }
+        ],
+        "8": [
+          {
+            "asset_id": "4DFC9213E146256BF5B320DDC60519B6",
+            "title": "The Gender Knot",
+            "author": "Allan Johnson",
+            "genre": "",
+            "pages": 320,
+            "rating": null,
+            "progress": 0.9,
+            "last_opened": "2026-12-08T05:20:39.860677",
+            "date_finished": null,
+            "cover_url": "/images/ibooks/covers/35f87d18a3df.jpg",
+            "notes_count": 0,
+            "notes": []
+          }
+        ],
+        "6": [
+          {
+            "asset_id": "272A445CFB97EF69FBBE3040EE5A663A",
+            "title": "老师变成魅魔以后",
+            "author": "黑糖煮酸梅",
+            "genre": "",
+            "pages": 320,
+            "rating": null,
+            "progress": 94.8,
+            "last_opened": "2026-12-06T11:59:12.850223",
+            "date_finished": null,
+            "cover_url": "/images/ibooks/covers/1d6434d2dd83.jpg",
+            "notes_count": 0,
+            "notes": []
+          }
+        ]
+      },
+      "stats": {
+        "books_count": 4,
+        "total_pages": 424,
+        "pages_per_day": 14
+      }
+    },
     "2025-12": {
       "year": 2025,
       "month": 12,
@@ -13233,6 +13246,75 @@
         "pages_per_day": 20
       }
     },
+    "2026-11": {
+      "year": 2026,
+      "month": 11,
+      "month_name": "NOVEMBER",
+      "days_in_month": 30,
+      "start_weekday": 6,
+      "days": {
+        "25": [
+          {
+            "asset_id": "A062BE16ED15F930DAB98159D89C387D",
+            "title": "非法调情",
+            "author": "ABEI233",
+            "genre": "Fanworks",
+            "pages": 1,
+            "rating": null,
+            "progress": 70.0,
+            "last_opened": "2026-11-25T16:20:46.933837",
+            "date_finished": null,
+            "cover_url": "/images/ibooks/covers/a78e3dbb500d.svg",
+            "notes_count": 0,
+            "notes": []
+          }
+        ],
+        "14": [
+          {
+            "asset_id": "569B7166A7A02E1F24AC90BAC5AD9BCF",
+            "title": "密室杀人游戏1.0：将军抽车",
+            "author": "",
+            "genre": "",
+            "pages": 320,
+            "rating": null,
+            "progress": 44.7,
+            "last_opened": "2026-11-14T16:57:02.123719",
+            "date_finished": null,
+            "cover_url": "/images/ibooks/covers/36dd3dbe3542.jpg",
+            "notes_count": 1,
+            "notes": [
+              {
+                "highlight": "千代田区？就是皇居和国会议事堂所在的那个区域吗？原来还有人住在那里啊。” 残虐君的预期有些惊讶。",
+                "note": null,
+                "created_at": "2026-04-25T18:07:23.805757",
+                "date": "2026-04-25"
+              }
+            ]
+          }
+        ],
+        "2": [
+          {
+            "asset_id": "31EBC9F121F61CD997BD369F2302E89A",
+            "title": "风雪定陵",
+            "author": "岳南",
+            "genre": "",
+            "pages": 320,
+            "rating": null,
+            "progress": 30.4,
+            "last_opened": "2026-11-02T05:17:45.633946",
+            "date_finished": null,
+            "cover_url": "/images/ibooks/covers/b686957a51af.jpg",
+            "notes_count": 0,
+            "notes": []
+          }
+        ]
+      },
+      "stats": {
+        "books_count": 3,
+        "total_pages": 240,
+        "pages_per_day": 8
+      }
+    },
     "2026-05": {
       "year": 2026,
       "month": 5,
@@ -13401,50 +13483,6 @@
         "books_count": 11,
         "total_pages": 352,
         "pages_per_day": 11
-      }
-    },
-    "2026-11": {
-      "year": 2026,
-      "month": 11,
-      "month_name": "NOVEMBER",
-      "days_in_month": 30,
-      "start_weekday": 6,
-      "days": {
-        "2": [
-          {
-            "asset_id": "9F446C9D53104016BA93A97366493592",
-            "title": "三国演义(校注本)",
-            "author": "罗贯中",
-            "genre": "",
-            "pages": 320,
-            "rating": null,
-            "progress": 7.8,
-            "last_opened": "2026-11-02T16:34:05.668094",
-            "date_finished": null,
-            "cover_url": "/images/ibooks/covers/02a08dfbb286.jpg",
-            "notes_count": 0,
-            "notes": []
-          },
-          {
-            "asset_id": "31EBC9F121F61CD997BD369F2302E89A",
-            "title": "风雪定陵",
-            "author": "岳南",
-            "genre": "",
-            "pages": 320,
-            "rating": null,
-            "progress": 30.4,
-            "last_opened": "2026-11-02T05:17:45.633946",
-            "date_finished": null,
-            "cover_url": "/images/ibooks/covers/b686957a51af.jpg",
-            "notes_count": 0,
-            "notes": []
-          }
-        ]
-      },
-      "stats": {
-        "books_count": 2,
-        "total_pages": 129,
-        "pages_per_day": 4
       }
     },
     "2026-08": {

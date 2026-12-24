@@ -1,21 +1,65 @@
+- uuid: 5KSWWvqzkgVb0uVJDuCYqI
+  title: The Pitt Season 2
+  category: tv
+  cover_url: https://neodb.social/m/item/doubanmovie/2026/01/15/c51cf419-1ff6-47f3-b918-4b0693f9a2c7.jpg
+  created_time: '2026-12-14T16:17:17.479Z'
+  shelf_type: complete
+  comment_text: "追到第七集啦！这集花很多笔墨讲了性侵取证sexual assault forensic exam(SAFE)的详细过程，检查非常细致，可作为被害者事后提告的关键证据，并且不会在医疗记录上留痕。\r\
+    \n第一集很适合回看，刚开始状似随意扫过急诊部的镜头，一回头看，就会发现一整季的病人，其实从一开始就在侯诊了，也会产生一些预知他们命运的唏嘘。"
+  rating_grade: 7
+  rating_score: 7.8
+  rating_count: 114
+  brief: The daily lives of healthcare professionals in a Pittsburgh hospital as they
+    juggle personal crises, workplace politics, and the emotional toll of treating
+    critically ill patients, revealing the resilience required in their noble calling.
+  external_url: https://movie.douban.com/subject/37239408/
+- uuid: 5POpkPK0H5Xxdj9GsLbq0d
+  title: All of the Sudden
+  category: movie
+  cover_url: https://neodb.social/m/item/movie/2026/05/16/f4a424d4-16ff-404b-82a0-28eb7737ca46.jpg
+  created_time: '2026-11-30T10:56:34.646Z'
+  shelf_type: complete
+  comment_text: ''
+  rating_grade: 8
+  rating_score: 8.2
+  rating_count: 68
+  brief: Marie-Lou Fontaine, director of a nursing home in the Paris suburbs, defies
+    convention by adopting the 'Humanitude' method despite her team’s resistance.
+    Her encounter with Mari Morisaki, a terminally ill Japanese playwright, transforms
+    her life. Together, they turn the facility into a symbol of resistance and humanity
+    against the system’s limits.
+  external_url: https://movie.douban.com/subject/37342630/
 - uuid: 7k3uGN5Ad7pnEYqfUl13bs
   title: The Black Ball
   category: movie
   cover_url: https://neodb.social/m/item/movie/2026/10/25/c6657e2b-8cad-4b95-bc67-40d8969fdc66.jpg
-  created_time: '2026-10-26T16:05:35.948Z'
-  shelf_type: wishlist
+  created_time: '2026-11-30T10:55:23.262Z'
+  shelf_type: complete
   comment_text: ''
+  rating_score: 8.1
+  rating_count: 194
+  brief: Explores what it means to be gay throughout different eras, focusing on "three
+    existences" that are connected through themes of sexuality, desire, pain, and
+    inheritance.
+  external_url: https://movie.douban.com/subject/37215318/
 - uuid: 6rFLomKp9MIZkZGT8up9ff
   title: You Can See Everything
   category: movie
-  cover_url: https://neodb.social/m/item/movie/2026/10/23/e109bf95-9562-4fd3-841c-1f8817fd6ddc.jpeg
+  cover_url: https://neodb.social/m/item/tmdb_movie/2026/12/15/f2278327-8f08-4742-9c43-25937d7d91e0.jpg
   created_time: '2026-10-26T16:05:13.062Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.0
+  rating_count: 243
+  brief: Thirty-four days before she's sent to prison, notorious Silicon Valley founder
+    Elizabeth Holmes invites a skeptical film crew to document her every move. What
+    begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year
+    journey into the abyss.
+  external_url: https://movie.douban.com/subject/38643086/
 - uuid: 6tiQIzeF9sSNEAovauxCwQ
   title: Fatherland
   category: movie
-  cover_url: https://neodb.social/m/item/movie/2026/05/16/dcdc188a-0c11-45ec-b7aa-fed7e08b7d54.jpg
+  cover_url: https://neodb.social/m/item/tmdb_movie/2026/12/21/f852f71e-5672-4c2b-8d2c-de54b73ca9fd.jpg
   created_time: '2026-10-18T16:31:16.933Z'
   shelf_type: complete
   comment_text: '26/10/18和JY在filmhouse观影。很喜欢。
@@ -28,6 +72,13 @@
     147结尾，可能如同Klaus一般，得到了短暂而珍贵的平静。这几乎是神圣的一刻，在满目疮痍的故土，私人已逝，永恒的艺术如同上帝之手抚慰人心。
 
     战争结束了，之后是野心家们趁机用文化抢夺话语权的时机，西德的人们也许还愿意听听托马斯曼的深意，东德不过就是一种为了争取政治傀儡的staged act。但托马斯曼也做不到绝对的高尚，他还是无视了那个闯入他房间的反抗者，按照他的稿件继续宣传如何通过文化遗产成为一个“好的德国人”。所以他反而在演讲之后梦到用言语的堡垒武装的自己，在Klaus墓前的审视之下无所遁形。'
+  rating_grade: 9
+  rating_score: 7.6
+  rating_count: 71
+  brief: In 1949, German writer Thomas Mann and his daughter Erika embark on a road
+    trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled
+    Weimar.
+  external_url: https://movie.douban.com/subject/37487816/
 - uuid: 6nprqo63qZf73MJFVzRzxw
   title: Marble Hall Murders (Susan Ryeland Mysteries 3)
   category: tv
@@ -35,13 +86,25 @@
   created_time: '2026-10-16T12:20:46.539Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.4
+  rating_count: 47
+  brief: '编辑苏珊·赖兰（莱丝利·曼维尔 饰）受聘负责一部阿提库斯·庞德系列的续作小说，作者是一位问题重重的年轻人。当这份工作将苏珊卷入另一起谋杀案时，她意外地发现自己竟成了嫌疑人。在小说的情节中，阿提库斯·庞德（蒂姆·迈克穆兰
+    饰）正造访科孚岛，却卷入了玛格丽特·查尔方特伯爵夫 人的谋杀案，他与一名希腊侦探（祖宾·瓦尔拉 饰）合作，对受害者的家族展开了调查。
+
+    本季改编自安东尼·霍洛维茨创作系列小说的第三部。'
+  external_url: https://movie.douban.com/subject/37218278/
 - uuid: 5qnJ3VmqBdrnvmOboW3Owk
-  title: 我们的箱根驿传
+  title: 'Hakone Ekiden: Our Story'
   category: tv
-  cover_url: https://neodb.social/m/item/doubanmovie/2026/01/12/9760fd4f-32eb-4c53-ae32-23026335a977.jpg
+  cover_url: https://neodb.social/m/item/doubanmovie/2026/12/21/09ed6bb4-3637-439a-a5c9-88f5de46ad3c.webp
   created_time: '2026-10-15T17:24:26.252Z'
   shelf_type: progress
   comment_text: ''
+  rating_count: 3
+  brief: '故事以连续两年无缘箱根驿传正式比赛的老牌名校“明诚学院大学”为主轴，从田径部选手、教练，以及负责现场直播的电视台职员等多重视角，揭开箱根驿传的幕后故事，此外还将真实出现青山学院大学等常客校名，并讲述了为何只有“小涌园前”是以旅馆命名的中继点，以及在直播现场代代传承的“播报手形”等鲜为人知的趣闻。
+
+    本剧改编自池井户润的同名原著小说。'
+  external_url: https://movie.douban.com/subject/37105536/
 - uuid: 6L2kGPmFHrVyHNZWRgLyTy
   title: Political Lupin
   category: tv
@@ -49,6 +112,11 @@
   created_time: '2026-10-12T06:57:19.730Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.7
+  rating_count: 14
+  brief: 这是一部以政治界为舞台展开的“怪盗娱乐”题材作品。故事设定在一个虚构国家，讲述被称为“史上最强女鲁邦”的怪盗 如月弥生（石原里美 饰），潜入暗流涌动的政坛，与精英议员们斗智斗勇，将那些见不得光的“政治黑金”一网打尽、华丽夺走的故事。与此同时，她与深陷政坛风波的政客之女
+    雅（河合优实 饰）之间，也将展开一段微妙且充满变数的女性情谊。
+  external_url: https://movie.douban.com/subject/38611331/
 - uuid: 2EPNxXomwgdsxjGdb9lDPs
   title: Furious
   category: tv
@@ -56,6 +124,9 @@
   created_time: '2026-09-06T16:57:58.547Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.3
+  rating_count: 27
+  external_url: https://movie.douban.com/subject/37291935/
 - uuid: 34Rmw7Jx8tQjSfiiciUAy0
   title: 'Escaflowne: The Movie'
   category: movie
@@ -63,6 +134,14 @@
   created_time: '2026-09-06T16:46:20.132Z'
   shelf_type: wishlist
   comment_text: 竟然已经是四分之一个世纪之前的作品了
+  rating_score: 7.0
+  rating_count: 17
+  brief: Gaea is a mythical realm ruled by sword and sorcery and immersed in blood
+    and violence. Thrust into a conflict she doesn't quite understand, Hitomi Kanzaki
+    helps aid the young Prince Van as they embark upon a journey to fight the Black
+    Dragon Clan. The battle over a legendary suit of dragon armor, Escaflowne, has
+    begun.
+  external_url: https://movie.douban.com/subject/1417056/
 - uuid: 0189b987-6543-21ba-fedc-9876543210fe
   title: Example Movie Title
   category: movie
@@ -85,6 +164,27 @@
   created_time: '2026-07-23T06:58:34Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 1
+  brief: 'A Billion Years of Sex Differences provides the most up-to-date, thorough,
+    and balanced account of human sex differences on the market today, explaining
+    how our growing knowledge of human sex differences can help us understand the
+    modern world.
+
+    With over two decades of research on sex differences and an international reputation
+    in the field, Professor Stewart-Williams is uniquely positioned to challenge prevailing
+    views in this fraught debate. Unlike approaches that either exaggerate sex differences
+    (what he calls the "Alpha Bias") or deny their existence (the ''Beta Bias''),
+    this work navigates a middle path of ''Gender-Role Individualism'' that celebrates
+    both uncoerced differences and those who buck the trends.
+
+
+
+    Dr. Steve Stewart-Williams is a New Zealander who moved to Canada, and then to
+    Wales, and then to Malaysia, where he''s a professor of psychology at the University
+    of Nottingham Malaysia. His first book, Darwin, God, and the Meaning of Life,
+    was published in 2010. His second book, The Ape That Understood the Universe,
+    was published in 2018.'
+  external_url: https://book.douban.com/subject/37570047/
 - uuid: 6BgHe8rXfLbCKqYCho0yxW
   title: Junket Bank
   category: tv
@@ -92,6 +192,7 @@
   created_time: '2026-07-22T08:45:52Z'
   shelf_type: wishlist
   comment_text: ''
+  external_url: https://movie.douban.com/subject/37316417/
 - uuid: 5tziUokaGVPAAZQ33xIhRA
   title: The Sopranos Season 1
   category: tv
@@ -99,6 +200,14 @@
   created_time: '2026-07-10T08:09:54Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.7
+  rating_count: 99
+  brief: In Season 1, feeling his handle on his family and his business slipping away,
+    mob boss Tony Soprano suffers a series of anxiety attacks that land him in the
+    office of a psychiatrist. Opening up to his shrink, Tony relates the details of
+    his life as a “waste-management consultant,” and tries to come to terms with the
+    professional and private strains that have brought him to the brink of a breakdown.
+  external_url: https://movie.douban.com/subject/1760516/
 - uuid: 3Bu54QTCI94ZXEcb5t2gbk
   title: The Rest Is Silence
   category: book
@@ -106,6 +215,22 @@
   created_time: '2026-06-22T05:12:28Z'
   shelf_type: wishlist
   comment_text: ''
+  brief: 'A moving, intimate portrait of the Enlightenment philosophers as they faced
+    the end of their lives and their historical moment
+
+    What would the Enlightenment look like if we viewed it through the eyes of the
+    philosophers as they were facing death? Joanna Stalnaker turns our usual perspective
+    on the Enlightenment on its head, bringing to light a set of works written at
+    the end of the Old Regime and at the end of their authors’ lives. These works,
+    all written before the French Revolution, cast a retrospective glance over the
+    intellectual movement their authors participated in, and over the authors’ own
+    lives and works. Stalnaker shows that the beauty of these works stems from their
+    authors’ efforts to give literary form to the materiality and fragility of their
+    dying bodies. As they reflected on writing as a means of reaching posterity, Enlightenment
+    philosophers embraced the possibility that neither their names nor their writings
+    would survive long beyond the decomposition of their bodies. They inscribed the
+    silence and nothingness of death into their last works.'
+  external_url: https://book.douban.com/subject/38189615/
 - uuid: 3GS3EjyMdr3Zj1N6tswxRK
   title: 『石球城』殺人事件
   category: book
@@ -113,6 +238,30 @@
   created_time: '2026-06-06T05:18:52Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.4
+  rating_count: 8
+  brief: '僕たちは謎を解く。
+
+    たとえ世界が終わっても。
+
+    13の密室、13のトリックーー
+
+    『神の光』の北山猛邦が挑む、
+
+    本格ミステリの最高到達点（トップ・オブ・トップ）！
+
+    凍てつく世界を旅する少年・ルーサーは壁で囲まれた城塞都市・石球城に迷い込む。無数の石球が散らばり、永遠に夜が明けない閉ざされた街（ルビ：クローズド・サークル）は、九人の王が支配し、十三の灯台とそこに住む巫女によって保たれていた。自身の正体を知るため、ルーサーは“世界の果て”を目指す少年・ロメリアと、巫女・カヮクの灯台を訪れるが、待っていたのは密室首切り死体。巫女殺しの疑いをかけられたルーサーは犯人を捜索するが、今度はべつの巫女が密室首切り死体として発見されーー。
+
+    連続巫女殺しの犯人は？　「石球城」の驚愕の真実とは？
+
+    滅び行く世界で、“真実”だけが眩く光る。
+
+    【担当編集者コメント】
+
+    ミステリが好きでよかったーー原稿を読んだときの素直な気持ちです。『神の光』でミステリ界を席巻した北山猛邦さんの「城」シリーズ、21年ぶりの新作です。終末世界で起こる殺人とド派手なトリック。1作ごとに物語は完全に独立しており、共通点は「本格ミステリであること」のみ。稀代のトリックメーカーが演ずるのは、ミステリ史に残る“奇跡（マジック）”。ご堪能ください。
+
+    ――森田練（メフィスト編集長）'
+  external_url: https://book.douban.com/subject/3310024/
 - uuid: 4Ic3wkTlpaY30oFJt0roHq
   title: Badlands
   category: movie
@@ -120,13 +269,12 @@
   created_time: '2026-05-21T15:45:19.118Z'
   shelf_type: complete
   comment_text: ''
-- uuid: 5POpkPK0H5Xxdj9GsLbq0d
-  title: All of the Sudden
-  category: movie
-  cover_url: https://neodb.social/m/item/movie/2026/05/16/f4a424d4-16ff-404b-82a0-28eb7737ca46.jpg
-  created_time: '2026-05-16T16:43:52.108Z'
-  shelf_type: wishlist
-  comment_text: ''
+  rating_score: 6.8
+  rating_count: 137
+  brief: Well, following the massive success of “Prey”, 20th Century is moving forward
+    with the next ‘Predator’ film as Trachtenberg is set to return for “Badlands”,
+    a new standalone pic in the franchise that is expected to shoot later this year.
+  external_url: https://movie.douban.com/subject/36707378/
 - uuid: 3mM6i3klF8AwIynZZCKQvK
   title: 钻石王牌 第四季
   category: tv
@@ -134,6 +282,9 @@
   created_time: '2026-04-14T03:56:40Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 2
+  brief: 官方宣布第四季
+  external_url: https://movie.douban.com/subject/36901853/
 - uuid: 3KScOETunvEQCsXRtnza1D
   title: 'Virgin Punk: Clockwork Girl'
   category: movie
@@ -141,6 +292,12 @@
   created_time: '2026-04-10T02:13:15.158Z'
   shelf_type: complete
   comment_text: ''
+  rating_score: 5.9
+  rating_count: 17
+  brief: A young woman becomes a bounty hunter, navigating danger while wrestling
+    with personal conflicts. She's drawn into a web of turmoil amid powerful figures'
+    schemes and society's eccentric elite.
+  external_url: https://movie.douban.com/subject/35750086/
 - uuid: 326QIKjXS0tPCOB6X71fCK
   title: 爱的终结
   category: book
@@ -148,6 +305,42 @@
   created_time: '2026-04-07T02:31:36Z'
   shelf_type: progress
   comment_text: ''
+  rating_score: 9.0
+  rating_count: 14
+  brief: '为什么我们不爱了？
+
+    这似乎是一个人人崇尚自由、追求自主的时代，无论男女都可以自行定义自己的爱情样貌，随意选择交往的对象。但更多的选择，并没有为人们带来更高的情感满意度。爱的前景正变得愈发不确定，经历分手和离婚的人也仍然经历着心碎……
+
+    这既是一部关于“心碎”的历史记录，也是一部批判资本主义和消费文化的学术扛鼎之作。伊娃·易洛思潜心二十年研究，结合社会学、心理学、哲学等相关理论资源，从大量文学作品、社交软件、影视、访谈和咨询中抽取出丰富的案例，为我们展现出现代社会如何影响了人们的情感结构和关系。
+
+    ---------------------------------
+
+    ★“世界上最有影响力的12位思想家之一”（德国《时代周刊》）
+
+    耶路撒冷希伯来大学社会学和人类学教授伊娃·易洛思潜心20年研究成果
+
+    ★梳理18世纪至今人们爱情观念的演变，并分析背后的成因
+
+    社会学、心理学、哲学多学科视角，一本书让你读懂当下我们情感关系的困惑：为什么我们“不爱”了。
+
+    ★直击当下情感关系的病症：日益常见的分手、离婚，不断下降的生育率……
+
+    更少的承诺、更多的自由，这样的情感关系真能幸福吗？
+
+    男性和女性在自由恋爱中的处境有何不同？
+
+    性自由真的为两性带来了实质的解放吗？
+
+    ★美国哲学家苏珊·奈曼、哥伦比亚大学教授吉尔·伊亚尔、复旦大学教授沈奕斐、中国人民大学教授刘玮、华东师范大学教授姜宇辉等人力荐
+
+    ★《明镜周刊》《每日镜报》《时代周刊》《爱尔兰时报》等国际知名媒体一致好评推荐
+
+    “一项从根本上质疑现代爱情概念的启发性研究。”——德国《时代周刊》
+
+    “书写人类心碎的历史学家。”——《爱尔兰时报》
+
+    “没有人比这位社会学家更热情、更准确地分析了互联网和消费资本主义对爱情的影响。”——德国《明镜在线》'
+  external_url: https://book.douban.com/subject/36509145/
 - uuid: 2UQSIqyre37QOWrGYOhhTS
   title: 雪山之书
   category: book
@@ -155,6 +348,11 @@
   created_time: '2026-04-07T02:31:32Z'
   shelf_type: progress
   comment_text: ''
+  rating_count: 2
+  brief: '卡瓦格博地区作为全球文化和生物多样性热点地区之一，一直以来倍受世人的关注，但在这样一个不同文化广泛接触和融合的时代，卡瓦格博地区淳朴的民风和清净的自然，仍免不了全球化浪潮的冲刷。郭净先生背着简单的行囊走村串户、翻山越岭行走在山间。为了真实记录和观察当地的情况，与村民同吃同住，得到当地人的认可。村民给他的称呼是“桑匹记者”，而不是外来的“甲”。在这本《雪山之书》中，郭净先生从中国最严重的梅里(卡瓦格博)山难入手，以纪录片拍摄者和文化研究者的身份，开展长期调查，深入了解当地藏族与环境的关系，了解他们的生活和信仰，以及外来探险与开发活动对当地文化的影响。
+
+    《雪山之书》以口述历史和调查笔记结合的方式，探讨当地人如何与山、与身边的自然打交道，描述了卡瓦格博的生态环境现状和神山文化的变迁。以纪实的方法，呈现了卡瓦格博地区的环境历史、传统民间环境保护法则与现实利益之间的种种冲突、民间传统文化在自然保护中的有益作用等等内容。'
+  external_url: https://book.douban.com/subject/10726380/
 - uuid: 6gYKju5sstvWMmo3B1DbuY
   title: Courtesans, Concubines, and the Cult of Female Fidelity
   category: book
@@ -162,6 +360,26 @@
   created_time: '2026-04-07T02:25:54Z'
   shelf_type: progress
   comment_text: ''
+  rating_count: 1
+  brief: 'This book traces changing gender relations in China from the tenth to fourteenth
+    centuries by examining three critical categories of women: courtesans, concubines,
+    and faithful wives. It shows how the intersection and mutual influence of these
+    groups―and of male discourses about them―transformed ideas about family relations
+    and the proper roles of men and women.
+
+    Courtesan culture had a profound effect on Song social and family life, as entertainment
+    skills became a defining feature of a new model of concubinage, and as entertainer-concubines
+    increasingly became mothers of literati sons. Neo-Confucianism, the new moral
+    learning of the Song, was significantly shaped by this entertainment culture and
+    by the new markets―in women―that it created. Responding to a broad social consensus,
+    Neo-Confucians called for enhanced recognition of concubine mothers in ritual
+    and expressed increasing concern about wifely jealousy. The book also details
+    the surprising origins of the Late Imperial cult of fidelity, showing that from
+    inception, the drive to celebrate female loyalty was rooted in a complex amalgam
+    of political, social, and moral agendas. By taking women―and men’s relationships
+    with women―seriously, this book makes a case for the centrality of gender relations
+    in the social, political, and intellectual life of the Song and Yuan dynasties.'
+  external_url: https://book.douban.com/subject/20497825/
 - uuid: 5V8VesyY0gyjzGDXFZ5Spi
   title: Witch Hat Atelier
   category: tv
@@ -169,6 +387,14 @@
   created_time: '2026-04-07T02:23:25.963Z'
   shelf_type: progress
   comment_text: ''
+  rating_score: 6.7
+  rating_count: 41
+  brief: '由白滨鸥创作的漫画《#尖帽子的魔法工坊#(#魔法帽的工房#)》宣布动画化~
+
+    【故事简介】
+
+    生活在一个偏远村庄的少女可可一直渴望成为一名魔法师，但是这个世界只有出生就是魔法师的人才能成为魔法师。在一次偶然事故中，可可不小心看到了魔法师奇弗利施展魔法的过程，发现了魔法的真相。于是可可便临摹起了自己还是孩童时一位自称魔法师的神秘男子卖给她的一本绘本，不料却用出了强大而危险的禁忌魔法，将自己的母亲与房子都变成了石头。发现了自己不小心将魔法真相泄露而返回寻找可可的奇弗利看到禁忌魔法所造成的惨状，决心将她收为自己的徒弟，解开「绘本」之谜，帮助她将自己的母亲恢复原状。'
+  external_url: https://movie.douban.com/subject/35633676/
 - uuid: 7RwPGoLfMoxCHUOlw939ED
   title: Akane-banashi
   category: tv
@@ -176,13 +402,26 @@
   created_time: '2026-04-07T02:22:53.174Z'
   shelf_type: progress
   comment_text: ''
+  rating_score: 7.5
+  rating_count: 13
+  brief: "仅凭此身，登峰造极—— \n樱咲朱音自幼便追随著名为「阿良川志太」的落语家父亲背影，深深着迷于如魔法般的落语表演。然而，在父亲为了晋升「真打」（落语界最高阶级）而挑战的关键决选舞台上，朱音却亲眼目击了令人震惊的事件。\n\
+    六年过后，当年的女孩已成为高中生。现在的她，正为了登上落语界的顶点「真打」而全力冲刺。\n落语家们在语言艺术中激烈交锋。一场正统落语传奇，在此揭幕！"
+  external_url: https://movie.douban.com/subject/37315490/
 - uuid: 4l7ZBiPtHkVLAPEO5lodfe
   title: Daemons of the Shadow Realm
   category: tv
-  cover_url: https://neodb.social/m/item/tmdb_tvseason/2026/04/18/52f82c3c-1c8b-4dc4-9a93-686dd32e01d3.jpg
+  cover_url: https://neodb.social/m/item/doubanmovie/2026/09/19/70ad5e85-085d-4fbb-9594-ab631b3df2d6.webp
   created_time: '2026-04-07T02:21:55.477Z'
   shelf_type: progress
   comment_text: ''
+  rating_score: 7.2
+  rating_count: 35
+  brief: '月落和亚晨是一对双胞胎兄妹，他们在一个与世隔绝的深山小村落里出生，被称为“分隔夜与昼的双子”。他们拥有获得特殊力量的资格，一场围绕他们的双使战斗也随之展开。
+
+    双使是一种成对的存在，被人类冠以“幽灵”、“怪物”、“怪兽”或“异形”等各种各样的称呼。它们并非人人可见，各自拥有不同的外表、性格和能力。每对双使都有一个与之缔结契约的主子，而指挥它们的主子被称为“双使师”。
+
+    许多大人在双胞兄妹开始懂事前就暗中操纵，试图夺取他们的力量，因此月落和亚晨在年幼时就被迫分离。本作故事以兄妹俩的重逢展开序幕。'
+  external_url: https://movie.douban.com/subject/37105643/
 - uuid: 0No49Z5yvpgRaJ3dOnvEOk
   title: Whirlpool
   category: music
@@ -190,13 +429,32 @@
   created_time: '2026-04-02T15:25:28Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.1
+  rating_count: 18
+  brief: Whirlpool is the debut album by British shoegazing band Chapterhouse. The
+    album was reissued in 2006, on the label Cherry Red, with seven bonus tracks taken
+    from three EPs (Freefall, Sunburst, and Pearl) released in the same time frame
+    as the album. The Cherry Red reissue also included, for the first time, lyrics
+    to all of the songs. The album spent 3 weeks in the UK Album chart in 1991, peaking
+    at number 23.
+  external_url: https://music.douban.com/subject/1768352/
 - uuid: 3tIazoM5q07CAmWJaFKU8t
   title: The Samurai and the Prisoner
   category: movie
-  cover_url: https://neodb.social/m/item/tmdb_movie/2026/08/20/a44e6918-bd3b-4c00-8e03-4a279e0668bf.jpg
+  cover_url: https://neodb.social/m/item/tmdb_movie/2026/11/21/4da127ef-d4bd-4811-927b-3d65ae807230.jpg
   created_time: '2026-03-10T07:27:07Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 6.6
+  rating_count: 24
+  brief: When Lord Murashige rises up against the tyrannical Oda, he finds himself
+    besieged within the walls of his own castle. Isolated, he is confronted with a
+    series of mysterious crimes that shatter the fragile order of his court, plunging
+    the fortress into fear and suspicion. With Oda's army closing in and a traitor
+    hiding among his ranks, Murashige is forced into an uneasy alliance with Kanbei,
+    a brilliant and dangerous strategist held prisoner in the dungeon, as he must
+    outwit his enemies and uncover the truth before time runs out.
+  external_url: https://movie.douban.com/subject/38112572/
 - uuid: 1iCw5upLtCrDvNVrbZyyXK
   title: A Hundred Scenes of AWAJIMA (Awashima Hyakkei, One Hundred Views of Awajima)
   category: tv
@@ -204,6 +462,10 @@
   created_time: '2026-03-02T16:11:12Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.9
+  rating_count: 18
+  brief: 淡島（あわじま）歌劇学校には、舞台に立つことを夢みる少女たちが全国から集まってくる。ミュージカルスターに憧れて入学した、新入生の若菜。親友の思いを背負って学び続ける、寮長の絹枝。圧倒的な存在感を放つ、美しき特待生の絵美。彼女に憧れ、妬み、視線を求め続けた桂子とその家族──。彼女たちのかけがえのない日々が、人物の視点を変え、交錯しながらゆるやかに繋がっていく。今を生きる少女たちの、瑞々しく鮮烈な青春グラフィティ。
+  external_url: https://movie.douban.com/subject/36890073/
 - uuid: 25mc3VJKFyT4KBkb2SltxG
   title: The Red Shoes
   category: movie
@@ -211,6 +473,15 @@
   created_time: '2026-02-25T08:40:45.377Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 8.2
+  rating_count: 137
+  brief: In this classic drama, Vicky Page is an aspiring ballerina torn between her
+    dedication to dance and her desire to love. While her imperious instructor, Boris
+    Lermontov, urges to her to forget anything but ballet, Vicky begins to fall for
+    the charming young composer Julian Craster. Eventually Vicky, under great emotional
+    stress, must choose to pursue either her art or her romance, a decision that carries
+    serious consequences.
+  external_url: https://movie.douban.com/subject/1299204/
 - uuid: 5Ez1G9EmxSMpfRoFYFfbpa
   title: Hyperion
   category: book
@@ -218,14 +489,12 @@
   created_time: '2026-02-22T10:58:54.994Z'
   shelf_type: progress
   comment_text: ''
-- uuid: 5KSWWvqzkgVb0uVJDuCYqI
-  title: The Pitt
-  category: tv
-  cover_url: https://neodb.social/m/item/doubanmovie/2026/01/15/c51cf419-1ff6-47f3-b918-4b0693f9a2c7.jpg
-  created_time: '2026-02-22T09:52:52.914Z'
-  shelf_type: progress
-  comment_text: "追到第七集啦！这集花很多笔墨讲了性侵取证sexual assault forensic exam(SAFE)的详细过程，检查非常细致，可作为被害者事后提告的关键证据，并且不会在医疗记录上留痕。\r\
-    \n第一集很适合回看，刚开始状似随意扫过急诊部的镜头，一回头看，就会发现一整季的病人，其实从一开始就在侯诊了，也会产生一些预知他们命运的唏嘘。"
+  rating_score: 8.5
+  rating_count: 23
+  brief: The winner of a 1990 Hugo Award follows seven pilgrims on a  voyage to the
+    world of Hyperion--dominated by the all-powerful  creature, the Shrike--where
+    they hope to learn the secret that will  save humanity. Reissue.
+  external_url: https://book.douban.com/subject/1780106/
 - uuid: 1lqwmx9SHaXYhskjDs7PWP
   title: 水浒传
   category: tv
@@ -233,6 +502,10 @@
   created_time: '2026-02-22T08:45:40Z'
   shelf_type: progress
   comment_text: ''
+  rating_score: 4.9
+  rating_count: 9
+  brief: 累计发行量突破1160万部，在文学史上散发着孤高光辉的北方谦三的历史大河小说《水浒传》，全19卷将在WOWOW完全映像化。故事发生在北宋末期（12世纪初）的中国，志同道合的汉人们聚集在“梁山泊”，为了纠正腐败的社会而勇敢地站起来。在本作品中担任主演的是至今为止引领日本电影、电视剧界的织田裕二，他饰演梁山泊的头领宋江。
+  external_url: https://movie.douban.com/subject/37039217/
 - uuid: 2UvN8BXomoVotNH2OlTRjY
   title: 'PARANORMASIGHT: The Mermaid''s Curse'
   category: game
@@ -240,6 +513,27 @@
   created_time: '2026-02-10T06:07:05Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.6
+  rating_count: 25
+  brief: "A brand new PARANORMASIGHT tale begins in Ise-Shima, Japan - a region rich\
+    \ in mermaid legends.\n Join a cast of fascinating characters investigating the\
+    \ mysteries of the Mermaids of Ise. Unravel their different perspectives on the\
+    \ case and guide the story to its thrilling conclusion. Story: The remote island\
+    \ of Kameshima sits nestled in Ise bay.\n Yuza Minakuchi is a young pearl diver\
+    \ who lives on the island and spends his days underwater gathering, together with\
+    \ his best friend Azami Kumoi. After he has a bewildering supernatural experience\
+    \ encountering another version of himself on the ocean floor, a series of curses\
+    \ start to befall the island...\n A girl of unknown origins, a treasure hunter\
+    \ from a foreign land and a mysterious housewife investigating a drowning. Paths\
+    \ cross and destinies collide as they come closer to the secret of the Mermaids\
+    \ of Ise, a legend that has been obscured by the fog of history for so long. Features:\
+    \ - A brand-new story that starts with a new location, new supernatural legends\
+    \ and a new cast of characters.\n - Faithful reproductions of real locations and\
+    \ vistas in collaboration with Mie prefecture. Investigate stunning 360 degree\
+    \ backgrounds for clues.\n - Numerous new gameplay systems and mechanics, including\
+    \ a new Diving mini game.\n - Play as multiple characters to unravel the mystery\
+    \ in this supernatural visual novel.\n - Unearth the truth by your own hand!"
+  external_url: https://www.douban.com/game/38238757/
 - uuid: 4V3lr57ku28qLTVfOctk0o
   title: 历史之眼
   category: tv
@@ -247,6 +541,7 @@
   created_time: '2026-02-03T07:19:41Z'
   shelf_type: wishlist
   comment_text: ''
+  external_url: https://movie.douban.com/subject/36961733/
 - uuid: 6k7mipGP8iXkQ5F3Bxh4Zr
   title: ツタンカーメン
   category: book
@@ -254,6 +549,7 @@
   created_time: '2026-02-01T16:07:02Z'
   shelf_type: progress
   comment_text: ''
+  external_url: https://book.douban.com/subject/25913699/
 - uuid: 0ahLf3TcfBkgE6UanMHc68
   title: Self and others
   category: movie
@@ -261,6 +557,20 @@
   created_time: '2026-01-20T12:22:24Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_count: 4
+  brief: "1983年，年仅36岁的日本摄影家牛腸茂雄病逝，作为其好友的纪录片导演佐藤真拍摄了这部纪念影片，用真挚的情感回顾了摄影家的一生，影片几乎没有对白，镜头静静地从牛腸茂雄的故居摆设回到他的摄影作品上\r\
+    \nhttp://ja.wikipedia.org/wiki/%E7%89%9B%E8%85%B8%E8%8C%82%E9%9B%84\r\nIn 1983,\
+    \ photographer Gocho Shigeo met an early death at the young age of 36. The view\
+    \ we see reflected in Gocho’s photographic images has become more profound over\
+    \ time since his death and has struck a chord in people’s hearts. While focusing\
+    \ on Gocho’s collection of photographs Self and Others, the film also visits places\
+    \ associated with him, creating a collage with the manuscripts, letters, photographs\
+    \ and voice recordings remaining in an attempt to capture “one more gesture”—a\
+    \ theme pursued by Gocho through photographic expression.\r\nThis film is neither\
+    \ a critical biography nor a monograph on the photographer. Rather, we are offered\
+    \ a new perception. As if mesmerized, the photographs Gocho left behind captivate\
+    \ us in their gaze."
+  external_url: https://movie.douban.com/subject/5162830/
 - uuid: 6GWKIhbLRkpgQjdIDbANVE
   title: 中世纪星空下
   category: book
@@ -268,6 +578,26 @@
   created_time: '2026-01-14T06:02:24Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.7
+  rating_count: 7
+  brief: '【编辑推荐】
+
+    🔮学者、诗人包慧怡全新学术散文集，跟随包慧怡教授，化身中世纪的“星空旅人”与“故事采集者”；
+
+    🔮从宇宙论、动物寓言集、感官史、异域想象等一系列具体有趣的角度切入，推开一座中世纪文学、艺术、地理和思想史的小型迷宫之门；
+
+    🔮打破学科壁垒，共赴一场绚烂的智识盛宴 ，聆听绝不黑暗的千年低语；
+
+    🔮全彩呈现千年瑰丽，裸脊装帧柔软易翻，小巧开本伴你同行
+
+    .
+
+    【内容简介】
+
+    🔮从普林尼到但丁，从亚历山大传奇到亚瑟王罗曼司，从护书诅咒到“世界之布”，作者从往昔文本和图像的花园中采撷腊叶标本，在遥远的中世纪星空下收集天体的音乐，沿着历史与故事的经纬编织词章的银河。
+
+    🔮从宇宙论、海洋文化、动物寓言集、感官史、异域想象等一系列具体而有趣的角度切入，本书推开了一座中世纪文学、艺术、地理和思想史的小型迷宫之门。作者力图打破学科、语言、学术写作体例的壁垒，如一名盎格鲁-撒克逊时代兼任诗人和史官的说书人，在漫漫长夜的篝火边拨动琴弦，为愿意驻足的读者讲述绝不黑暗的中世纪。'
+  external_url: https://book.douban.com/subject/37097578/
 - uuid: 3xGJd8vTbikLkkyC1kyASm
   title: Boys Love Manga and Beyond
   category: book
@@ -275,10 +605,42 @@
   created_time: '2026-01-12T14:07:43Z'
   shelf_type: progress
   comment_text: ''
+  rating_count: 2
+  brief: 'Boys Love Manga and Beyond looks at a range of literary, artistic and other
+    cultural products that celebrate the beauty of adolescent boys and young men.
+    In Japan, depiction of the "beautiful boy" has long been a romantic and sexualized
+    trope for both sexes and commands a high degree of cultural visibility today across
+    a range of genres from pop music to animation.
+
+    In recent decades, "Boys Love" (or simply BL) has emerged as a mainstream genre
+    in manga, anime, and games for girls and young women. This genre was first developed
+    in Japan in the early 1970s by a group of female artists who went on to establish
+    themselves as major figures in Japan''s manga industry. By the late 1970s many
+    amateur women fans were getting involved in the BL phenomenon by creating and
+    self-publishing homoerotic parodies of established male manga characters and popular
+    media figures. The popularity of these fan-made products, sold and circulated
+    at huge conventions, has led to an increase in the number of commercial titles
+    available. Today, a wide range of products produced both by professionals and
+    amateurs are brought together under the general rubric of "boys love," and are
+    rapidly gaining an audience throughout Asia and globally.
+
+    This collection provides the first comprehensive overview in English of the BL
+    phenomenon in Japan, its history and various subgenres and introduces translations
+    of some key Japanese scholarship not otherwise available. Some chapters detail
+    the historical and cultural contexts that helped BL emerge as a significant part
+    of girls'' culture in Japan. Others offer important case studies of BL production,
+    consumption, and circulation and explain why BL has become a controversial topic
+    in contemporary Japan.'
+  external_url: https://book.douban.com/subject/25946625/
 - uuid: 3taoEKzFH2oeaNIwg4w3LS
   title: Fool Night
   category: tv
-  cover_url: https://neodb.social/m/item/doubanmovie/2026/06/26/c7314d3d-4956-4e69-b4c7-37cc1eaa87c7.webp
+  cover_url: https://neodb.social/m/item/doubanmovie/2026/11/27/5dcedf3c-92e8-450b-b04a-407c26b4af9e.webp
   created_time: '2026-01-09T02:34:33Z'
   shelf_type: wishlist
   comment_text: ''
+  rating_score: 7.3
+  rating_count: 37
+  brief: In a sunless future where humans become plants to make oxygen, a desperate
+    young man begins the transformation — and unearths a deep-rooted conspiracy.
+  external_url: https://movie.douban.com/subject/37813694/

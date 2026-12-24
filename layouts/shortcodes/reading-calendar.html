@@ -1,460 +1,1684 @@
-{{/* Reading Calendar Shortcode */}}
-{{ $data := hugo.Data.ibooks.calendar | default site.Data.ibooks.calendar }}
-{{ $calendarJson := $data | jsonify }}
+{{/*
+  Media Calendar Shortcode — Weekly/Monthly Cover Grid for Reading & Watching
+  Usage:
+    {{< reading-calendar >}}                 (defaults to mode="reading")
+    {{< reading-calendar mode="reading" >}}  (Apple Books + NeoDB books)
+    {{< reading-calendar mode="watching" >}} (NeoDB movies & TV)
+*/}}
+{{ $mode := .Get "mode" | default "reading" }}
+{{ $isWatching := eq $mode "watching" }}
 
-<!-- Load Distinctive Serif Fonts for Editorial Calendar Poster -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,600&display=swap" rel="stylesheet">
+{{/* 1. Apple Books months (only needed for reading mode) */}}
+{{ $ibooksMonths := dict }}
+{{ if not $isWatching }}
+  {{ with hugo.Data.ibooks.calendar }}
+    {{ $ibooksMonths = .months | default dict }}
+  {{ end }}
+{{ end }}
 
-<div id="reading-calendar-app" class="my-8 font-sans max-w-4xl mx-auto select-none">
+{{/* 2. Collect matching NeoDB items across all years (complete + progress only, excluding demo placeholders) */}}
+{{ $demoUUIDs := slice "0189a123-4567-89ab-cdef-0123456789ab" "0189b987-6543-21ba-fedc-9876543210fe" }}
+{{ $neodbItems := slice }}
+{{ with hugo.Data.neodb }}
+  {{ range $year, $items := . }}
+    {{ range $item := $items }}
+      {{ $uuid := string ($item.uuid | default "") }}
+      {{ $cat := lower (string ($item.category | default "")) }}
+      {{ $shelf := lower (string ($item.shelf_type | default "")) }}
+      {{ $isDemo := in $demoUUIDs $uuid }}
+      {{ $isActiveShelf := or (eq $shelf "complete") (eq $shelf "progress") }}
+      {{ $catMatches := false }}
+      {{ if $isWatching }}
+        {{ $catMatches = or (eq $cat "movie") (eq $cat "tv") }}
+      {{ else }}
+        {{ $catMatches = eq $cat "book" }}
+      {{ end }}
+      {{ if and (not $isDemo) $isActiveShelf $catMatches }}
+        {{ $neodbItems = $neodbItems | append $item }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
 
-  <!-- Top Controller Bar -->
-  <div class="mb-5 flex flex-wrap items-center justify-between gap-3 bg-neutral-100/80 dark:bg-neutral-800/80 backdrop-blur-md p-3.5 rounded-2xl border border-neutral-200/70 dark:border-neutral-700/70 shadow-sm">
-    <div class="flex items-center gap-2">
-      <!-- Mode Toggle Buttons -->
-      <button id="btn-mode-inspiration" onclick="switchMode('inspiration')" class="px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all shadow-sm bg-neutral-900 text-white dark:bg-white dark:text-neutral-950 flex items-center gap-1.5">
-        <svg class="w-3.5 h-3.5 fill-current text-amber-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-        <span>Reference Poster (Oct 2026)</span>
-      </button>
+{{ $ibooksJson := $ibooksMonths | jsonify }}
+{{ $neodbJson := $neodbItems | jsonify }}
 
-      <button id="btn-mode-ibooks" onclick="switchMode('ibooks')" class="px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all text-neutral-600 dark:text-neutral-300 hover:bg-neutral-200/70 dark:hover:bg-neutral-700/60 flex items-center gap-1.5">
-        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
-        <span>My Apple Books</span>
-      </button>
-    </div>
+<div id="reading-calendar-app" class="rc-app" data-mode="{{ $mode }}">
 
-    <!-- Month Switcher & Export -->
-    <div class="flex items-center gap-2">
-      <div id="month-select-container" class="hidden items-center gap-1.5">
-        <button onclick="changeMonth(-1)" class="p-1.5 rounded-lg hover:bg-neutral-200 dark:hover:bg-neutral-700 text-neutral-600 dark:text-neutral-300 transition-colors" title="Previous Month">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
-        </button>
-        <select id="month-dropdown" onchange="onMonthSelected(this.value)" class="text-xs font-semibold py-1 px-2.5 rounded-lg border border-neutral-300 dark:border-neutral-600 bg-white dark:bg-neutral-900 text-neutral-800 dark:text-neutral-200 focus:outline-none focus:ring-1 focus:ring-primary-500">
-        </select>
-        <button onclick="changeMonth(1)" class="p-1.5 rounded-lg hover:bg-neutral-200 dark:hover:bg-neutral-700 text-neutral-600 dark:text-neutral-300 transition-colors" title="Next Month">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-        </button>
+  <!-- Top Summary & Month Navigation -->
+  <section class="rc-top-card">
+    <div class="rc-header-row">
+      <div class="rc-title-group">
+        <div class="rc-eyebrow-row">
+          <span class="rc-eyebrow">{{ if $isWatching }}WATCHING{{ else }}READING{{ end }}</span>
+          <span class="rc-source-note">{{ if $isWatching }}NeoDB{{ else }}Apple Books &amp; NeoDB{{ end }}</span>
+        </div>
+        <h2 id="rc-month-heading" class="rc-month-heading">—</h2>
       </div>
 
-      <button onclick="printOrSavePoster()" class="px-3 py-1.5 rounded-xl text-xs font-semibold transition-all bg-neutral-200 dark:bg-neutral-700 hover:bg-neutral-300 dark:hover:bg-neutral-600 text-neutral-800 dark:text-neutral-200 flex items-center gap-1.5" title="Print or Save Poster">
-        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
-        <span>Save / Print</span>
-      </button>
+      <div class="rc-controls">
+        <!-- Quick Section Switcher -->
+        <nav class="rc-section-switch" aria-label="Media sections">
+          <a href="{{ "/reading/" | relURL }}" class="rc-switch-link{{ if not $isWatching }} is-active{{ end }}">Reading</a>
+          <a href="{{ "/watching/" | relURL }}" class="rc-switch-link{{ if $isWatching }} is-active{{ end }}">Watching</a>
+        </nav>
+
+        <div class="rc-nav-group">
+          <button type="button" id="rc-prev-btn" class="rc-icon-btn" title="Previous month" aria-label="Previous month">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+          </button>
+
+          <select id="rc-month-select" class="rc-select" aria-label="Select month"></select>
+
+          <button type="button" id="rc-next-btn" class="rc-icon-btn" title="Next month" aria-label="Next month">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+          </button>
+
+          <button type="button" id="rc-print-btn" class="rc-text-btn" title="Print or Save as PDF">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
+            <span>Print</span>
+          </button>
+        </div>
+      </div>
     </div>
+
+    <!-- Filter Pills + Simple Monthly Summary Strip -->
+    <div class="rc-filter-row" id="rc-filter-row"></div>
+
+    <div class="rc-summary-grid">
+      <div class="rc-stat">
+        <span id="rc-stat-1-val" class="rc-stat-value">0</span>
+        <span id="rc-stat-1-lbl" class="rc-stat-label">{{ if $isWatching }}Titles{{ else }}Books{{ end }}</span>
+      </div>
+      <div class="rc-stat">
+        <span id="rc-stat-2-val" class="rc-stat-value">0</span>
+        <span id="rc-stat-2-lbl" class="rc-stat-label">Active Days</span>
+      </div>
+      <div class="rc-stat">
+        <span id="rc-stat-3-val" class="rc-stat-value">0</span>
+        <span id="rc-stat-3-lbl" class="rc-stat-label">{{ if $isWatching }}Movies / TV{{ else }}Pages{{ end }}</span>
+      </div>
+      <div class="rc-stat">
+        <span id="rc-stat-4-val" class="rc-stat-value">0</span>
+        <span id="rc-stat-4-lbl" class="rc-stat-label">{{ if $isWatching }}Reviews{{ else }}Notes{{ end }}</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Calendar Card (Arranged in Weeks, Mon–Sun) -->
+  <section id="rc-calendar-card" class="rc-calendar-card">
+    <div class="rc-calendar-scroll">
+      <div class="rc-calendar-inner">
+        <!-- Weekday Headers -->
+        <div class="rc-weekdays" role="row">
+          <div>Mon</div>
+          <div>Tue</div>
+          <div>Wed</div>
+          <div>Thu</div>
+          <div>Fri</div>
+          <div>Sat</div>
+          <div>Sun</div>
+        </div>
+
+        <!-- 7-Column Weekly Calendar Grid -->
+        <div id="rc-grid" class="rc-grid" role="grid"></div>
+      </div>
+    </div>
+
+    <!-- Compact List of Titles This Month -->
+    <div id="rc-month-list-wrap" class="rc-month-list-wrap" hidden>
+      <div class="rc-month-list-title">Titles this month</div>
+      <div id="rc-month-list" class="rc-month-list"></div>
+    </div>
+  </section>
+
+  <!-- Empty State Fallback -->
+  <div id="rc-empty-state" class="rc-empty-state" hidden>
+    No {{ if $isWatching }}watching{{ else }}reading{{ end }} entries found yet.
   </div>
 
-  <!-- The Aesthetic Calendar Poster Canvas -->
-  <div id="calendar-poster" class="relative rounded-3xl p-6 sm:p-8 md:p-12 overflow-hidden transition-all duration-500 shadow-2xl border"
-       style="background-color: #F8F5EE; border-color: rgba(215, 205, 190, 0.6); color: #1c1917;">
-
-    <!-- Subtle Vintage Botanical Leaf Watermark Background (Aesthetic Touch) -->
-    <svg class="absolute -top-10 -right-10 w-96 h-96 opacity-[0.06] pointer-events-none text-neutral-900" viewBox="0 0 200 200" fill="currentColor">
-      <path d="M40 10 C 60 40, 80 80, 160 160 C 140 110, 120 70, 90 40 C 70 20, 50 10, 40 10 Z"/>
-      <path d="M60 20 C 75 45, 95 85, 150 140 C 130 95, 110 65, 80 30 Z"/>
-      <path d="M20 70 C 50 85, 90 105, 170 170 C 120 135, 80 115, 40 90 Z"/>
-      <path d="M70 10 C 90 60, 120 100, 180 180 C 150 120, 120 80, 90 30 Z"/>
-    </svg>
-    <svg class="absolute -bottom-16 -left-16 w-80 h-80 opacity-[0.05] pointer-events-none text-neutral-900" viewBox="0 0 200 200" fill="currentColor">
-      <path d="M30 170 C 70 150, 110 120, 170 30 C 130 80, 90 120, 50 150 Z"/>
-      <path d="M10 140 C 50 125, 95 100, 160 20 C 110 70, 70 100, 30 125 Z"/>
-    </svg>
-
-    <!-- Poster Header: Year, Month, Stats -->
-    <header class="text-center mb-7 relative z-10">
-      <!-- Year -->
-      <div id="poster-year" class="font-serif tracking-[0.28em] text-base md:text-lg font-semibold text-neutral-600 uppercase mb-0.5">
-        2026
-      </div>
-
-      <!-- Month -->
-      <h2 id="poster-month" class="font-serif text-5xl sm:text-6xl md:text-7xl font-bold tracking-[0.16em] uppercase text-neutral-900 my-1 leading-none" style="font-family: 'Cinzel', 'Playfair Display', serif;">
-        OCTOBER
-      </h2>
-
-      <!-- Metrics Row (Books | Pages | Pages/Day) -->
-      <div class="mt-5 flex items-center justify-center gap-8 sm:gap-14 md:gap-20 text-center">
-        <div>
-          <div id="stat-books" class="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-neutral-900 leading-tight">18</div>
-          <div class="text-[10px] sm:text-xs font-bold tracking-[0.2em] text-neutral-600 uppercase mt-0.5">BOOKS</div>
-        </div>
-        <div>
-          <div id="stat-pages" class="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-neutral-900 leading-tight">7,160</div>
-          <div class="text-[10px] sm:text-xs font-bold tracking-[0.2em] text-neutral-600 uppercase mt-0.5">PAGES</div>
-        </div>
-        <div>
-          <div id="stat-ppd" class="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-neutral-900 leading-tight">231</div>
-          <div class="text-[10px] sm:text-xs font-bold tracking-[0.2em] text-neutral-600 uppercase mt-0.5">PAGES/DAY</div>
-        </div>
-      </div>
-    </header>
-
-    <!-- Weekday Header Row (MON TUE WED THU FRI SAT SUN) -->
-    <div class="grid grid-cols-7 gap-1.5 sm:gap-2.5 md:gap-3.5 mb-2.5 text-center font-serif text-xs sm:text-sm font-bold tracking-[0.16em] text-neutral-800 pb-2 border-b border-neutral-300/60">
-      <div>MON</div>
-      <div>TUE</div>
-      <div>WED</div>
-      <div>THU</div>
-      <div>FRI</div>
-      <div>SAT</div>
-      <div>SUN</div>
-    </div>
-
-    <!-- The 7-Column Calendar Grid -->
-    <div id="poster-grid" class="grid grid-cols-7 gap-1.5 sm:gap-2.5 md:gap-3.5 relative z-10">
-      <!-- Calendar day cells dynamically inserted here by JavaScript -->
-    </div>
-
-    <!-- Poster Signature Footer -->
-    <footer class="mt-8 pt-4 flex items-center justify-end gap-2 text-right relative z-10 border-t border-neutral-300/40">
-      <div>
-        <div class="font-serif text-sm sm:text-base font-bold text-neutral-800 tracking-wide leading-tight">Zoe</div>
-        <div class="font-serif text-base sm:text-lg font-bold text-neutral-900 tracking-tight leading-tight">on Margins</div>
-      </div>
-      <!-- Artistic Soft-Serve Cone Icon (Matching Reference Photo) -->
-      <div class="w-9 h-12 flex items-center justify-center shrink-0 opacity-90">
-        <svg class="w-8 h-10 drop-shadow-sm" viewBox="0 0 100 130" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <!-- Ice Cream Swirl -->
-          <path d="M50 5 C52 5 56 12 55 18 C53 23 44 26 42 30 C39 36 60 36 63 45 C66 54 40 56 36 62 C32 68 68 68 65 78 C62 86 35 86 30 90 C40 92 60 92 65 90 C70 85 75 75 75 60 C75 40 65 20 50 5 Z" fill="#EAE5DC" stroke="#8C8275" stroke-width="2.5" stroke-linecap="round"/>
-          <path d="M42 28 C48 30 54 32 58 35" stroke="#8C8275" stroke-width="2" stroke-linecap="round"/>
-          <path d="M38 58 C46 60 55 62 60 65" stroke="#8C8275" stroke-width="2" stroke-linecap="round"/>
-          <path d="M32 88 C45 90 58 90 65 88" stroke="#8C8275" stroke-width="2" stroke-linecap="round"/>
-          <!-- Cone Waffle -->
-          <polygon points="30,92 70,92 50,128" fill="#D4A373" stroke="#8C8275" stroke-width="2.5"/>
-          <line x1="36" y1="96" x2="60" y2="120" stroke="#B07D4C" stroke-width="1.5"/>
-          <line x1="44" y1="94" x2="56" y2="124" stroke="#B07D4C" stroke-width="1.5"/>
-          <line x1="64" y1="96" x2="40" y2="120" stroke="#B07D4C" stroke-width="1.5"/>
-        </svg>
-      </div>
-    </footer>
-
-  </div>
-
-  <!-- Interactive Book Details Modal -->
-  <div id="book-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm opacity-0 pointer-events-none transition-all duration-300" onclick="if(event.target === this) closeModal()">
-    <div class="relative w-full max-w-lg bg-white dark:bg-neutral-900 rounded-3xl shadow-2xl border border-neutral-200 dark:border-neutral-800 overflow-hidden transform scale-95 transition-transform duration-300 max-h-[90vh] flex flex-col">
-      
-      <!-- Close Button -->
-      <button onclick="closeModal()" class="absolute top-4 right-4 z-20 w-8 h-8 rounded-full bg-neutral-100 dark:bg-neutral-800 hover:bg-neutral-200 dark:hover:bg-neutral-700 text-neutral-600 dark:text-neutral-300 flex items-center justify-center transition-colors">
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+  <!-- Item Details Modal -->
+  <div id="rc-modal" class="rc-modal" aria-hidden="true">
+    <div class="rc-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="rc-modal-title">
+      <button type="button" id="rc-modal-close" class="rc-modal-close" aria-label="Close">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
       </button>
 
-      <!-- Modal Content Body -->
-      <div class="p-6 overflow-y-auto space-y-5">
-        <div class="flex gap-5 items-start">
-          <!-- Book Cover with 3D Spine -->
-          <div class="w-28 sm:w-32 aspect-[2/3] shrink-0 rounded-lg overflow-hidden shadow-lg relative bg-neutral-100 dark:bg-neutral-800 border border-neutral-200 dark:border-neutral-700">
-            <img id="modal-cover" src="" alt="Book Cover" class="w-full h-full object-cover">
-            <div class="absolute inset-y-0 left-0 w-2.5 pointer-events-none" style="background: linear-gradient(to right, rgba(255,255,255,0.25) 0%, rgba(0,0,0,0.25) 30%, transparent 100%);"></div>
+      <!-- Switcher when multiple items fall on the same day -->
+      <div id="rc-modal-tabs" class="rc-modal-tabs" hidden></div>
+
+      <div class="rc-modal-body">
+        <div class="rc-modal-top">
+          <div class="rc-modal-cover-wrap">
+            <img id="rc-modal-cover" class="rc-modal-cover nozoom" src="" alt="Cover" referrerpolicy="no-referrer">
+            <div id="rc-modal-cover-fallback" class="rc-cover-fallback" hidden></div>
+            <div class="rc-spine"></div>
           </div>
 
-          <!-- Metadata -->
-          <div class="flex-1 min-w-0">
-            <h3 id="modal-title" class="font-serif text-xl sm:text-2xl font-bold text-neutral-900 dark:text-white leading-tight"></h3>
-            <p id="modal-author" class="text-sm font-medium text-neutral-600 dark:text-neutral-400 mt-1"></p>
+          <div class="rc-modal-meta">
+            <div class="rc-modal-date-row">
+              <span id="rc-modal-date" class="rc-modal-date"></span>
+              <span id="rc-modal-source" class="rc-source-badge"></span>
+            </div>
+            <h3 id="rc-modal-title" class="rc-modal-title"></h3>
+            <p id="rc-modal-author" class="rc-modal-author"></p>
 
-            <!-- Rating badge -->
-            <div id="modal-rating-container" class="mt-3 flex items-center gap-1.5">
-              <span id="modal-rating" class="px-2.5 py-1 rounded-full text-xs font-bold bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/30 flex items-center gap-1">
-                ★ <span id="modal-rating-score"></span>
-              </span>
+            <div class="rc-modal-pills">
+              <span id="rc-modal-rating" class="rc-pill rc-pill-amber" hidden></span>
+              <span id="rc-modal-pages" class="rc-pill" hidden></span>
+              <span id="rc-modal-status-pill" class="rc-pill rc-pill-emerald"></span>
             </div>
 
-            <!-- Reading Stats -->
-            <div class="mt-3.5 space-y-1.5 text-xs text-neutral-600 dark:text-neutral-300">
-              <div id="modal-pages-row" class="flex items-center gap-2">
-                <span class="text-neutral-600 dark:text-neutral-300">Pages:</span>
-                <span id="modal-pages" class="font-semibold text-neutral-800 dark:text-neutral-200"></span>
-              </div>
-              <div id="modal-progress-row" class="flex items-center gap-2">
-                <span class="text-neutral-600 dark:text-neutral-300">Progress:</span>
-                <span id="modal-progress" class="font-semibold text-neutral-800 dark:text-neutral-200"></span>
-              </div>
-              <div id="modal-date-row" class="flex items-center gap-2">
-                <span class="text-neutral-600 dark:text-neutral-300">Activity Date:</span>
-                <span id="modal-date" class="font-mono text-neutral-800 dark:text-neutral-200"></span>
-              </div>
+            <div id="rc-progress-track" class="rc-progress-track">
+              <div id="rc-progress-bar" class="rc-progress-bar"></div>
             </div>
+
+            <a id="rc-modal-ext-link" class="rc-ext-link" href="#" target="_blank" rel="noopener noreferrer" hidden>
+              View on NeoDB ↗
+            </a>
           </div>
         </div>
 
-        <!-- Notes & Highlights Section -->
-        <div id="modal-notes-section" class="border-t border-neutral-100 dark:border-neutral-800 pt-4">
-          <h4 class="text-xs font-bold uppercase tracking-wider text-neutral-600 dark:text-neutral-300 mb-2 flex items-center gap-1.5">
-            <svg class="w-3.5 h-3.5 text-primary-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"/></svg>
-            <span>Extracted iBooks Highlights & Notes (<span id="modal-notes-count">0</span>)</span>
-          </h4>
-          <div id="modal-notes-list" class="space-y-2.5 max-h-56 overflow-y-auto pr-1">
-            <!-- Dynamically injected highlights -->
+        <div class="rc-notes-section">
+          <div id="rc-notes-header" class="rc-notes-header">
+            Notes (<span id="rc-modal-notes-count">0</span>)
           </div>
+          <div id="rc-modal-notes" class="rc-notes-list"></div>
         </div>
       </div>
     </div>
   </div>
-
 </div>
 
-<!-- Calendar Logic Script -->
-<script>
-(function() {
-  const calendarData = {{ $calendarJson | safeJS }};
-  let currentMode = 'inspiration'; // 'inspiration' or 'ibooks'
-  let currentMonthKey = '2026-10';
-
-  // Available months from iBooks data
-  const ibooksMonths = Object.keys(calendarData.months || {}).sort().reverse();
-  if (ibooksMonths.length > 0 && !ibooksMonths.includes(currentMonthKey)) {
-    // If 2026-10 not in iBooks, keep it or pick newest
+<style>
+  /* Prevent global article:hover lift from shifting the calendar or breaking modal fixed positioning */
+  article:has(#reading-calendar-app),
+  article:has(#reading-calendar-app):hover {
+    transform: none !important;
+    box-shadow: none !important;
+    border-color: transparent !important;
+    animation: none !important;
   }
 
-  // Init Dropdown options
-  const monthSelect = document.getElementById('month-dropdown');
-  ibooksMonths.forEach(m => {
-    const opt = document.createElement('option');
-    opt.value = m;
-    const [y, mm] = m.split('-');
-    const d = new Date(parseInt(y), parseInt(mm) - 1, 1);
-    opt.textContent = `${d.toLocaleString('en-US', { month: 'long' })} ${y}`;
-    if (m === currentMonthKey) opt.selected = true;
-    monthSelect.appendChild(opt);
+  /* Scoped Media Calendar Styles — Self-contained (no uncompiled Tailwind dependencies) */
+  .rc-app {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #1e293b;
+    max-width: 1040px;
+    margin: 0.75rem auto 3rem;
+    line-height: 1.5;
+  }
+
+  .rc-app *, .rc-app *::before, .rc-app *::after {
+    box-sizing: border-box;
+  }
+
+  /* Neutralize Blowfish .prose spacing inside calendar */
+  .rc-app img {
+    margin: 0 !important;
+    border-radius: 0;
+  }
+  .rc-app h2, .rc-app h3, .rc-app p, .rc-app blockquote {
+    margin: 0;
+  }
+  .rc-app a {
+    text-decoration: none;
+  }
+
+  /* Top Summary Card */
+  .rc-top-card {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(226, 232, 240, 0.9);
+    border-radius: 1rem;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+  }
+
+  .rc-header-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.85rem 1rem;
+    padding-bottom: 0.9rem;
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  .rc-eyebrow-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.15rem;
+  }
+
+  .rc-eyebrow {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: #059669;
+    text-transform: uppercase;
+  }
+
+  .rc-source-note {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.66rem;
+    color: #94a3b8;
+    padding-left: 0.5rem;
+    border-left: 1px solid #e2e8f0;
+  }
+
+  .rc-month-heading {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.65rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #0f172a;
+    line-height: 1.15;
+  }
+
+  .rc-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+  }
+
+  /* Reading / Watching Section Switcher */
+  .rc-section-switch {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.18rem;
+    border-radius: 0.65rem;
+    background: #f1f5f9;
+    border: 1px solid #e2e8f0;
+  }
+
+  .rc-switch-link {
+    padding: 0.28rem 0.68rem;
+    border-radius: 0.48rem;
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: #64748b !important;
+    transition: background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .rc-switch-link:hover {
+    color: #0f172a !important;
+  }
+
+  .rc-switch-link.is-active {
+    background: #ffffff;
+    color: #059669 !important;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+  }
+
+  .rc-nav-group {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    flex-wrap: wrap;
+  }
+
+  .rc-icon-btn,
+  .rc-text-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    height: 2.1rem;
+    border-radius: 0.6rem;
+    border: 1px solid #e2e8f0;
+    background: #ffffff;
+    color: #334155;
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  }
+
+  .rc-icon-btn {
+    width: 2.1rem;
+    padding: 0;
+  }
+
+  .rc-text-btn {
+    padding: 0 0.75rem;
+    margin-left: 0.15rem;
+  }
+
+  .rc-icon-btn:hover:not(:disabled),
+  .rc-text-btn:hover {
+    background: #ecfdf5;
+    border-color: #a7f3d0;
+    color: #047857;
+  }
+
+  .rc-icon-btn:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+  }
+
+  .rc-select {
+    height: 2.1rem;
+    padding: 0 0.75rem;
+    border-radius: 0.6rem;
+    border: 1px solid #e2e8f0;
+    background: #ffffff;
+    color: #0f172a;
+    font-family: inherit;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    outline: none;
+  }
+
+  .rc-select:focus {
+    border-color: #10b981;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.12);
+  }
+
+  /* Filter Pills */
+  .rc-filter-row {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+    padding-top: 0.85rem;
+  }
+
+  .rc-filter-pill {
+    padding: 0.24rem 0.68rem;
+    border-radius: 999px;
+    border: 1px solid #e2e8f0;
+    background: #fafaf9;
+    color: #475569;
+    font-size: 0.74rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+
+  .rc-filter-pill:hover {
+    border-color: #a7f3d0;
+    color: #047857;
+  }
+
+  .rc-filter-pill.is-active {
+    background: #059669;
+    border-color: #059669;
+    color: #ffffff;
+  }
+
+  /* Summary Metrics Strip */
+  .rc-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.75rem;
+    padding-top: 0.85rem;
+  }
+
+  .rc-stat {
+    background: #fafaf9;
+    border: 1px solid #f1f5f9;
+    border-radius: 0.75rem;
+    padding: 0.7rem 0.9rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+  }
+
+  .rc-stat-value {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.15;
+  }
+
+  .rc-stat-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #64748b;
+  }
+
+  /* Calendar Container */
+  .rc-calendar-card {
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(226, 232, 240, 0.9);
+    border-radius: 1rem;
+    padding: 1.25rem;
+    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+  }
+
+  .rc-calendar-scroll {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .rc-calendar-inner {
+    min-width: 560px;
+  }
+
+  /* 7-Column Weekday Header */
+  .rc-weekdays {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  .rc-weekdays > div {
+    text-align: center;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #64748b;
+  }
+
+  /* 7-Column Weekly Calendar Matrix */
+  .rc-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 0.5rem;
+  }
+
+  /* Day Cell */
+  .rc-day {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background: #fafaf9;
+    border: 1px solid #ecece7;
+    border-radius: 0.65rem;
+    padding: 0.38rem;
+    min-height: 112px;
+    transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .rc-day.is-outside {
+    background: transparent;
+    border-style: dashed;
+    border-color: rgba(226, 232, 240, 0.65);
+    opacity: 0.45;
+  }
+
+  .rc-day.has-books {
+    background: #ffffff;
+    border-color: #d1fae5;
+    cursor: pointer;
+  }
+
+  .rc-day.has-books:hover {
+    border-color: #10b981;
+    box-shadow: 0 8px 20px -6px rgba(16, 185, 129, 0.22);
+    z-index: 5;
+  }
+
+  .rc-day-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.3rem;
+    gap: 0.25rem;
+  }
+
+  .rc-day-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #94a3b8;
+    line-height: 1;
+    padding: 0.15rem 0.32rem;
+    border-radius: 0.35rem;
+  }
+
+  .rc-day.has-books .rc-day-num {
+    background: #ecfdf5;
+    color: #047857;
+  }
+
+  .rc-multi-badge {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.65rem;
+    font-weight: 700;
+    color: #065f46;
+    background: #d1fae5;
+    padding: 0.1rem 0.35rem;
+    border-radius: 999px;
+    line-height: 1.2;
+  }
+
+  /* Cover inside Day Cell */
+  .rc-cover-slot {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    border-radius: 0.38rem;
+    overflow: hidden;
+    background: #f1f5f9;
+    box-shadow: 0 3px 8px rgba(15, 23, 42, 0.16), 0 1px 2px rgba(15, 23, 42, 0.1);
+    transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .rc-day.has-books:hover .rc-cover-slot {
+    transform: translateY(-2px);
+  }
+
+  .rc-cover-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .rc-cover-fallback {
+    width: 100%;
+    height: 100%;
+    padding: 0.55rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(145deg, #ecfdf5, #f1f5f9);
+    color: #0f172a;
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 700;
+    line-height: 1.25;
+    word-break: break-word;
+  }
+
+  .rc-spine {
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 8px;
+    pointer-events: none;
+    background: linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0.26) 0%,
+      rgba(0, 0, 0, 0.22) 38%,
+      transparent 100%
+    );
+  }
+
+  .rc-cover-caption {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 1rem 0.35rem 0.3rem;
+    background: linear-gradient(to top, rgba(15, 23, 42, 0.88) 0%, rgba(15, 23, 42, 0.45) 65%, transparent 100%);
+    color: #ffffff;
+    font-size: 0.66rem;
+    font-weight: 600;
+    line-height: 1.2;
+    opacity: 0;
+    transition: opacity 0.18s ease;
+    pointer-events: none;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .rc-day.has-books:hover .rc-cover-caption {
+    opacity: 1;
+  }
+
+  .rc-corner-chip {
+    position: absolute;
+    top: 0.28rem;
+    right: 0.28rem;
+    padding: 0.1rem 0.32rem;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.78);
+    color: #ffffff;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.58rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    line-height: 1.25;
+    pointer-events: none;
+    text-transform: uppercase;
+  }
+
+  .rc-corner-chip.is-amber {
+    color: #fbbf24;
+  }
+
+  /* Empty day filler keeps week row heights consistent */
+  .rc-empty-fill {
+    flex: 1;
+    width: 100%;
+    aspect-ratio: 2 / 3;
+  }
+
+  /* Compact Month Titles Strip */
+  .rc-month-list-wrap {
+    margin-top: 1.15rem;
+    padding-top: 1rem;
+    border-top: 1px solid #f1f5f9;
+  }
+
+  .rc-month-list-title {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #64748b;
+    margin-bottom: 0.6rem;
+  }
+
+  .rc-month-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+
+  .rc-book-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.32rem 0.65rem;
+    border-radius: 999px;
+    border: 1px solid #e2e8f0;
+    background: #fafaf9;
+    color: #1e293b;
+    font-size: 0.76rem;
+    font-weight: 500;
+    cursor: pointer;
+    max-width: 100%;
+    transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+  }
+
+  .rc-book-chip:hover {
+    border-color: #10b981;
+    background: #ecfdf5;
+    color: #065f46;
+  }
+
+  .rc-book-chip-day {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.68rem;
+    font-weight: 600;
+    color: #059669;
+  }
+
+  .rc-book-chip-title {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 240px;
+  }
+
+  .rc-book-chip-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.62rem;
+    color: #64748b;
+    background: #f1f5f9;
+    padding: 0.05rem 0.35rem;
+    border-radius: 999px;
+  }
+
+  .rc-empty-state {
+    text-align: center;
+    padding: 3rem 1.5rem;
+    color: #64748b;
+    background: #ffffff;
+    border: 1px dashed #cbd5e1;
+    border-radius: 1rem;
+  }
+
+  /* Modal */
+  .rc-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background: rgba(15, 23, 42, 0.55);
+    backdrop-filter: blur(4px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+  }
+
+  .rc-modal.is-open {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .rc-modal-dialog {
+    position: relative;
+    width: 100%;
+    max-width: 560px;
+    max-height: 88vh;
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 1.15rem;
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.25);
+    overflow: hidden;
+    transform: translateY(8px) scale(0.98);
+    transition: transform 0.2s ease;
+  }
+
+  .rc-modal.is-open .rc-modal-dialog {
+    transform: translateY(0) scale(1);
+  }
+
+  .rc-modal-close {
+    position: absolute;
+    top: 0.85rem;
+    right: 0.85rem;
+    z-index: 5;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 999px;
+    border: 1px solid #e2e8f0;
+    background: #f8fafc;
+    color: #475569;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+
+  .rc-modal-close:hover {
+    background: #f1f5f9;
+    color: #0f172a;
+  }
+
+  .rc-modal-tabs {
+    display: flex;
+    gap: 0.4rem;
+    padding: 0.85rem 3.2rem 0.7rem 1.25rem;
+    border-bottom: 1px solid #f1f5f9;
+    overflow-x: auto;
+    background: #fafaf9;
+  }
+
+  .rc-modal-tab {
+    flex-shrink: 0;
+    padding: 0.3rem 0.65rem;
+    border-radius: 999px;
+    border: 1px solid #e2e8f0;
+    background: #ffffff;
+    color: #475569;
+    font-size: 0.74rem;
+    font-weight: 600;
+    cursor: pointer;
+    max-width: 190px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .rc-modal-tab.is-active {
+    background: #059669;
+    border-color: #059669;
+    color: #ffffff;
+  }
+
+  .rc-modal-body {
+    padding: 1.35rem;
+    overflow-y: auto;
+  }
+
+  .rc-modal-top {
+    display: flex;
+    gap: 1.15rem;
+    align-items: flex-start;
+  }
+
+  .rc-modal-cover-wrap {
+    position: relative;
+    width: 108px;
+    flex-shrink: 0;
+    aspect-ratio: 2 / 3;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    background: #f1f5f9;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.16);
+  }
+
+  .rc-modal-cover {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .rc-modal-meta {
+    flex: 1;
+    min-width: 0;
+    padding-right: 1.75rem;
+  }
+
+  .rc-modal-date-row {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.25rem;
+  }
+
+  .rc-modal-date {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    color: #059669;
+  }
+
+  .rc-source-badge {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.64rem;
+    font-weight: 600;
+    padding: 0.1rem 0.45rem;
+    border-radius: 999px;
+    background: #f1f5f9;
+    color: #475569;
+  }
+
+  .rc-modal-title {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.25;
+  }
+
+  .rc-modal-author {
+    font-size: 0.85rem;
+    color: #64748b;
+    margin-top: 0.25rem !important;
+  }
+
+  .rc-modal-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.75rem;
+  }
+
+  .rc-pill {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    background: #f1f5f9;
+    color: #334155;
+  }
+
+  .rc-pill-emerald {
+    background: #ecfdf5;
+    color: #047857;
+  }
+
+  .rc-pill-amber {
+    background: #fef3c7;
+    color: #b45309;
+  }
+
+  .rc-progress-track {
+    margin-top: 0.7rem;
+    height: 6px;
+    width: 100%;
+    border-radius: 999px;
+    background: #f1f5f9;
+    overflow: hidden;
+  }
+
+  .rc-progress-bar {
+    height: 100%;
+    width: 0;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #10b981, #059669);
+    transition: width 0.25s ease;
+  }
+
+  .rc-ext-link {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 0.65rem;
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: #059669 !important;
+  }
+
+  .rc-ext-link:hover {
+    text-decoration: underline;
+  }
+
+  .rc-notes-section {
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid #f1f5f9;
+  }
+
+  .rc-notes-header {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #64748b;
+    margin-bottom: 0.65rem;
+  }
+
+  .rc-notes-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    max-height: 260px;
+    overflow-y: auto;
+  }
+
+  .rc-note-item {
+    padding: 0.75rem 0.9rem;
+    border-radius: 0.65rem;
+    background: #fafaf9;
+    border: 1px solid #ecece7;
+    font-size: 0.82rem;
+    color: #334155;
+    line-height: 1.6;
+  }
+
+  .rc-note-quote {
+    border-left: 2px solid #10b981;
+    padding-left: 0.6rem;
+    color: #1e293b;
+    font-style: italic;
+  }
+
+  .rc-note-comment {
+    margin-top: 0.35rem !important;
+    color: #0f172a;
+    white-space: pre-line;
+  }
+
+  .rc-note-comment.is-standalone {
+    margin-top: 0 !important;
+  }
+
+  .rc-note-date {
+    margin-top: 0.35rem;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.68rem;
+    color: #94a3b8;
+  }
+
+  .rc-note-empty {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    font-style: italic;
+  }
+
+  /* Responsive */
+  @media (max-width: 640px) {
+    .rc-top-card,
+    .rc-calendar-card {
+      padding: 0.95rem;
+    }
+
+    .rc-summary-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.55rem;
+    }
+
+    .rc-month-heading {
+      font-size: 1.35rem;
+    }
+
+    .rc-modal-top {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .rc-modal-meta {
+      padding-right: 0;
+    }
+
+    .rc-modal-date-row,
+    .rc-modal-pills {
+      justify-content: center;
+    }
+  }
+
+  @media print {
+    body * {
+      visibility: hidden;
+    }
+    #reading-calendar-app,
+    #reading-calendar-app * {
+      visibility: visible;
+    }
+    #reading-calendar-app {
+      position: absolute;
+      inset: 0;
+      max-width: 100%;
+      margin: 0;
+    }
+    .rc-controls,
+    .rc-filter-row,
+    .rc-modal {
+      display: none !important;
+    }
+    .rc-top-card,
+    .rc-calendar-card {
+      box-shadow: none;
+      border-color: #cbd5e1;
+    }
+  }
+</style>
+
+<script>
+(function () {
+  const rootEl = document.getElementById('reading-calendar-app');
+  if (!rootEl) return;
+
+  const mode = rootEl.getAttribute('data-mode') || 'reading';
+  const isWatching = mode === 'watching';
+  const rawIbooksMonths = {{ $ibooksJson | safeJS }} || {};
+  const rawNeodbItems = {{ $neodbJson | safeJS }} || [];
+
+  const headingEl = document.getElementById('rc-month-heading');
+  const selectEl = document.getElementById('rc-month-select');
+  const prevBtn = document.getElementById('rc-prev-btn');
+  const nextBtn = document.getElementById('rc-next-btn');
+  const printBtn = document.getElementById('rc-print-btn');
+  const filterRowEl = document.getElementById('rc-filter-row');
+  const gridEl = document.getElementById('rc-grid');
+
+  const stat1Val = document.getElementById('rc-stat-1-val');
+  const stat2Val = document.getElementById('rc-stat-2-val');
+  const stat3Val = document.getElementById('rc-stat-3-val');
+  const stat4Val = document.getElementById('rc-stat-4-val');
+
+  const monthListWrap = document.getElementById('rc-month-list-wrap');
+  const monthListEl = document.getElementById('rc-month-list');
+  const emptyStateEl = document.getElementById('rc-empty-state');
+  const calendarCardEl = document.getElementById('rc-calendar-card');
+
+  const modalEl = document.getElementById('rc-modal');
+  const modalCloseBtn = document.getElementById('rc-modal-close');
+  const modalTabsEl = document.getElementById('rc-modal-tabs');
+
+  // Helper to ensure a month entry exists with exact calendar metadata (Mon=0..Sun=6)
+  function ensureMonth(map, year, month) {
+    const key = `${String(year).padStart(4, '0')}-${String(month).padStart(2, '0')}`;
+    if (!map[key]) {
+      const firstDay = new Date(year, month - 1, 1);
+      const startWeekday = (firstDay.getDay() + 6) % 7; // Mon=0..Sun=6
+      const daysInMonth = new Date(year, month, 0).getDate();
+      map[key] = {
+        year,
+        month,
+        days_in_month: daysInMonth,
+        start_weekday: startWeekday,
+        days: {},
+      };
+    }
+    return map[key];
+  }
+
+  function normTitle(t) {
+    return (t || '').toLowerCase().replace(/[\s\-_:,.'"`()（）【】《》]/g, '');
+  }
+
+  // Build unified months map from Apple Books (reading mode) + NeoDB
+  const monthsMap = {};
+
+  if (!isWatching) {
+    Object.keys(rawIbooksMonths).forEach((mKey) => {
+      const srcMonth = rawIbooksMonths[mKey];
+      if (!srcMonth || !srcMonth.year || !srcMonth.month) return;
+      const target = ensureMonth(monthsMap, Number(srcMonth.year), Number(srcMonth.month));
+      const days = srcMonth.days || {};
+      Object.keys(days).forEach((dayStr) => {
+        const dayNum = Number(dayStr);
+        if (!target.days[dayNum]) target.days[dayNum] = [];
+        (days[dayStr] || []).forEach((b) => {
+          target.days[dayNum].push({
+            id: `ibooks:${b.asset_id || b.title}`,
+            source: 'apple',
+            sourceLabel: 'Apple Books',
+            category: 'book',
+            title: b.title || 'Untitled',
+            author: b.author || '',
+            coverUrl: b.cover_url || '',
+            pages: typeof b.pages === 'number' ? b.pages : null,
+            progress: typeof b.progress === 'number' ? b.progress : (b.date_finished ? 100 : null),
+            rating: b.rating || null,
+            shelfType: (b.date_finished || (b.progress || 0) >= 99) ? 'complete' : 'progress',
+            notes: Array.isArray(b.notes) ? b.notes : [],
+            externalUrl: null,
+          });
+        });
+      });
+    });
+  }
+
+  rawNeodbItems.forEach((item) => {
+    const created = (item.created_time || '').trim();
+    if (!created || created.length < 10) return;
+    const match = created.slice(0, 10).match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    if (!match) return;
+    const year = Number(match[1]);
+    const month = Number(match[2]);
+    const dayNum = Number(match[3]);
+    const target = ensureMonth(monthsMap, year, month);
+    if (!target.days[dayNum]) target.days[dayNum] = [];
+
+    const cat = (item.category || (isWatching ? 'movie' : 'book')).toLowerCase();
+    const comment = (item.comment_text || '').trim();
+    const neodbNotes = comment ? [{ note: comment, date: created.slice(0, 10) }] : [];
+    const gradeNum = typeof item.rating_grade === 'number' ? item.rating_grade : null;
+    const fiveStarRating = gradeNum !== null ? Math.round((gradeNum / 2) * 10) / 10 : null;
+    const normalized = {
+      id: `neodb:${item.uuid || item.title}`,
+      source: 'neodb',
+      sourceLabel: 'NeoDB',
+      category: cat,
+      title: item.title || 'Untitled',
+      author: item.author || (cat === 'movie' ? 'Movie' : (cat === 'tv' ? 'TV Series' : 'Book · NeoDB')),
+      coverUrl: item.cover_url || '',
+      pages: null,
+      progress: item.shelf_type === 'complete' ? 100 : null,
+      rating: fiveStarRating,
+      shelfType: (item.shelf_type || 'complete').toLowerCase(),
+      notes: neodbNotes,
+      externalUrl: item.uuid ? `https://neodb.social/${cat}/${item.uuid}` : null,
+    };
+
+    // Deduplicate identical titles logged on the same day across Apple Books & NeoDB
+    const dupIdx = target.days[dayNum].findIndex(
+      (existing) => normTitle(existing.title) && normTitle(existing.title) === normTitle(normalized.title)
+    );
+    if (dupIdx !== -1) {
+      const existing = target.days[dayNum][dupIdx];
+      if (neodbNotes.length > 0) {
+        existing.notes = [...(existing.notes || []), ...neodbNotes];
+      }
+      if (!existing.externalUrl && normalized.externalUrl) {
+        existing.externalUrl = normalized.externalUrl;
+      }
+    } else {
+      target.days[dayNum].push(normalized);
+    }
   });
 
-  window.switchMode = function(mode) {
-    currentMode = mode;
-    const btnInsp = document.getElementById('btn-mode-inspiration');
-    const btnIbooks = document.getElementById('btn-mode-ibooks');
-    const monthSelectContainer = document.getElementById('month-select-container');
+  // Build filter pills
+  const filterOptions = isWatching
+    ? [
+        { id: 'all', label: 'All' },
+        { id: 'movie', label: 'Movies' },
+        { id: 'tv', label: 'TV Series' },
+      ]
+    : [
+        { id: 'all', label: 'All' },
+        { id: 'apple', label: 'Apple Books' },
+        { id: 'neodb', label: 'NeoDB' },
+      ];
 
-    if (mode === 'inspiration') {
-      btnInsp.className = "px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all shadow-sm bg-neutral-900 text-white dark:bg-white dark:text-neutral-950 flex items-center gap-1.5";
-      btnIbooks.className = "px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all text-neutral-600 dark:text-neutral-300 hover:bg-neutral-200/70 dark:hover:bg-neutral-700/60 flex items-center gap-1.5";
-      monthSelectContainer.classList.add('hidden');
-      monthSelectContainer.classList.remove('flex');
-      renderCalendar(calendarData.inspiration);
-    } else {
-      btnIbooks.className = "px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all shadow-sm bg-neutral-900 text-white dark:bg-white dark:text-neutral-950 flex items-center gap-1.5";
-      btnInsp.className = "px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all text-neutral-600 dark:text-neutral-300 hover:bg-neutral-200/70 dark:hover:bg-neutral-700/60 flex items-center gap-1.5";
-      monthSelectContainer.classList.remove('hidden');
-      monthSelectContainer.classList.add('flex');
-      const mData = calendarData.months[currentMonthKey] || calendarData.months[ibooksMonths[0]];
-      if (mData) {
-        currentMonthKey = `${mData.year}-${String(mData.month).padStart(2, '0')}`;
-        monthSelect.value = currentMonthKey;
-        renderCalendar(mData);
-      }
+  let activeFilter = 'all';
+
+  function matchesFilter(item) {
+    if (activeFilter === 'all') return true;
+    if (isWatching) return item.category === activeFilter;
+    return item.source === activeFilter;
+  }
+
+  function getFilteredDays(monthObj) {
+    const out = {};
+    Object.keys(monthObj.days || {}).forEach((d) => {
+      const list = (monthObj.days[d] || []).filter(matchesFilter);
+      if (list.length > 0) out[d] = list;
+    });
+    return out;
+  }
+
+  function countUniqueItems(daysObj) {
+    const seen = new Set();
+    Object.values(daysObj).forEach((arr) => {
+      arr.forEach((it) => seen.add(it.id || normTitle(it.title)));
+    });
+    return seen.size;
+  }
+
+  function formatMonthLabel(key) {
+    const [y, m] = key.split('-').map(Number);
+    const dt = new Date(y, m - 1, 1);
+    return dt.toLocaleString('en-US', { month: 'long', year: 'numeric' });
+  }
+
+  const allMonthKeys = Object.keys(monthsMap).sort().reverse();
+  if (allMonthKeys.length === 0) {
+    calendarCardEl.hidden = true;
+    emptyStateEl.hidden = false;
+    return;
+  }
+
+  let visibleMonthKeys = [...allMonthKeys];
+  let currentKey = visibleMonthKeys[0];
+
+  function rebuildMonthDropdown() {
+    visibleMonthKeys = allMonthKeys.filter((k) => Object.keys(getFilteredDays(monthsMap[k])).length > 0);
+    if (visibleMonthKeys.length === 0) {
+      visibleMonthKeys = [currentKey];
     }
-  };
-
-  window.onMonthSelected = function(mKey) {
-    currentMonthKey = mKey;
-    if (calendarData.months[mKey]) {
-      renderCalendar(calendarData.months[mKey]);
+    if (!visibleMonthKeys.includes(currentKey)) {
+      currentKey = visibleMonthKeys[0];
     }
-  };
 
-  window.changeMonth = function(delta) {
-    const idx = ibooksMonths.indexOf(currentMonthKey);
-    if (idx !== -1) {
-      const nextIdx = idx - delta; // reverse sorted
-      if (nextIdx >= 0 && nextIdx < ibooksMonths.length) {
-        currentMonthKey = ibooksMonths[nextIdx];
-        monthSelect.value = currentMonthKey;
-        renderCalendar(calendarData.months[currentMonthKey]);
-      }
-    }
-  };
+    selectEl.innerHTML = '';
+    visibleMonthKeys.forEach((key) => {
+      const opt = document.createElement('option');
+      opt.value = key;
+      const count = countUniqueItems(getFilteredDays(monthsMap[key]));
+      opt.textContent = `${formatMonthLabel(key)} (${count})`;
+      selectEl.appendChild(opt);
+    });
+    selectEl.value = currentKey;
+  }
 
-  function renderCalendar(data) {
+  function renderFilters() {
+    filterRowEl.innerHTML = '';
+    filterOptions.forEach((opt) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = opt.id === activeFilter ? 'rc-filter-pill is-active' : 'rc-filter-pill';
+      btn.textContent = opt.label;
+      btn.addEventListener('click', () => {
+        if (activeFilter === opt.id) return;
+        activeFilter = opt.id;
+        renderFilters();
+        rebuildMonthDropdown();
+        renderMonth(currentKey);
+      });
+      filterRowEl.appendChild(btn);
+    });
+  }
+
+  function updateNavButtons() {
+    const idx = visibleMonthKeys.indexOf(currentKey);
+    prevBtn.disabled = idx === -1 || idx >= visibleMonthKeys.length - 1;
+    nextBtn.disabled = idx <= 0;
+  }
+
+  function renderMonth(key) {
+    const data = monthsMap[key];
     if (!data) return;
 
-    // Header updates
-    document.getElementById('poster-year').textContent = data.year;
-    document.getElementById('poster-month').textContent = data.month_name;
-    document.getElementById('stat-books').textContent = data.stats.books_count;
-    document.getElementById('stat-pages').textContent = data.stats.total_pages.toLocaleString();
-    document.getElementById('stat-ppd').textContent = data.stats.pages_per_day;
+    currentKey = key;
+    selectEl.value = key;
+    updateNavButtons();
 
-    const grid = document.getElementById('poster-grid');
-    grid.innerHTML = '';
+    const label = formatMonthLabel(key);
+    headingEl.textContent = label;
 
-    const startWd = data.start_weekday; // 0=Mon, 6=Sun
-    const totalDays = data.days_in_month;
+    const daysObj = getFilteredDays(data);
+    const activeDayNums = Object.keys(daysObj).filter((d) => (daysObj[d] || []).length > 0);
 
-    // 1. Empty cells for leading days
-    for (let i = 0; i < startWd; i++) {
-      const emptyCell = document.createElement('div');
-      emptyCell.className = "aspect-[2/3] w-full rounded-[5px] border border-dashed border-neutral-300/40 opacity-30";
-      grid.appendChild(emptyCell);
+    // Aggregate monthly summary stats
+    const seenIds = new Set();
+    let totalPages = 0;
+    let hasPages = false;
+    let totalNotes = 0;
+    let movieCount = 0;
+    let tvCount = 0;
+    const uniqueEntries = [];
+
+    Object.keys(daysObj)
+      .map(Number)
+      .sort((a, b) => a - b)
+      .forEach((dayNum) => {
+        (daysObj[String(dayNum)] || []).forEach((item) => {
+          const uniqKey = item.id || normTitle(item.title);
+          if (!seenIds.has(uniqKey)) {
+            seenIds.add(uniqKey);
+            if (typeof item.pages === 'number' && item.pages > 0) {
+              const prog = item.progress !== null ? Math.max(item.progress, 10) / 100 : 1;
+              totalPages += Math.round(item.pages * prog);
+              hasPages = true;
+            }
+            totalNotes += (item.notes || []).length;
+            if (item.category === 'movie') movieCount += 1;
+            if (item.category === 'tv') tvCount += 1;
+            uniqueEntries.push({ day: dayNum, item });
+          }
+        });
+      });
+
+    stat1Val.textContent = seenIds.size.toLocaleString();
+    stat2Val.textContent = `${activeDayNums.length}/${data.days_in_month}`;
+    if (isWatching) {
+      stat3Val.textContent = `${movieCount} / ${tvCount}`;
+    } else {
+      stat3Val.textContent = hasPages ? totalPages.toLocaleString() : '—';
     }
+    stat4Val.textContent = totalNotes.toLocaleString();
 
-    // 2. Day cells (1..totalDays)
-    for (let day = 1; day <= totalDays; day++) {
-      const cell = document.createElement('div');
-      cell.className = "relative aspect-[2/3] w-full group rounded-[5px] select-none";
+    // Render 7-column weekly grid (Mon=0 .. Sun=6)
+    gridEl.innerHTML = '';
+    const startWd = Number(data.start_weekday || 0);
+    const totalDays = Number(data.days_in_month || 30);
+    const totalCells = Math.ceil((startWd + totalDays) / 7) * 7;
 
-      const books = data.days[day] || [];
+    for (let cellIdx = 0; cellIdx < totalCells; cellIdx++) {
+      const dayNum = cellIdx - startWd + 1;
 
-      if (books.length > 0) {
-        const topBook = books[0];
-        const hasMultiple = books.length > 1;
-
-        // Container card with 3D spine and realistic shadows
-        const card = document.createElement('div');
-        card.className = "w-full h-full relative rounded-[5px] cursor-pointer transition-all duration-300 transform group-hover:-translate-y-1 group-hover:scale-105 group-hover:z-30";
-        card.style.boxShadow = "0 4px 10px rgba(0,0,0,0.22), 0 1px 3px rgba(0,0,0,0.12)";
-
-        // Multiple books stacked deck effect (tilt card behind)
-        if (hasMultiple) {
-          const stackBehind = document.createElement('div');
-          stackBehind.className = "absolute inset-0 rounded-[5px] bg-neutral-400 dark:bg-neutral-700 shadow-md transform rotate-3 scale-95 opacity-80 pointer-events-none";
-          cell.appendChild(stackBehind);
-        }
-
-        // Cover Image
-        const img = document.createElement('img');
-        img.src = topBook.cover_url || '/images/ibooks/covers/default.svg';
-        img.alt = topBook.title;
-        img.loading = "lazy";
-        img.className = "w-full h-full object-cover rounded-[5px]";
-
-        // Spine Crease 3D gradient overlay
-        const spine = document.createElement('div');
-        spine.className = "absolute inset-y-0 left-0 w-2 sm:w-2.5 rounded-l-[5px] pointer-events-none";
-        spine.style.background = "linear-gradient(to right, rgba(255,255,255,0.28) 0%, rgba(0,0,0,0.22) 35%, transparent 100%)";
-
-        card.appendChild(img);
-        card.appendChild(spine);
-
-        // Rating Star Badge at Bottom
-        if (topBook.rating) {
-          const ratingBadge = document.createElement('div');
-          ratingBadge.className = "absolute bottom-1 sm:bottom-1.5 left-1/2 -translate-x-1/2 px-1.5 sm:px-2 py-0.5 rounded-full bg-black/80 backdrop-blur-sm text-[10px] sm:text-xs font-bold text-white flex items-center gap-1 shadow-md border border-white/20 whitespace-nowrap pointer-events-none";
-          ratingBadge.innerHTML = `<span class="text-amber-400">★</span><span>${topBook.rating.toFixed(topBook.rating % 1 === 0 ? 1 : 2)}</span>`;
-          card.appendChild(ratingBadge);
-        }
-
-        // Multiple books count indicator
-        if (hasMultiple) {
-          const countBadge = document.createElement('div');
-          countBadge.className = "absolute top-1 right-1 px-1.5 py-0.5 rounded-full bg-neutral-900/80 text-[9px] font-bold text-white pointer-events-none";
-          countBadge.textContent = `+${books.length - 1}`;
-          card.appendChild(countBadge);
-        }
-
-        // Click interaction: Open Modal
-        card.onclick = () => openModal(topBook, day, data);
-
-        cell.appendChild(card);
-      } else {
-        // Blank day slot
-        const blank = document.createElement('div');
-        blank.className = "w-full h-full rounded-[5px] border border-neutral-300/30 dark:border-neutral-700/30 flex items-start justify-end p-1 text-[10px] font-mono text-neutral-600 dark:text-neutral-300";
-        blank.textContent = day;
-        cell.appendChild(blank);
+      if (dayNum < 1 || dayNum > totalDays) {
+        const filler = document.createElement('div');
+        filler.className = 'rc-day is-outside';
+        filler.setAttribute('aria-hidden', 'true');
+        gridEl.appendChild(filler);
+        continue;
       }
 
-      grid.appendChild(cell);
+      const items = daysObj[String(dayNum)] || [];
+      const cell = document.createElement('div');
+      cell.className = items.length > 0 ? 'rc-day has-books' : 'rc-day';
+      cell.setAttribute('role', 'gridcell');
+
+      const header = document.createElement('div');
+      header.className = 'rc-day-header';
+
+      const num = document.createElement('span');
+      num.className = 'rc-day-num';
+      num.textContent = String(dayNum);
+      header.appendChild(num);
+
+      if (items.length > 1) {
+        const badge = document.createElement('span');
+        badge.className = 'rc-multi-badge';
+        badge.textContent = `+${items.length - 1}`;
+        header.appendChild(badge);
+      }
+      cell.appendChild(header);
+
+      if (items.length > 0) {
+        const topItem = items[0];
+        const coverSlot = document.createElement('div');
+        coverSlot.className = 'rc-cover-slot';
+
+        if (topItem.coverUrl) {
+          const img = document.createElement('img');
+          img.className = 'rc-cover-img nozoom';
+          img.src = topItem.coverUrl;
+          img.alt = topItem.title;
+          img.loading = 'lazy';
+          img.referrerPolicy = 'no-referrer';
+          img.onerror = () => {
+            img.remove();
+            const fb = document.createElement('div');
+            fb.className = 'rc-cover-fallback';
+            fb.textContent = topItem.title;
+            coverSlot.prepend(fb);
+          };
+          coverSlot.appendChild(img);
+        } else {
+          const fb = document.createElement('div');
+          fb.className = 'rc-cover-fallback';
+          fb.textContent = topItem.title;
+          coverSlot.appendChild(fb);
+        }
+
+        const spine = document.createElement('div');
+        spine.className = 'rc-spine';
+        coverSlot.appendChild(spine);
+
+        if (topItem.rating) {
+          const chip = document.createElement('span');
+          chip.className = 'rc-corner-chip is-amber';
+          chip.textContent = `★ ${Number(topItem.rating).toFixed(1)}`;
+          coverSlot.appendChild(chip);
+        } else if (isWatching) {
+          const chip = document.createElement('span');
+          chip.className = 'rc-corner-chip';
+          chip.textContent = topItem.category === 'tv' ? 'TV' : 'FILM';
+          coverSlot.appendChild(chip);
+        } else if (topItem.source === 'neodb') {
+          const chip = document.createElement('span');
+          chip.className = 'rc-corner-chip';
+          chip.textContent = 'NEODB';
+          coverSlot.appendChild(chip);
+        }
+
+        const caption = document.createElement('div');
+        caption.className = 'rc-cover-caption';
+        caption.textContent = topItem.title;
+        coverSlot.appendChild(caption);
+
+        cell.title = items.map((it) => it.title).join(' · ');
+        cell.appendChild(coverSlot);
+        cell.addEventListener('click', () => openModal(items, 0, dayNum, label));
+      } else {
+        const emptyFill = document.createElement('div');
+        emptyFill.className = 'rc-empty-fill';
+        cell.appendChild(emptyFill);
+      }
+
+      gridEl.appendChild(cell);
+    }
+
+    // Compact list of titles this month below the calendar
+    monthListEl.innerHTML = '';
+    if (uniqueEntries.length > 0) {
+      monthListWrap.hidden = false;
+      uniqueEntries.forEach(({ day, item }) => {
+        const chip = document.createElement('button');
+        chip.type = 'button';
+        chip.className = 'rc-book-chip';
+
+        const daySpan = document.createElement('span');
+        daySpan.className = 'rc-book-chip-day';
+        daySpan.textContent = String(day).padStart(2, '0');
+        chip.appendChild(daySpan);
+
+        const titleSpan = document.createElement('span');
+        titleSpan.className = 'rc-book-chip-title';
+        titleSpan.textContent = item.title;
+        chip.appendChild(titleSpan);
+
+        const tagSpan = document.createElement('span');
+        tagSpan.className = 'rc-book-chip-tag';
+        tagSpan.textContent = isWatching
+          ? (item.category === 'tv' ? 'TV' : 'Movie')
+          : (item.source === 'neodb' ? 'NeoDB' : 'Apple');
+        chip.appendChild(tagSpan);
+
+        chip.addEventListener('click', () => {
+          const dayItems = daysObj[String(day)] || [item];
+          const startIdx = Math.max(0, dayItems.indexOf(item));
+          openModal(dayItems, startIdx, day, label);
+        });
+        monthListEl.appendChild(chip);
+      });
+    } else {
+      monthListWrap.hidden = true;
     }
   }
 
-  // Modal handler
-  window.openModal = function(book, day, monthData) {
-    const modal = document.getElementById('book-modal');
-    document.getElementById('modal-cover').src = book.cover_url || '';
-    document.getElementById('modal-title').textContent = book.title || 'Untitled';
-    document.getElementById('modal-author').textContent = book.author ? `by ${book.author}` : 'Unknown Author';
-    
-    // Rating
-    const ratingCont = document.getElementById('modal-rating-container');
-    if (book.rating) {
-      ratingCont.style.display = 'flex';
-      document.getElementById('modal-rating-score').textContent = `${book.rating} / 5.0`;
+  function renderModalItem(item, dayNum, monthLabel) {
+    const coverImg = document.getElementById('rc-modal-cover');
+    const coverFallback = document.getElementById('rc-modal-cover-fallback');
+
+    if (item.coverUrl) {
+      coverImg.hidden = false;
+      coverFallback.hidden = true;
+      coverImg.src = item.coverUrl;
+      coverImg.onerror = () => {
+        coverImg.hidden = true;
+        coverFallback.hidden = false;
+        coverFallback.textContent = item.title;
+      };
     } else {
-      ratingCont.style.display = 'none';
+      coverImg.hidden = true;
+      coverFallback.hidden = false;
+      coverFallback.textContent = item.title;
     }
 
-    // Pages & Progress
-    document.getElementById('modal-pages').textContent = book.pages ? `${book.pages} pages` : '—';
-    document.getElementById('modal-progress').textContent = book.progress ? `${book.progress}%` : (book.date_finished ? '100% (Finished)' : 'In Progress');
-    document.getElementById('modal-date').textContent = `${monthData.month_name} ${day}, ${monthData.year}`;
+    const [mName, yr] = monthLabel.split(' ');
+    document.getElementById('rc-modal-date').textContent = `${mName} ${dayNum}, ${yr}`;
+    document.getElementById('rc-modal-source').textContent = item.sourceLabel;
+    document.getElementById('rc-modal-title').textContent = item.title;
+    document.getElementById('rc-modal-author').textContent = item.author || '';
 
-    // Notes
-    const notes = book.notes || [];
-    document.getElementById('modal-notes-count').textContent = notes.length;
-    const notesList = document.getElementById('modal-notes-list');
+    const ratingEl = document.getElementById('rc-modal-rating');
+    if (item.rating) {
+      ratingEl.hidden = false;
+      ratingEl.textContent = `★ ${item.rating} / 5`;
+    } else {
+      ratingEl.hidden = true;
+    }
+
+    const pagesEl = document.getElementById('rc-modal-pages');
+    if (item.pages) {
+      pagesEl.hidden = false;
+      pagesEl.textContent = `${item.pages} pages`;
+    } else {
+      pagesEl.hidden = true;
+    }
+
+    const statusEl = document.getElementById('rc-modal-status-pill');
+    const progressTrack = document.getElementById('rc-progress-track');
+    const progressBar = document.getElementById('rc-progress-bar');
+
+    if (item.source === 'apple' && item.progress !== null) {
+      const pct = Math.max(0, Math.min(100, Math.round(item.progress)));
+      statusEl.textContent = pct >= 100 ? 'Finished · 100%' : `${pct}% read`;
+      progressTrack.hidden = false;
+      progressBar.style.width = `${pct}%`;
+    } else {
+      progressTrack.hidden = true;
+      if (isWatching) {
+        statusEl.textContent = item.shelfType === 'complete' ? 'Watched' : 'Watching';
+      } else {
+        statusEl.textContent = item.shelfType === 'complete' ? 'Finished' : 'Reading';
+      }
+    }
+
+    const extLink = document.getElementById('rc-modal-ext-link');
+    if (item.externalUrl) {
+      extLink.hidden = false;
+      extLink.href = item.externalUrl;
+    } else {
+      extLink.hidden = true;
+    }
+
+    const notes = item.notes || [];
+    const notesHeader = document.getElementById('rc-notes-header');
+    const headerTitle = isWatching ? 'Review & Notes' : 'Highlights & Notes';
+    notesHeader.innerHTML = `${headerTitle} (<span id="rc-modal-notes-count">${notes.length}</span>)`;
+
+    const notesList = document.getElementById('rc-modal-notes');
     notesList.innerHTML = '';
 
-    if (notes.length > 0) {
-      notes.forEach(n => {
-        const item = document.createElement('div');
-        item.className = "p-2.5 rounded-xl bg-neutral-50 dark:bg-neutral-800/60 border border-neutral-200/60 dark:border-neutral-700/60 text-xs leading-relaxed space-y-1";
-        if (n.highlight) {
-          const q = document.createElement('blockquote');
-          q.className = "italic text-neutral-800 dark:text-neutral-200 border-l-2 border-primary-500 pl-2";
-          q.textContent = `"${n.highlight}"`;
-          item.appendChild(q);
-        }
-        if (n.note) {
-          const noteText = document.createElement('p');
-          noteText.className = "font-medium text-neutral-900 dark:text-neutral-100";
-          noteText.textContent = `Note: ${n.note}`;
-          item.appendChild(noteText);
-        }
-        if (n.date) {
-          const time = document.createElement('div');
-          time.className = "text-[10px] font-mono text-neutral-600 dark:text-neutral-300";
-          time.textContent = n.date;
-          item.appendChild(time);
-        }
-        notesList.appendChild(item);
-      });
-    } else {
-      notesList.innerHTML = '<p class="text-xs text-neutral-600 dark:text-neutral-300 italic">No annotations recorded for this title.</p>';
+    if (notes.length === 0) {
+      const empty = document.createElement('p');
+      empty.className = 'rc-note-empty';
+      empty.textContent = isWatching
+        ? 'No review or notes recorded for this title.'
+        : 'No highlights or notes recorded for this book.';
+      notesList.appendChild(empty);
+      return;
     }
 
-    modal.classList.remove('opacity-0', 'pointer-events-none');
-    modal.querySelector('.transform').classList.remove('scale-95');
-    modal.querySelector('.transform').classList.add('scale-100');
-  };
+    notes.forEach((n) => {
+      const card = document.createElement('div');
+      card.className = 'rc-note-item';
 
-  window.closeModal = function() {
-    const modal = document.getElementById('book-modal');
-    modal.classList.add('opacity-0', 'pointer-events-none');
-    modal.querySelector('.transform').classList.remove('scale-100');
-    modal.querySelector('.transform').classList.add('scale-95');
-  };
+      if (n.highlight) {
+        const q = document.createElement('blockquote');
+        q.className = 'rc-note-quote';
+        q.textContent = `“${n.highlight}”`;
+        card.appendChild(q);
+      }
+      if (n.note) {
+        const p = document.createElement('p');
+        p.className = n.highlight ? 'rc-note-comment' : 'rc-note-comment is-standalone';
+        p.textContent = n.note;
+        card.appendChild(p);
+      }
+      if (n.date) {
+        const d = document.createElement('div');
+        d.className = 'rc-note-date';
+        d.textContent = n.date;
+        card.appendChild(d);
+      }
+      notesList.appendChild(card);
+    });
+  }
 
-  window.printOrSavePoster = function() {
-    window.print();
-  };
+  function openModal(items, activeIndex, dayNum, monthLabel) {
+    modalTabsEl.innerHTML = '';
+    if (items.length > 1) {
+      modalTabsEl.hidden = false;
+      items.forEach((it, i) => {
+        const tab = document.createElement('button');
+        tab.type = 'button';
+        tab.className = i === activeIndex ? 'rc-modal-tab is-active' : 'rc-modal-tab';
+        tab.textContent = it.title;
+        tab.addEventListener('click', () => {
+          modalTabsEl.querySelectorAll('.rc-modal-tab').forEach((el, idx) => {
+            el.classList.toggle('is-active', idx === i);
+          });
+          renderModalItem(it, dayNum, monthLabel);
+        });
+        modalTabsEl.appendChild(tab);
+      });
+    } else {
+      modalTabsEl.hidden = true;
+    }
 
-  // Keyboard escape
+    renderModalItem(items[activeIndex] || items[0], dayNum, monthLabel);
+    modalEl.classList.add('is-open');
+    modalEl.setAttribute('aria-hidden', 'false');
+  }
+
+  function closeModal() {
+    modalEl.classList.remove('is-open');
+    modalEl.setAttribute('aria-hidden', 'true');
+  }
+
+  selectEl.addEventListener('change', (e) => renderMonth(e.target.value));
+  prevBtn.addEventListener('click', () => {
+    const idx = visibleMonthKeys.indexOf(currentKey);
+    if (idx !== -1 && idx + 1 < visibleMonthKeys.length) {
+      renderMonth(visibleMonthKeys[idx + 1]);
+    }
+  });
+  nextBtn.addEventListener('click', () => {
+    const idx = visibleMonthKeys.indexOf(currentKey);
+    if (idx > 0) {
+      renderMonth(visibleMonthKeys[idx - 1]);
+    }
+  });
+  printBtn.addEventListener('click', () => window.print());
+  modalCloseBtn.addEventListener('click', closeModal);
+  modalEl.addEventListener('click', (e) => {
+    if (e.target === modalEl) closeModal();
+  });
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') closeModal();
   });
 
-  // Initial render with Reference October 2026 poster
-  renderCalendar(calendarData.inspiration);
-
+  renderFilters();
+  rebuildMonthDropdown();
+  renderMonth(currentKey);
 })();
 </script>
-
-<style>
-@media print {
-  body * {
-    visibility: hidden;
-  }
-  #calendar-poster, #calendar-poster * {
-    visibility: visible;
-  }
-  #calendar-poster {
-    position: absolute;
-    left: 0;
-    top: 0;
-    width: 100%;
-    margin: 0;
-    box-shadow: none;
-    border: none;
-  }
-}
-</style>
