@@ -685,7 +685,7 @@
   shelf_type: wishlist
   comment_text: ''
   rating_score: 9.0
-  rating_count: 1449
+  rating_count: 1450
   brief: The true story of pianist Władysław Szpilman's experiences in Warsaw during
     the Nazi occupation. When the Jews of the city find themselves forced into a ghetto,
     Szpilman finds work playing in a café; and when his family is deported in 1942,
@@ -1673,7 +1673,7 @@
   shelf_type: wishlist
   comment_text: ''
   rating_score: 8.8
-  rating_count: 222
+  rating_count: 223
   brief: '公元10世纪末期，世界各地出现了只做战争掠夺的最强民族·维京人。被讴歌为最强战士的儿子·托尔芬，自小便生活在战场上，并向往着梦幻大陆“文兰（VINLAND）”——
 
     这是一个发生在激荡时代的，真正的战士物语。'
@@ -2640,7 +2640,9 @@
   comment_text: ''
   rating_score: 7.7
   rating_count: 580
-  brief: 2018 film by Ryūsuke Hamaguchi
+  brief: Asako lives in Osaka. She falls in love with Baku, a free-spirit. One day,
+    Baku suddenly disappears. Two years later, Asako now lives in Tokyo and meets
+    Ryohei. He looks just like Baku, but has a completely different personality.
   external_url: https://movie.douban.com/subject/27037053/
 - uuid: 3zoGoSmeKzISO69o1NshRo
   title: 盧凱彤 Ellen & the Ripples Band V Live
